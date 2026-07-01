@@ -1,0 +1,82 @@
+{
+  "team_id": "team_003_nailiw",
+  "submission": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#3 Nailiw",
+  "dependency_files": [
+    "Nailiw_Solution/pyproject.toml",
+    "pyproject - Hùng Phạm Vũ.toml"
+  ],
+  "parsed_dependency_files": [
+    {
+      "path": "Nailiw_Solution/pyproject.toml",
+      "line_count": 18,
+      "unpinned_requirements": [],
+      "git_installs": [],
+      "private_indexes": [],
+      "editable_installs": [],
+      "credential_or_token_references": [],
+      "paid_api_references": []
+    },
+    {
+      "path": "pyproject - Hùng Phạm Vũ.toml",
+      "line_count": 18,
+      "unpinned_requirements": [],
+      "git_installs": [],
+      "private_indexes": [],
+      "editable_installs": [],
+      "credential_or_token_references": [],
+      "paid_api_references": []
+    }
+  ],
+  "model_files": [],
+  "model_references": [
+    "McGill-NLP/AfriE5-Large-instruct",
+    "Nailiw_Solution/README.md",
+    "Nailiw_Solution/lib",
+    "Nailiw_Solution/pyproject.toml",
+    "Nailiw_Solution/recipes",
+    "Nailiw_Solution/requirements",
+    "Nailiw_Solution/scripts",
+    "Nailiw_Solution/stages",
+    "STI/HIV",
+    "adapters/exp0",
+    "bin/activate",
+    "chrF/RRF",
+    "data/train_exp0.jsonl",
+    "download.pytorch.org/whl",
+    "ids/sentences",
+    "lib/retrieval.py",
+    "mnt/zindi",
+    "models/base",
+    "raw/Train.csv",
+    "raw/Wikipedia.csv",
+    "recipes/exp",
+    "recipes/exp0.yaml",
+    "recipes/pool.yaml",
+    "requirements/agg.txt",
+    "requirements/serve.txt",
+    "requirements/train.txt",
+    "scripts/run_all.sh",
+    "stages/01_build_corpus.py",
+    "stages/02_attach_exemplars.py",
+    "stages/03_unsloth_finetune.py",
+    "stages/04_vllm_generate.py",
+    "stages/05_rank_fuse.py",
+    "usr/bin",
+    "venv-agg/bin",
+    "venv-serve/bin",
+    "venv-train/bin"
+  ],
+  "gpu_required_likely": true,
+  "cpu_fallback_detected": false,
+  "dependency_concern_detected": true,
+  "concern_categories": [
+    "external_model_download_required",
+    "gpu_cuda_assumptions",
+    "paid_or_external_api_reference"
+  ],
+  "notes": [
+    "Public Hugging Face model references are acceptable only if accessible without private credentials.",
+    "Unpinned packages reduce reproducibility but are not alone a rule violation.",
+    "External API references require manual rule review because the challenge disallows paid services/free trials requiring a credit card."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "team_id": "team_006_brainiac",
+  "submission": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#6 Brainiac",
+  "leakage_or_rule_concern_detected": false,
+  "concern_categories": [],
+  "suspicious_files": [
+    "Solution_Documentation - Darius Moruri (1).pdf"
+  ],
+  "large_mapping_files": [],
+  "pattern_hits": {
+    "solution_or_gold_file_reference": [],
+    "id_to_answer_mapping": [],
+    "test_id_condition": [],
+    "private_leaderboard_language": [],
+    "external_service": [],
+    "unknown_download": []
+  },
+  "api_calls_detected": false,
+  "internet_calls_detected": true,
+  "model_references": [
+    "STI/HIV",
+    "env/requirements-serve.txt",
+    "env/requirements-train.txt",
+    "env/requirements-venv.txt",
+    "venv/bin"
+  ],
+  "notes": [
+    "This is a static scan. Hits require manual review before any rule conclusion.",
+    "References to public model downloads are not automatically violations."
+  ]
+}

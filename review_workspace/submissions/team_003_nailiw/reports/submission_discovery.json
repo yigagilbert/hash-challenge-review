@@ -1,0 +1,944 @@
+{
+  "original_path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#3 Nailiw",
+  "folder_name": "#3 Nailiw",
+  "team_id": "team_003_nailiw",
+  "participant_name": "Nailiw",
+  "leaderboard_rank": 3,
+  "file_count": 32,
+  "total_size_bytes": 4547683,
+  "total_size": "4.3 MB",
+  "suffix_counts": {
+    ".csv": 1,
+    ".md": 2,
+    ".py": 10,
+    ".sh": 1,
+    ".toml": 2,
+    ".txt": 3,
+    ".yaml": 12,
+    "[none]": 1
+  },
+  "files": [
+    {
+      "path": ".DS_Store",
+      "name": ".DS_Store",
+      "suffix": "",
+      "size_bytes": 6148,
+      "size": "6.0 KB",
+      "executable": false
+    },
+    {
+      "path": "16_swapppp - Hùng Phạm Vũ.csv",
+      "name": "16_swapppp - Hùng Phạm Vũ.csv",
+      "suffix": ".csv",
+      "size_bytes": 4487820,
+      "size": "4.3 MB",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/README.md",
+      "name": "README.md",
+      "suffix": ".md",
+      "size_bytes": 5332,
+      "size": "5.2 KB",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/lib/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 59,
+      "size": "59 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/lib/prompts.py",
+      "name": "prompts.py",
+      "suffix": ".py",
+      "size_bytes": 2968,
+      "size": "2.9 KB",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/lib/rankfuse.py",
+      "name": "rankfuse.py",
+      "suffix": ".py",
+      "size_bytes": 3263,
+      "size": "3.2 KB",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/lib/retrieval.py",
+      "name": "retrieval.py",
+      "suffix": ".py",
+      "size_bytes": 2699,
+      "size": "2.6 KB",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/lib/settings.py",
+      "name": "settings.py",
+      "suffix": ".py",
+      "size_bytes": 3195,
+      "size": "3.1 KB",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/pyproject.toml",
+      "name": "pyproject.toml",
+      "suffix": ".toml",
+      "size_bytes": 424,
+      "size": "424 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/_template.yaml",
+      "name": "_template.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 664,
+      "size": "664 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp0.yaml",
+      "name": "exp0.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 620,
+      "size": "620 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp1.yaml",
+      "name": "exp1.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 648,
+      "size": "648 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp2.yaml",
+      "name": "exp2.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 653,
+      "size": "653 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp3.yaml",
+      "name": "exp3.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 631,
+      "size": "631 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp4.yaml",
+      "name": "exp4.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 642,
+      "size": "642 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp5.yaml",
+      "name": "exp5.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 634,
+      "size": "634 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp6.yaml",
+      "name": "exp6.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 646,
+      "size": "646 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp7.yaml",
+      "name": "exp7.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 632,
+      "size": "632 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp8.yaml",
+      "name": "exp8.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 665,
+      "size": "665 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp9.yaml",
+      "name": "exp9.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 658,
+      "size": "658 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/pool.yaml",
+      "name": "pool.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 221,
+      "size": "221 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/requirements/agg.txt",
+      "name": "agg.txt",
+      "suffix": ".txt",
+      "size_bytes": 227,
+      "size": "227 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/requirements/serve.txt",
+      "name": "serve.txt",
+      "suffix": ".txt",
+      "size_bytes": 375,
+      "size": "375 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/requirements/train.txt",
+      "name": "train.txt",
+      "suffix": ".txt",
+      "size_bytes": 469,
+      "size": "469 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/scripts/run_all.sh",
+      "name": "run_all.sh",
+      "suffix": ".sh",
+      "size_bytes": 3424,
+      "size": "3.3 KB",
+      "executable": true
+    },
+    {
+      "path": "Nailiw_Solution/stages/01_build_corpus.py",
+      "name": "01_build_corpus.py",
+      "suffix": ".py",
+      "size_bytes": 2622,
+      "size": "2.6 KB",
+      "executable": true
+    },
+    {
+      "path": "Nailiw_Solution/stages/02_attach_exemplars.py",
+      "name": "02_attach_exemplars.py",
+      "suffix": ".py",
+      "size_bytes": 3978,
+      "size": "3.9 KB",
+      "executable": true
+    },
+    {
+      "path": "Nailiw_Solution/stages/03_unsloth_finetune.py",
+      "name": "03_unsloth_finetune.py",
+      "suffix": ".py",
+      "size_bytes": 4115,
+      "size": "4.0 KB",
+      "executable": true
+    },
+    {
+      "path": "Nailiw_Solution/stages/04_vllm_generate.py",
+      "name": "04_vllm_generate.py",
+      "suffix": ".py",
+      "size_bytes": 5089,
+      "size": "5.0 KB",
+      "executable": true
+    },
+    {
+      "path": "Nailiw_Solution/stages/05_rank_fuse.py",
+      "name": "05_rank_fuse.py",
+      "suffix": ".py",
+      "size_bytes": 2406,
+      "size": "2.3 KB",
+      "executable": true
+    },
+    {
+      "path": "README - Hùng Phạm Vũ.md",
+      "name": "README - Hùng Phạm Vũ.md",
+      "suffix": ".md",
+      "size_bytes": 5332,
+      "size": "5.2 KB",
+      "executable": false
+    },
+    {
+      "path": "pyproject - Hùng Phạm Vũ.toml",
+      "name": "pyproject - Hùng Phạm Vũ.toml",
+      "suffix": ".toml",
+      "size_bytes": 424,
+      "size": "424 B",
+      "executable": false
+    }
+  ],
+  "largest_files": [
+    {
+      "path": "16_swapppp - Hùng Phạm Vũ.csv",
+      "name": "16_swapppp - Hùng Phạm Vũ.csv",
+      "suffix": ".csv",
+      "size_bytes": 4487820,
+      "size": "4.3 MB",
+      "executable": false
+    },
+    {
+      "path": ".DS_Store",
+      "name": ".DS_Store",
+      "suffix": "",
+      "size_bytes": 6148,
+      "size": "6.0 KB",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/README.md",
+      "name": "README.md",
+      "suffix": ".md",
+      "size_bytes": 5332,
+      "size": "5.2 KB",
+      "executable": false
+    },
+    {
+      "path": "README - Hùng Phạm Vũ.md",
+      "name": "README - Hùng Phạm Vũ.md",
+      "suffix": ".md",
+      "size_bytes": 5332,
+      "size": "5.2 KB",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/stages/04_vllm_generate.py",
+      "name": "04_vllm_generate.py",
+      "suffix": ".py",
+      "size_bytes": 5089,
+      "size": "5.0 KB",
+      "executable": true
+    },
+    {
+      "path": "Nailiw_Solution/stages/03_unsloth_finetune.py",
+      "name": "03_unsloth_finetune.py",
+      "suffix": ".py",
+      "size_bytes": 4115,
+      "size": "4.0 KB",
+      "executable": true
+    },
+    {
+      "path": "Nailiw_Solution/stages/02_attach_exemplars.py",
+      "name": "02_attach_exemplars.py",
+      "suffix": ".py",
+      "size_bytes": 3978,
+      "size": "3.9 KB",
+      "executable": true
+    },
+    {
+      "path": "Nailiw_Solution/scripts/run_all.sh",
+      "name": "run_all.sh",
+      "suffix": ".sh",
+      "size_bytes": 3424,
+      "size": "3.3 KB",
+      "executable": true
+    },
+    {
+      "path": "Nailiw_Solution/lib/rankfuse.py",
+      "name": "rankfuse.py",
+      "suffix": ".py",
+      "size_bytes": 3263,
+      "size": "3.2 KB",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/lib/settings.py",
+      "name": "settings.py",
+      "suffix": ".py",
+      "size_bytes": 3195,
+      "size": "3.1 KB",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/lib/prompts.py",
+      "name": "prompts.py",
+      "suffix": ".py",
+      "size_bytes": 2968,
+      "size": "2.9 KB",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/lib/retrieval.py",
+      "name": "retrieval.py",
+      "suffix": ".py",
+      "size_bytes": 2699,
+      "size": "2.6 KB",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/stages/01_build_corpus.py",
+      "name": "01_build_corpus.py",
+      "suffix": ".py",
+      "size_bytes": 2622,
+      "size": "2.6 KB",
+      "executable": true
+    },
+    {
+      "path": "Nailiw_Solution/stages/05_rank_fuse.py",
+      "name": "05_rank_fuse.py",
+      "suffix": ".py",
+      "size_bytes": 2406,
+      "size": "2.3 KB",
+      "executable": true
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp8.yaml",
+      "name": "exp8.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 665,
+      "size": "665 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/_template.yaml",
+      "name": "_template.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 664,
+      "size": "664 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp9.yaml",
+      "name": "exp9.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 658,
+      "size": "658 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp2.yaml",
+      "name": "exp2.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 653,
+      "size": "653 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp1.yaml",
+      "name": "exp1.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 648,
+      "size": "648 B",
+      "executable": false
+    },
+    {
+      "path": "Nailiw_Solution/recipes/exp6.yaml",
+      "name": "exp6.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 646,
+      "size": "646 B",
+      "executable": false
+    }
+  ],
+  "categories": {
+    "readme_files": [
+      "Nailiw_Solution/README.md",
+      "README - Hùng Phạm Vũ.md"
+    ],
+    "documentation_files": [],
+    "requirements_files": [],
+    "environment_files": [
+      "Nailiw_Solution/pyproject.toml",
+      "pyproject - Hùng Phạm Vũ.toml"
+    ],
+    "notebooks": [],
+    "python_scripts": [
+      "Nailiw_Solution/lib/__init__.py",
+      "Nailiw_Solution/lib/prompts.py",
+      "Nailiw_Solution/lib/rankfuse.py",
+      "Nailiw_Solution/lib/retrieval.py",
+      "Nailiw_Solution/lib/settings.py",
+      "Nailiw_Solution/stages/01_build_corpus.py",
+      "Nailiw_Solution/stages/02_attach_exemplars.py",
+      "Nailiw_Solution/stages/03_unsloth_finetune.py",
+      "Nailiw_Solution/stages/04_vllm_generate.py",
+      "Nailiw_Solution/stages/05_rank_fuse.py"
+    ],
+    "shell_scripts": [
+      "Nailiw_Solution/scripts/run_all.sh"
+    ],
+    "training_code": [
+      "Nailiw_Solution/stages/03_unsloth_finetune.py"
+    ],
+    "inference_code": [
+      "Nailiw_Solution/stages/04_vllm_generate.py"
+    ],
+    "evaluation_code": [
+      "Nailiw_Solution/lib/retrieval.py"
+    ],
+    "model_files": [],
+    "tokenizer_files": [],
+    "config_files": [
+      "Nailiw_Solution/pyproject.toml",
+      "Nailiw_Solution/recipes/_template.yaml",
+      "Nailiw_Solution/recipes/exp0.yaml",
+      "Nailiw_Solution/recipes/exp1.yaml",
+      "Nailiw_Solution/recipes/exp2.yaml",
+      "Nailiw_Solution/recipes/exp3.yaml",
+      "Nailiw_Solution/recipes/exp4.yaml",
+      "Nailiw_Solution/recipes/exp5.yaml",
+      "Nailiw_Solution/recipes/exp6.yaml",
+      "Nailiw_Solution/recipes/exp7.yaml",
+      "Nailiw_Solution/recipes/exp8.yaml",
+      "Nailiw_Solution/recipes/exp9.yaml",
+      "Nailiw_Solution/recipes/pool.yaml",
+      "pyproject - Hùng Phạm Vũ.toml"
+    ],
+    "prediction_files": [
+      "16_swapppp - Hùng Phạm Vũ.csv"
+    ],
+    "logs": [],
+    "data_files": [
+      "16_swapppp - Hùng Phạm Vũ.csv"
+    ],
+    "archives": [],
+    "hidden_files": [
+      ".DS_Store"
+    ],
+    "large_files": [],
+    "suspicious_files": [],
+    "cache_files": []
+  },
+  "entrypoint_candidates": [
+    "Nailiw_Solution/scripts/run_all.sh",
+    "Nailiw_Solution/stages/04_vllm_generate.py"
+  ],
+  "model_references": [
+    "McGill-NLP/AfriE5-Large-instruct",
+    "Nailiw_Solution/README.md",
+    "Nailiw_Solution/lib",
+    "Nailiw_Solution/pyproject.toml",
+    "Nailiw_Solution/recipes",
+    "Nailiw_Solution/requirements",
+    "Nailiw_Solution/scripts",
+    "Nailiw_Solution/stages",
+    "STI/HIV",
+    "adapters/exp0",
+    "bin/activate",
+    "chrF/RRF",
+    "data/train_exp0.jsonl",
+    "download.pytorch.org/whl",
+    "ids/sentences",
+    "lib/retrieval.py",
+    "mnt/zindi",
+    "models/base",
+    "raw/Train.csv",
+    "raw/Wikipedia.csv",
+    "recipes/exp",
+    "recipes/exp0.yaml",
+    "recipes/pool.yaml",
+    "requirements/agg.txt",
+    "requirements/serve.txt",
+    "requirements/train.txt",
+    "scripts/run_all.sh",
+    "stages/01_build_corpus.py",
+    "stages/02_attach_exemplars.py",
+    "stages/03_unsloth_finetune.py",
+    "stages/04_vllm_generate.py",
+    "stages/05_rank_fuse.py",
+    "usr/bin",
+    "venv-agg/bin",
+    "venv-serve/bin",
+    "venv-train/bin"
+  ],
+  "gpu_required_likely": true,
+  "cpu_fallback_detected": false,
+  "internet_calls_detected": true,
+  "api_calls_detected": true,
+  "findings": {
+    "api_calls": [
+      {
+        "file": "Nailiw_Solution/stages/01_build_corpus.py",
+        "line": 5,
+        "text": "single JSONL of OpenAI-style {messages: [...]} rows that downstream stages"
+      }
+    ],
+    "network_calls": [
+      {
+        "file": "16_swapppp - Hùng Phạm Vũ.csv",
+        "line": 2,
+        "text": "ID_TS_Aka_Gha_A3B1799D,\"Nneɛma bi a wɔde bɛyɛ nkyerɛkyerɛ nneɛma, adwumayɛbea ahorow, ne akuo ahorow a wɔreyɛ adwuma de asiw GBV ano ni: Planned Parenthood Association of Ghana (PPAG): https://www.ppag-gh.org/nu/ de nneɛma ne nhyiam ahorow a ɛfa GBV ano a wosi"
+      },
+      {
+        "file": "16_swapppp - Hùng Phạm Vũ.csv",
+        "line": 15,
+        "text": "ID_TS_Aka_Gha_8B9D2434,\"Yiw, wɛbsaet ne app ahorow pii wɔ hɔ a wɔkamfo kyerɛ sɛ wɔmfa nsua nna mu yareɛ ano aduru ne nkyerɛkyerɛ ho ade, a nea ɛka ho ne: Planned Parenthood Association of Ghana (PPAG): https://www.ppag-gh.org/nu/ de nneɛma ne nsɛm a ɛfa nna mu"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 124,
+        "text": "* <https://www.kaggle.com/competitions/nlp-getting-started>"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 125,
+        "text": "* <https://www.kaggle.com/competitions/contradictory-my-dear-watson>"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 126,
+        "text": "* <https://www.kaggle.com/competitions/jigsaw-toxic-severity-rating>"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 127,
+        "text": "* <https://www.kaggle.com/competitions/google-quest-challenge>"
+      },
+      {
+        "file": "Nailiw_Solution/requirements/serve.txt",
+        "line": 5,
+        "text": "--extra-index-url https://download.pytorch.org/whl/cu124"
+      },
+      {
+        "file": "Nailiw_Solution/requirements/train.txt",
+        "line": 5,
+        "text": "--extra-index-url https://download.pytorch.org/whl/cu124"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 124,
+        "text": "* <https://www.kaggle.com/competitions/nlp-getting-started>"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 125,
+        "text": "* <https://www.kaggle.com/competitions/contradictory-my-dear-watson>"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 126,
+        "text": "* <https://www.kaggle.com/competitions/jigsaw-toxic-severity-rating>"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 127,
+        "text": "* <https://www.kaggle.com/competitions/google-quest-challenge>"
+      }
+    ],
+    "hardcoded_paths": [
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 34,
+        "text": "workspace under `/mnt/zindi`:"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 37,
+        "text": "/mnt/zindi/"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 92,
+        "text": "--dataset-jsonl /mnt/zindi/data/train_exp0.jsonl \\"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 93,
+        "text": "--out-dir       /mnt/zindi/adapters/exp0"
+      },
+      {
+        "file": "Nailiw_Solution/recipes/_template.yaml",
+        "line": 8,
+        "text": "base_model: /mnt/zindi/models/base/<base-folder>"
+      },
+      {
+        "file": "Nailiw_Solution/recipes/exp0.yaml",
+        "line": 7,
+        "text": "base_model: /mnt/zindi/models/base/Qwen3.5-27B"
+      },
+      {
+        "file": "Nailiw_Solution/recipes/exp1.yaml",
+        "line": 7,
+        "text": "base_model: /mnt/zindi/models/base/Qwen3.5-27B"
+      },
+      {
+        "file": "Nailiw_Solution/recipes/exp2.yaml",
+        "line": 7,
+        "text": "base_model: /mnt/zindi/models/base/Qwen3.5-27B"
+      },
+      {
+        "file": "Nailiw_Solution/recipes/exp3.yaml",
+        "line": 7,
+        "text": "base_model: /mnt/zindi/models/base/Qwen3.6-27B"
+      },
+      {
+        "file": "Nailiw_Solution/recipes/exp4.yaml",
+        "line": 7,
+        "text": "base_model: /mnt/zindi/models/base/Qwen3.6-27B"
+      },
+      {
+        "file": "Nailiw_Solution/recipes/exp5.yaml",
+        "line": 7,
+        "text": "base_model: /mnt/zindi/models/base/Qwen3.6-27B"
+      },
+      {
+        "file": "Nailiw_Solution/recipes/exp6.yaml",
+        "line": 7,
+        "text": "base_model: /mnt/zindi/models/base/Qwen3.5-9B"
+      },
+      {
+        "file": "Nailiw_Solution/recipes/exp7.yaml",
+        "line": 7,
+        "text": "base_model: /mnt/zindi/models/base/Qwen3.5-9B"
+      },
+      {
+        "file": "Nailiw_Solution/recipes/exp8.yaml",
+        "line": 7,
+        "text": "base_model: /mnt/zindi/models/base/gemma-3-27b-it"
+      },
+      {
+        "file": "Nailiw_Solution/recipes/exp9.yaml",
+        "line": 7,
+        "text": "base_model: /mnt/zindi/models/base/gemma-3-27b-it"
+      },
+      {
+        "file": "Nailiw_Solution/scripts/run_all.sh",
+        "line": 9,
+        "text": "WORK=\"${WORK:-/mnt/zindi}\""
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 34,
+        "text": "workspace under `/mnt/zindi`:"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 37,
+        "text": "/mnt/zindi/"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 92,
+        "text": "--dataset-jsonl /mnt/zindi/data/train_exp0.jsonl \\"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 93,
+        "text": "--out-dir       /mnt/zindi/adapters/exp0"
+      }
+    ],
+    "gpu_terms": [
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 54,
+        "text": "separation between Unsloth training, vLLM serving and CPU-only"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 68,
+        "text": "Pinned versions live in `requirements/*.txt`. CUDA 12.4 wheels are"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 71,
+        "text": "## 4. [Nailiw] - SFT (unsloth)"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 73,
+        "text": "Each candidate is trained by `stages/03_unsloth_finetune.py`, a thin"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 74,
+        "text": "class around `unsloth.FastLanguageModel` + `trl.SFTTrainer`. The"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 90,
+        "text": "python stages/03_unsloth_finetune.py \\"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 98,
+        "text": "`stages/04_vllm_generate.py` re-retrieves the exemplars for the test"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 99,
+        "text": "split, re-renders the Markdown prompt, and feeds it to a vLLM engine"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 130,
+        "text": "and to the open-source maintainers of Unsloth, vLLM, AfriE5, PEFT and"
+      },
+      {
+        "file": "Nailiw_Solution/lib/retrieval.py",
+        "line": 25,
+        "text": "device: str = \"cuda\","
+      },
+      {
+        "file": "Nailiw_Solution/pyproject.toml",
+        "line": 8,
+        "text": "description = \"Multilingual SRH-QA via Unsloth LoRA + chrF reciprocal-rank fusion\""
+      },
+      {
+        "file": "Nailiw_Solution/requirements/serve.txt",
+        "line": 1,
+        "text": "# Inference phase (vLLM). Install into a fresh python -m venv:"
+      },
+      {
+        "file": "Nailiw_Solution/requirements/serve.txt",
+        "line": 7,
+        "text": "vllm==0.6.4.post1"
+      },
+      {
+        "file": "Nailiw_Solution/requirements/train.txt",
+        "line": 1,
+        "text": "# Training phase (Unsloth). Install into a fresh python -m venv:"
+      },
+      {
+        "file": "Nailiw_Solution/requirements/train.txt",
+        "line": 7,
+        "text": "unsloth>=2025.5.0"
+      },
+      {
+        "file": "Nailiw_Solution/scripts/run_all.sh",
+        "line": 66,
+        "text": "python \"${ROOT}/stages/03_unsloth_finetune.py\" \\"
+      },
+      {
+        "file": "Nailiw_Solution/scripts/run_all.sh",
+        "line": 75,
+        "text": "python \"${ROOT}/stages/04_vllm_generate.py\" \\"
+      },
+      {
+        "file": "Nailiw_Solution/stages/03_unsloth_finetune.py",
+        "line": 2,
+        "text": "\"\"\"Stage 03 — Unsloth LoRA fine-tune driven by a recipe YAML.\"\"\""
+      },
+      {
+        "file": "Nailiw_Solution/stages/03_unsloth_finetune.py",
+        "line": 22,
+        "text": "\"\"\"Encapsulates an Unsloth FastLanguageModel run.\"\"\""
+      },
+      {
+        "file": "Nailiw_Solution/stages/03_unsloth_finetune.py",
+        "line": 30,
+        "text": "from unsloth import FastLanguageModel  # local import"
+      },
+      {
+        "file": "Nailiw_Solution/stages/03_unsloth_finetune.py",
+        "line": 45,
+        "text": "use_gradient_checkpointing=\"unsloth\","
+      },
+      {
+        "file": "Nailiw_Solution/stages/04_vllm_generate.py",
+        "line": 2,
+        "text": "\"\"\"Stage 04 — batched vLLM generation against a LoRA adapter.\"\"\""
+      },
+      {
+        "file": "Nailiw_Solution/stages/04_vllm_generate.py",
+        "line": 25,
+        "text": "\"\"\"Glue around vllm.LLM that knows how to load Nailiw's recipe.\"\"\""
+      },
+      {
+        "file": "Nailiw_Solution/stages/04_vllm_generate.py",
+        "line": 33,
+        "text": "from vllm import LLM, SamplingParams"
+      },
+      {
+        "file": "Nailiw_Solution/stages/04_vllm_generate.py",
+        "line": 34,
+        "text": "from vllm.lora.request import LoRARequest"
+      },
+      {
+        "file": "Nailiw_Solution/stages/04_vllm_generate.py",
+        "line": 38,
+        "text": "tensor_parallel_size=self.tp_size,"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 54,
+        "text": "separation between Unsloth training, vLLM serving and CPU-only"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 68,
+        "text": "Pinned versions live in `requirements/*.txt`. CUDA 12.4 wheels are"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 71,
+        "text": "## 4. [Nailiw] - SFT (unsloth)"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 73,
+        "text": "Each candidate is trained by `stages/03_unsloth_finetune.py`, a thin"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 74,
+        "text": "class around `unsloth.FastLanguageModel` + `trl.SFTTrainer`. The"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 90,
+        "text": "python stages/03_unsloth_finetune.py \\"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 98,
+        "text": "`stages/04_vllm_generate.py` re-retrieves the exemplars for the test"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 99,
+        "text": "split, re-renders the Markdown prompt, and feeds it to a vLLM engine"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 130,
+        "text": "and to the open-source maintainers of Unsloth, vLLM, AfriE5, PEFT and"
+      },
+      {
+        "file": "pyproject - Hùng Phạm Vũ.toml",
+        "line": 8,
+        "text": "description = \"Multilingual SRH-QA via Unsloth LoRA + chrF reciprocal-rank fusion\""
+      }
+    ],
+    "suspicious_names": [
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 3,
+        "text": "## 1. [Nailiw] - Solution"
+      },
+      {
+        "file": "Nailiw_Solution/README.md",
+        "line": 28,
+        "text": "cross-subset leakage."
+      },
+      {
+        "file": "Nailiw_Solution/lib/prompts.py",
+        "line": 59,
+        "text": "f\"Treat the Sources block as the only legitimate ground truth: lift exact \""
+      },
+      {
+        "file": "Nailiw_Solution/lib/prompts.py",
+        "line": 60,
+        "text": "f\"wording from it where it answers the question, do not insert disclaimers, \""
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 3,
+        "text": "## 1. [Nailiw] - Solution"
+      },
+      {
+        "file": "README - Hùng Phạm Vũ.md",
+        "line": 28,
+        "text": "cross-subset leakage."
+      }
+    ]
+  },
+  "conflict_of_interest": false,
+  "submission_type": "FULL_REPRODUCIBLE_SOLUTION"
+}

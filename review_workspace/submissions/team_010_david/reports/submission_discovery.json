@@ -1,0 +1,2698 @@
+{
+  "original_path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#10 David",
+  "folder_name": "#10 David",
+  "team_id": "team_010_david",
+  "participant_name": "David",
+  "leaderboard_rank": 10,
+  "file_count": 98,
+  "total_size_bytes": 5123982,
+  "total_size": "4.9 MB",
+  "suffix_counts": {
+    ".csv": 1,
+    ".json": 1,
+    ".pdf": 1,
+    ".py": 89,
+    ".sh": 4,
+    ".txt": 1,
+    "[none]": 1
+  },
+  "files": [
+    {
+      "path": ".DS_Store",
+      "name": ".DS_Store",
+      "suffix": "",
+      "size_bytes": 6148,
+      "size": "6.0 KB",
+      "executable": false
+    },
+    {
+      "path": "DOCUMENTATION - David L.pdf",
+      "name": "DOCUMENTATION - David L.pdf",
+      "suffix": ".pdf",
+      "size_bytes": 71410,
+      "size": "69.7 KB",
+      "executable": false
+    },
+    {
+      "path": "requirements - David L.txt",
+      "name": "requirements - David L.txt",
+      "suffix": ".txt",
+      "size_bytes": 493,
+      "size": "493 B",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/reproduce.sh",
+      "name": "reproduce.sh",
+      "suffix": ".sh",
+      "size_bytes": 9285,
+      "size": "9.1 KB",
+      "executable": true
+    },
+    {
+      "path": "submission - David L/scripts/aya101_feas.py",
+      "name": "aya101_feas.py",
+      "suffix": ".py",
+      "size_bytes": 1572,
+      "size": "1.5 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/blend_config_v4.json",
+      "name": "blend_config_v4.json",
+      "suffix": ".json",
+      "size_bytes": 491,
+      "size": "491 B",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_ensemble_submission.py",
+      "name": "build_ensemble_submission.py",
+      "suffix": ".py",
+      "size_bytes": 5522,
+      "size": "5.4 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_hash_family_augmentation.py",
+      "name": "build_hash_family_augmentation.py",
+      "suffix": ".py",
+      "size_bytes": 8616,
+      "size": "8.4 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_hybrid_submission.py",
+      "name": "build_hybrid_submission.py",
+      "suffix": ".py",
+      "size_bytes": 5447,
+      "size": "5.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_mistral_sft.py",
+      "name": "build_mistral_sft.py",
+      "suffix": ".py",
+      "size_bytes": 1741,
+      "size": "1.7 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_mother_sft.py",
+      "name": "build_mother_sft.py",
+      "suffix": ".py",
+      "size_bytes": 2960,
+      "size": "2.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_pdf.py",
+      "name": "build_pdf.py",
+      "suffix": ".py",
+      "size_bytes": 2305,
+      "size": "2.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v13.py",
+      "name": "build_v13.py",
+      "suffix": ".py",
+      "size_bytes": 1220,
+      "size": "1.2 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v14_judgecol.py",
+      "name": "build_v14_judgecol.py",
+      "suffix": ".py",
+      "size_bytes": 4374,
+      "size": "4.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v15.py",
+      "name": "build_v15.py",
+      "suffix": ".py",
+      "size_bytes": 1329,
+      "size": "1.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v15_judgecol.py",
+      "name": "build_v15_judgecol.py",
+      "suffix": ".py",
+      "size_bytes": 4404,
+      "size": "4.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v16.py",
+      "name": "build_v16.py",
+      "suffix": ".py",
+      "size_bytes": 1808,
+      "size": "1.8 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v17.py",
+      "name": "build_v17.py",
+      "suffix": ".py",
+      "size_bytes": 3166,
+      "size": "3.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v17_judgecol.py",
+      "name": "build_v17_judgecol.py",
+      "suffix": ".py",
+      "size_bytes": 4600,
+      "size": "4.5 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v18.py",
+      "name": "build_v18.py",
+      "suffix": ".py",
+      "size_bytes": 1908,
+      "size": "1.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v19.py",
+      "name": "build_v19.py",
+      "suffix": ".py",
+      "size_bytes": 1387,
+      "size": "1.4 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v20.py",
+      "name": "build_v20.py",
+      "suffix": ".py",
+      "size_bytes": 1770,
+      "size": "1.7 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v21.py",
+      "name": "build_v21.py",
+      "suffix": ".py",
+      "size_bytes": 3161,
+      "size": "3.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v21_judgecol.py",
+      "name": "build_v21_judgecol.py",
+      "suffix": ".py",
+      "size_bytes": 4567,
+      "size": "4.5 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v23.py",
+      "name": "build_v23.py",
+      "suffix": ".py",
+      "size_bytes": 3243,
+      "size": "3.2 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v23_judgecol.py",
+      "name": "build_v23_judgecol.py",
+      "suffix": ".py",
+      "size_bytes": 4609,
+      "size": "4.5 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v24.py",
+      "name": "build_v24.py",
+      "suffix": ".py",
+      "size_bytes": 3097,
+      "size": "3.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v24_judgecol.py",
+      "name": "build_v24_judgecol.py",
+      "suffix": ".py",
+      "size_bytes": 4405,
+      "size": "4.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v25.py",
+      "name": "build_v25.py",
+      "suffix": ".py",
+      "size_bytes": 3248,
+      "size": "3.2 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v25_judgecol.py",
+      "name": "build_v25_judgecol.py",
+      "suffix": ".py",
+      "size_bytes": 4598,
+      "size": "4.5 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v26.py",
+      "name": "build_v26.py",
+      "suffix": ".py",
+      "size_bytes": 1926,
+      "size": "1.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_v7_testpool.py",
+      "name": "build_v7_testpool.py",
+      "suffix": ".py",
+      "size_bytes": 5382,
+      "size": "5.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/chain_qwen3.sh",
+      "name": "chain_qwen3.sh",
+      "suffix": ".sh",
+      "size_bytes": 1342,
+      "size": "1.3 KB",
+      "executable": true
+    },
+    {
+      "path": "submission - David L/scripts/chain_v13.sh",
+      "name": "chain_v13.sh",
+      "suffix": ".sh",
+      "size_bytes": 1128,
+      "size": "1.1 KB",
+      "executable": true
+    },
+    {
+      "path": "submission - David L/scripts/chain_v25.sh",
+      "name": "chain_v25.sh",
+      "suffix": ".sh",
+      "size_bytes": 2842,
+      "size": "2.8 KB",
+      "executable": true
+    },
+    {
+      "path": "submission - David L/scripts/compute_blend_scores_test.py",
+      "name": "compute_blend_scores_test.py",
+      "suffix": ".py",
+      "size_bytes": 2234,
+      "size": "2.2 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/compute_bpe_budget.py",
+      "name": "compute_bpe_budget.py",
+      "suffix": ".py",
+      "size_bytes": 2320,
+      "size": "2.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/compute_lug40_scores.py",
+      "name": "compute_lug40_scores.py",
+      "suffix": ".py",
+      "size_bytes": 1983,
+      "size": "1.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/data_prep.py",
+      "name": "data_prep.py",
+      "suffix": ".py",
+      "size_bytes": 4029,
+      "size": "3.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/deploy_lug_answer_ce.py",
+      "name": "deploy_lug_answer_ce.py",
+      "suffix": ".py",
+      "size_bytes": 3684,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/deploy_sel_answer_ce.py",
+      "name": "deploy_sel_answer_ce.py",
+      "suffix": ".py",
+      "size_bytes": 5235,
+      "size": "5.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/eda.py",
+      "name": "eda.py",
+      "suffix": ".py",
+      "size_bytes": 6313,
+      "size": "6.2 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/eval_afrolm.py",
+      "name": "eval_afrolm.py",
+      "suffix": ".py",
+      "size_bytes": 5791,
+      "size": "5.7 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/eval_aya101_aka.py",
+      "name": "eval_aya101_aka.py",
+      "suffix": ".py",
+      "size_bytes": 3601,
+      "size": "3.5 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/eval_rouge.py",
+      "name": "eval_rouge.py",
+      "suffix": ".py",
+      "size_bytes": 3072,
+      "size": "3.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/eval_v1_val.py",
+      "name": "eval_v1_val.py",
+      "suffix": ".py",
+      "size_bytes": 2210,
+      "size": "2.2 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_aya101_aka.py",
+      "name": "exp_aya101_aka.py",
+      "suffix": ".py",
+      "size_bytes": 3191,
+      "size": "3.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_blend_select.py",
+      "name": "exp_blend_select.py",
+      "suffix": ".py",
+      "size_bytes": 6733,
+      "size": "6.6 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_blend_stability.py",
+      "name": "exp_blend_stability.py",
+      "suffix": ".py",
+      "size_bytes": 2663,
+      "size": "2.6 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_crossbase3_mbr.py",
+      "name": "exp_crossbase3_mbr.py",
+      "suffix": ".py",
+      "size_bytes": 3629,
+      "size": "3.5 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_crossbase4_mbr.py",
+      "name": "exp_crossbase4_mbr.py",
+      "suffix": ".py",
+      "size_bytes": 3518,
+      "size": "3.4 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_crossbase5_mbr.py",
+      "name": "exp_crossbase5_mbr.py",
+      "suffix": ".py",
+      "size_bytes": 3746,
+      "size": "3.7 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_crossbase_mbr.py",
+      "name": "exp_crossbase_mbr.py",
+      "suffix": ".py",
+      "size_bytes": 3710,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_error_analysis.py",
+      "name": "exp_error_analysis.py",
+      "suffix": ".py",
+      "size_bytes": 8690,
+      "size": "8.5 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_judge_relfree.py",
+      "name": "exp_judge_relfree.py",
+      "suffix": ".py",
+      "size_bytes": 5179,
+      "size": "5.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_judge_sel_subsets.py",
+      "name": "exp_judge_sel_subsets.py",
+      "suffix": ".py",
+      "size_bytes": 3952,
+      "size": "3.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_judge_select.py",
+      "name": "exp_judge_select.py",
+      "suffix": ".py",
+      "size_bytes": 3447,
+      "size": "3.4 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_judge_select2.py",
+      "name": "exp_judge_select2.py",
+      "suffix": ".py",
+      "size_bytes": 4149,
+      "size": "4.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_judge_xmodel.py",
+      "name": "exp_judge_xmodel.py",
+      "suffix": ".py",
+      "size_bytes": 3190,
+      "size": "3.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_lug40_ranker.py",
+      "name": "exp_lug40_ranker.py",
+      "suffix": ".py",
+      "size_bytes": 3662,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_lug_deep.py",
+      "name": "exp_lug_deep.py",
+      "suffix": ".py",
+      "size_bytes": 5759,
+      "size": "5.6 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_lug_diag.py",
+      "name": "exp_lug_diag.py",
+      "suffix": ".py",
+      "size_bytes": 3606,
+      "size": "3.5 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_lug_push.py",
+      "name": "exp_lug_push.py",
+      "suffix": ".py",
+      "size_bytes": 4058,
+      "size": "4.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_lug_validate.py",
+      "name": "exp_lug_validate.py",
+      "suffix": ".py",
+      "size_bytes": 3047,
+      "size": "3.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_mbr_decode.py",
+      "name": "exp_mbr_decode.py",
+      "suffix": ".py",
+      "size_bytes": 8537,
+      "size": "8.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_mbr_select.py",
+      "name": "exp_mbr_select.py",
+      "suffix": ".py",
+      "size_bytes": 6176,
+      "size": "6.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_per_subset_pool.py",
+      "name": "exp_per_subset_pool.py",
+      "suffix": ".py",
+      "size_bytes": 3153,
+      "size": "3.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_percol_select.py",
+      "name": "exp_percol_select.py",
+      "suffix": ".py",
+      "size_bytes": 3322,
+      "size": "3.2 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_pool_rerank.py",
+      "name": "exp_pool_rerank.py",
+      "suffix": ".py",
+      "size_bytes": 7135,
+      "size": "7.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_rag_strongmodel.py",
+      "name": "exp_rag_strongmodel.py",
+      "suffix": ".py",
+      "size_bytes": 9030,
+      "size": "8.8 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_ranker2_ansce.py",
+      "name": "exp_ranker2_ansce.py",
+      "suffix": ".py",
+      "size_bytes": 3465,
+      "size": "3.4 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_rerank.py",
+      "name": "exp_rerank.py",
+      "suffix": ".py",
+      "size_bytes": 4844,
+      "size": "4.7 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_retriever_compare.py",
+      "name": "exp_retriever_compare.py",
+      "suffix": ".py",
+      "size_bytes": 4686,
+      "size": "4.6 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_router.py",
+      "name": "exp_router.py",
+      "suffix": ".py",
+      "size_bytes": 8345,
+      "size": "8.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_router_judge.py",
+      "name": "exp_router_judge.py",
+      "suffix": ".py",
+      "size_bytes": 7186,
+      "size": "7.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_router_judge_deploy.py",
+      "name": "exp_router_judge_deploy.py",
+      "suffix": ".py",
+      "size_bytes": 5790,
+      "size": "5.7 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/fetch_external_mother.py",
+      "name": "fetch_external_mother.py",
+      "suffix": ".py",
+      "size_bytes": 1467,
+      "size": "1.4 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/hash_anchored_analysis.py",
+      "name": "hash_anchored_analysis.py",
+      "suffix": ".py",
+      "size_bytes": 4188,
+      "size": "4.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/infer.py",
+      "name": "infer.py",
+      "suffix": ".py",
+      "size_bytes": 8223,
+      "size": "8.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/infer_rag.py",
+      "name": "infer_rag.py",
+      "suffix": ".py",
+      "size_bytes": 12160,
+      "size": "11.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/judge_proxy.py",
+      "name": "judge_proxy.py",
+      "suffix": ".py",
+      "size_bytes": 4506,
+      "size": "4.4 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/merge_lora.py",
+      "name": "merge_lora.py",
+      "suffix": ".py",
+      "size_bytes": 609,
+      "size": "609 B",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/prepare_qwen_rag_sft.py",
+      "name": "prepare_qwen_rag_sft.py",
+      "suffix": ".py",
+      "size_bytes": 3421,
+      "size": "3.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/prepare_raft_data.py",
+      "name": "prepare_raft_data.py",
+      "suffix": ".py",
+      "size_bytes": 5235,
+      "size": "5.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/rest_client.py",
+      "name": "rest_client.py",
+      "suffix": ".py",
+      "size_bytes": 287,
+      "size": "287 B",
+      "executable": true
+    },
+    {
+      "path": "submission - David L/scripts/retrieval_blend.py",
+      "name": "retrieval_blend.py",
+      "suffix": ".py",
+      "size_bytes": 3953,
+      "size": "3.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/retrieval_embed.py",
+      "name": "retrieval_embed.py",
+      "suffix": ".py",
+      "size_bytes": 7129,
+      "size": "7.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/retrieval_length_aware.py",
+      "name": "retrieval_length_aware.py",
+      "suffix": ".py",
+      "size_bytes": 8408,
+      "size": "8.2 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/retrieval_tfidf.py",
+      "name": "retrieval_tfidf.py",
+      "suffix": ".py",
+      "size_bytes": 5595,
+      "size": "5.5 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/sample_val_balanced.py",
+      "name": "sample_val_balanced.py",
+      "suffix": ".py",
+      "size_bytes": 856,
+      "size": "856 B",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/train_aya101_aka.py",
+      "name": "train_aya101_aka.py",
+      "suffix": ".py",
+      "size_bytes": 3979,
+      "size": "3.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/train_ce_answer.py",
+      "name": "train_ce_answer.py",
+      "suffix": ".py",
+      "size_bytes": 7216,
+      "size": "7.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/train_ce_reranker.py",
+      "name": "train_ce_reranker.py",
+      "suffix": ".py",
+      "size_bytes": 7114,
+      "size": "6.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/train_qlora.py",
+      "name": "train_qlora.py",
+      "suffix": ".py",
+      "size_bytes": 7466,
+      "size": "7.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/train_select_ranker.py",
+      "name": "train_select_ranker.py",
+      "suffix": ".py",
+      "size_bytes": 5588,
+      "size": "5.5 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/train_select_ranker2.py",
+      "name": "train_select_ranker2.py",
+      "suffix": ".py",
+      "size_bytes": 8310,
+      "size": "8.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/ws_client.py",
+      "name": "ws_client.py",
+      "suffix": ".py",
+      "size_bytes": 9556,
+      "size": "9.3 KB",
+      "executable": true
+    },
+    {
+      "path": "submission_v23_judgecol - David L.csv",
+      "name": "submission_v23_judgecol - David L.csv",
+      "suffix": ".csv",
+      "size_bytes": 4635142,
+      "size": "4.4 MB",
+      "executable": false
+    }
+  ],
+  "largest_files": [
+    {
+      "path": "submission_v23_judgecol - David L.csv",
+      "name": "submission_v23_judgecol - David L.csv",
+      "suffix": ".csv",
+      "size_bytes": 4635142,
+      "size": "4.4 MB",
+      "executable": false
+    },
+    {
+      "path": "DOCUMENTATION - David L.pdf",
+      "name": "DOCUMENTATION - David L.pdf",
+      "suffix": ".pdf",
+      "size_bytes": 71410,
+      "size": "69.7 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/infer_rag.py",
+      "name": "infer_rag.py",
+      "suffix": ".py",
+      "size_bytes": 12160,
+      "size": "11.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/ws_client.py",
+      "name": "ws_client.py",
+      "suffix": ".py",
+      "size_bytes": 9556,
+      "size": "9.3 KB",
+      "executable": true
+    },
+    {
+      "path": "submission - David L/reproduce.sh",
+      "name": "reproduce.sh",
+      "suffix": ".sh",
+      "size_bytes": 9285,
+      "size": "9.1 KB",
+      "executable": true
+    },
+    {
+      "path": "submission - David L/scripts/exp_rag_strongmodel.py",
+      "name": "exp_rag_strongmodel.py",
+      "suffix": ".py",
+      "size_bytes": 9030,
+      "size": "8.8 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_error_analysis.py",
+      "name": "exp_error_analysis.py",
+      "suffix": ".py",
+      "size_bytes": 8690,
+      "size": "8.5 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/build_hash_family_augmentation.py",
+      "name": "build_hash_family_augmentation.py",
+      "suffix": ".py",
+      "size_bytes": 8616,
+      "size": "8.4 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_mbr_decode.py",
+      "name": "exp_mbr_decode.py",
+      "suffix": ".py",
+      "size_bytes": 8537,
+      "size": "8.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/retrieval_length_aware.py",
+      "name": "retrieval_length_aware.py",
+      "suffix": ".py",
+      "size_bytes": 8408,
+      "size": "8.2 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_router.py",
+      "name": "exp_router.py",
+      "suffix": ".py",
+      "size_bytes": 8345,
+      "size": "8.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/train_select_ranker2.py",
+      "name": "train_select_ranker2.py",
+      "suffix": ".py",
+      "size_bytes": 8310,
+      "size": "8.1 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/infer.py",
+      "name": "infer.py",
+      "suffix": ".py",
+      "size_bytes": 8223,
+      "size": "8.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/train_qlora.py",
+      "name": "train_qlora.py",
+      "suffix": ".py",
+      "size_bytes": 7466,
+      "size": "7.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/train_ce_answer.py",
+      "name": "train_ce_answer.py",
+      "suffix": ".py",
+      "size_bytes": 7216,
+      "size": "7.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_router_judge.py",
+      "name": "exp_router_judge.py",
+      "suffix": ".py",
+      "size_bytes": 7186,
+      "size": "7.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_pool_rerank.py",
+      "name": "exp_pool_rerank.py",
+      "suffix": ".py",
+      "size_bytes": 7135,
+      "size": "7.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/retrieval_embed.py",
+      "name": "retrieval_embed.py",
+      "suffix": ".py",
+      "size_bytes": 7129,
+      "size": "7.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/train_ce_reranker.py",
+      "name": "train_ce_reranker.py",
+      "suffix": ".py",
+      "size_bytes": 7114,
+      "size": "6.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission - David L/scripts/exp_blend_select.py",
+      "name": "exp_blend_select.py",
+      "suffix": ".py",
+      "size_bytes": 6733,
+      "size": "6.6 KB",
+      "executable": false
+    }
+  ],
+  "categories": {
+    "readme_files": [],
+    "documentation_files": [
+      "DOCUMENTATION - David L.pdf"
+    ],
+    "requirements_files": [
+      "requirements - David L.txt"
+    ],
+    "environment_files": [],
+    "notebooks": [],
+    "python_scripts": [
+      "submission - David L/scripts/aya101_feas.py",
+      "submission - David L/scripts/build_ensemble_submission.py",
+      "submission - David L/scripts/build_hash_family_augmentation.py",
+      "submission - David L/scripts/build_hybrid_submission.py",
+      "submission - David L/scripts/build_mistral_sft.py",
+      "submission - David L/scripts/build_mother_sft.py",
+      "submission - David L/scripts/build_pdf.py",
+      "submission - David L/scripts/build_v13.py",
+      "submission - David L/scripts/build_v14_judgecol.py",
+      "submission - David L/scripts/build_v15.py",
+      "submission - David L/scripts/build_v15_judgecol.py",
+      "submission - David L/scripts/build_v16.py",
+      "submission - David L/scripts/build_v17.py",
+      "submission - David L/scripts/build_v17_judgecol.py",
+      "submission - David L/scripts/build_v18.py",
+      "submission - David L/scripts/build_v19.py",
+      "submission - David L/scripts/build_v20.py",
+      "submission - David L/scripts/build_v21.py",
+      "submission - David L/scripts/build_v21_judgecol.py",
+      "submission - David L/scripts/build_v23.py",
+      "submission - David L/scripts/build_v23_judgecol.py",
+      "submission - David L/scripts/build_v24.py",
+      "submission - David L/scripts/build_v24_judgecol.py",
+      "submission - David L/scripts/build_v25.py",
+      "submission - David L/scripts/build_v25_judgecol.py",
+      "submission - David L/scripts/build_v26.py",
+      "submission - David L/scripts/build_v7_testpool.py",
+      "submission - David L/scripts/compute_blend_scores_test.py",
+      "submission - David L/scripts/compute_bpe_budget.py",
+      "submission - David L/scripts/compute_lug40_scores.py",
+      "submission - David L/scripts/data_prep.py",
+      "submission - David L/scripts/deploy_lug_answer_ce.py",
+      "submission - David L/scripts/deploy_sel_answer_ce.py",
+      "submission - David L/scripts/eda.py",
+      "submission - David L/scripts/eval_afrolm.py",
+      "submission - David L/scripts/eval_aya101_aka.py",
+      "submission - David L/scripts/eval_rouge.py",
+      "submission - David L/scripts/eval_v1_val.py",
+      "submission - David L/scripts/exp_aya101_aka.py",
+      "submission - David L/scripts/exp_blend_select.py",
+      "submission - David L/scripts/exp_blend_stability.py",
+      "submission - David L/scripts/exp_crossbase3_mbr.py",
+      "submission - David L/scripts/exp_crossbase4_mbr.py",
+      "submission - David L/scripts/exp_crossbase5_mbr.py",
+      "submission - David L/scripts/exp_crossbase_mbr.py",
+      "submission - David L/scripts/exp_error_analysis.py",
+      "submission - David L/scripts/exp_judge_relfree.py",
+      "submission - David L/scripts/exp_judge_sel_subsets.py",
+      "submission - David L/scripts/exp_judge_select.py",
+      "submission - David L/scripts/exp_judge_select2.py",
+      "submission - David L/scripts/exp_judge_xmodel.py",
+      "submission - David L/scripts/exp_lug40_ranker.py",
+      "submission - David L/scripts/exp_lug_deep.py",
+      "submission - David L/scripts/exp_lug_diag.py",
+      "submission - David L/scripts/exp_lug_push.py",
+      "submission - David L/scripts/exp_lug_validate.py",
+      "submission - David L/scripts/exp_mbr_decode.py",
+      "submission - David L/scripts/exp_mbr_select.py",
+      "submission - David L/scripts/exp_per_subset_pool.py",
+      "submission - David L/scripts/exp_percol_select.py",
+      "submission - David L/scripts/exp_pool_rerank.py",
+      "submission - David L/scripts/exp_rag_strongmodel.py",
+      "submission - David L/scripts/exp_ranker2_ansce.py",
+      "submission - David L/scripts/exp_rerank.py",
+      "submission - David L/scripts/exp_retriever_compare.py",
+      "submission - David L/scripts/exp_router.py",
+      "submission - David L/scripts/exp_router_judge.py",
+      "submission - David L/scripts/exp_router_judge_deploy.py",
+      "submission - David L/scripts/fetch_external_mother.py",
+      "submission - David L/scripts/hash_anchored_analysis.py",
+      "submission - David L/scripts/infer.py",
+      "submission - David L/scripts/infer_rag.py",
+      "submission - David L/scripts/judge_proxy.py",
+      "submission - David L/scripts/merge_lora.py",
+      "submission - David L/scripts/prepare_qwen_rag_sft.py",
+      "submission - David L/scripts/prepare_raft_data.py",
+      "submission - David L/scripts/rest_client.py",
+      "submission - David L/scripts/retrieval_blend.py",
+      "submission - David L/scripts/retrieval_embed.py",
+      "submission - David L/scripts/retrieval_length_aware.py",
+      "submission - David L/scripts/retrieval_tfidf.py",
+      "submission - David L/scripts/sample_val_balanced.py",
+      "submission - David L/scripts/train_aya101_aka.py",
+      "submission - David L/scripts/train_ce_answer.py",
+      "submission - David L/scripts/train_ce_reranker.py",
+      "submission - David L/scripts/train_qlora.py",
+      "submission - David L/scripts/train_select_ranker.py",
+      "submission - David L/scripts/train_select_ranker2.py",
+      "submission - David L/scripts/ws_client.py"
+    ],
+    "shell_scripts": [
+      "submission - David L/reproduce.sh",
+      "submission - David L/scripts/chain_qwen3.sh",
+      "submission - David L/scripts/chain_v13.sh",
+      "submission - David L/scripts/chain_v25.sh"
+    ],
+    "training_code": [
+      "submission - David L/scripts/build_mistral_sft.py",
+      "submission - David L/scripts/build_mother_sft.py",
+      "submission - David L/scripts/prepare_qwen_rag_sft.py",
+      "submission - David L/scripts/train_aya101_aka.py",
+      "submission - David L/scripts/train_ce_answer.py",
+      "submission - David L/scripts/train_ce_reranker.py",
+      "submission - David L/scripts/train_qlora.py",
+      "submission - David L/scripts/train_select_ranker.py",
+      "submission - David L/scripts/train_select_ranker2.py"
+    ],
+    "inference_code": [
+      "submission - David L/reproduce.sh",
+      "submission - David L/scripts/infer.py",
+      "submission - David L/scripts/infer_rag.py"
+    ],
+    "evaluation_code": [
+      "submission - David L/scripts/compute_blend_scores_test.py",
+      "submission - David L/scripts/compute_lug40_scores.py",
+      "submission - David L/scripts/eval_afrolm.py",
+      "submission - David L/scripts/eval_aya101_aka.py",
+      "submission - David L/scripts/eval_rouge.py",
+      "submission - David L/scripts/eval_v1_val.py",
+      "submission - David L/scripts/retrieval_blend.py",
+      "submission - David L/scripts/retrieval_embed.py",
+      "submission - David L/scripts/retrieval_length_aware.py",
+      "submission - David L/scripts/retrieval_tfidf.py"
+    ],
+    "model_files": [],
+    "tokenizer_files": [],
+    "config_files": [
+      "submission - David L/scripts/blend_config_v4.json"
+    ],
+    "prediction_files": [
+      "submission_v23_judgecol - David L.csv"
+    ],
+    "logs": [],
+    "data_files": [
+      "submission - David L/scripts/blend_config_v4.json",
+      "submission_v23_judgecol - David L.csv"
+    ],
+    "archives": [],
+    "hidden_files": [
+      ".DS_Store"
+    ],
+    "large_files": [],
+    "suspicious_files": [],
+    "cache_files": []
+  },
+  "entrypoint_candidates": [
+    "submission - David L/reproduce.sh",
+    "submission - David L/scripts/infer.py",
+    "submission - David L/scripts/infer_rag.py"
+  ],
+  "model_references": [
+    "0.347/0.422",
+    "0.41/0.51",
+    "0.5/0.5",
+    "0.682/0.6076",
+    "10.7910/DVN",
+    "110/374",
+    "187/744",
+    "ADAPTER/adapter_config.json",
+    "Aka/Eng_Gha",
+    "Aka_Gha/Lug_Uga",
+    "Akan/Luganda",
+    "Akan/Twi-capable",
+    "Amharic/Akan",
+    "BAAI/bge-m3",
+    "BAAI/bge-reranker-v2-m3",
+    "CPU/disk",
+    "Cohere2/Aya",
+    "CohereLabs/aya-101",
+    "CohereLabs/aya-expanse-8b",
+    "Davlan/afro-xlmr-large-76L",
+    "Documents/multilingual-health-question-answering",
+    "Eng_Gha/Eng_Eth",
+    "Eng_Ken/Lug_Uga",
+    "Eng_Ken/Uga",
+    "Eng_Uga/Eng_Ken",
+    "L/adapters",
+    "L/emb_cache",
+    "L/log_v25_build.txt",
+    "L/log_v25_gemma_gen.txt",
+    "L/log_v25_gemma_train.txt",
+    "L/log_v25_judgecol.txt",
+    "L/log_v25_mistral_gen.txt",
+    "L/log_v25_mistral_train.txt",
+    "L/log_v25_qwen3_gen.txt",
+    "L/log_v25_qwen3_train.txt",
+    "L/log_v25_step0.txt",
+    "L/reproduce.sh",
+    "L/scripts",
+    "L/sft_data",
+    "LaTeX/mermaid",
+    "Luganda/Swahili",
+    "MOTHER/mother_qa_pairs.json",
+    "Mozilla/5.0",
+    "Qwen/Gemma",
+    "Qwen/Qwen2.5-14B-Instruct",
+    "Qwen/Qwen2.5-7B-Instruct",
+    "Qwen/Qwen3-14B",
+    "Qwen3/Gemma",
+    "R/X",
+    "R1/RL",
+    "RL/2",
+    "Retrieval/embedding",
+    "STI/HIV",
+    "Testing/debugging",
+    "Train/Val",
+    "U/A",
+    "Val/Test",
+    "access/datafile",
+    "aya_expanse_8b_qlora_v1/final",
+    "base/judge",
+    "bin/bash",
+    "bonadossou/afrolm_active_learning",
+    "build_v15/_v17",
+    "clustered/duplicated",
+    "conda/MKL",
+    "dataverse.harvard.edu/api",
+    "deep/ambiguous",
+    "dev/null",
+    "download.pytorch.org/whl",
+    "dropna/empty",
+    "emb_cache/blend_scores_test_",
+    "eta/60",
+    "folds/seed",
+    "gemma3_12b_qlora_rag/final",
+    "gemma3_12b_qlora_rag_final/final",
+    "gen/sel",
+    "home/davidlow",
+    "in/out",
+    "input/output",
+    "intfloat/multilingual-e5-large"
+  ],
+  "gpu_required_likely": true,
+  "cpu_fallback_detected": false,
+  "internet_calls_detected": true,
+  "api_calls_detected": true,
+  "findings": {
+    "api_calls": [
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 89,
+        "text": "#   train-only (n=16 decode). Together they form v23's 4-way cross-base pool."
+      }
+    ],
+    "network_calls": [
+      {
+        "file": "requirements - David L.txt",
+        "line": 3,
+        "text": "#   pip install torch==2.9.0 --index-url https://download.pytorch.org/whl/cu128"
+      },
+      {
+        "file": "submission - David L/scripts/fetch_external_mother.py",
+        "line": 18,
+        "text": "import urllib.request"
+      },
+      {
+        "file": "submission - David L/scripts/fetch_external_mother.py",
+        "line": 23,
+        "text": "URL = \"https://dataverse.harvard.edu/api/access/datafile/10775403\""
+      },
+      {
+        "file": "submission - David L/scripts/fetch_external_mother.py",
+        "line": 30,
+        "text": "req = urllib.request.Request(URL, headers=UA)"
+      },
+      {
+        "file": "submission - David L/scripts/fetch_external_mother.py",
+        "line": 31,
+        "text": "raw = urllib.request.urlopen(req, timeout=60).read()"
+      }
+    ],
+    "hardcoded_paths": [
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 25,
+        "text": "export HF_HUB_CACHE=${HF_HUB_CACHE:-/mnt/docker/hf_cache}   # big bases live here (home disk is small)"
+      },
+      {
+        "file": "submission - David L/scripts/aya101_feas.py",
+        "line": 5,
+        "text": "DATA=\"/home/davidlow/Documents/multilingual-health-question-answering\""
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 28,
+        "text": "DATA_DIR = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_hash_family_augmentation.py",
+        "line": 39,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_hybrid_submission.py",
+        "line": 17,
+        "text": "DATA_DIR = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_mistral_sft.py",
+        "line": 17,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_mother_sft.py",
+        "line": 30,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v13.py",
+        "line": 11,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v14_judgecol.py",
+        "line": 26,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v15.py",
+        "line": 13,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v15_judgecol.py",
+        "line": 26,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v16.py",
+        "line": 15,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v17.py",
+        "line": 20,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v17_judgecol.py",
+        "line": 26,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v18.py",
+        "line": 17,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v19.py",
+        "line": 12,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v20.py",
+        "line": 14,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v21.py",
+        "line": 19,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v21_judgecol.py",
+        "line": 23,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v23.py",
+        "line": 19,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v23_judgecol.py",
+        "line": 23,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v24.py",
+        "line": 20,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v24_judgecol.py",
+        "line": 19,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v25.py",
+        "line": 19,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v25_judgecol.py",
+        "line": 23,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v26.py",
+        "line": 24,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v7_testpool.py",
+        "line": 31,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/chain_qwen3.sh",
+        "line": 5,
+        "text": "export HF_HUB_CACHE=/mnt/docker/hf_cache"
+      },
+      {
+        "file": "submission - David L/scripts/chain_v25.sh",
+        "line": 8,
+        "text": "export HF_HUB_CACHE=/mnt/docker/hf_cache MKL_THREADING_LAYER=GNU PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True"
+      },
+      {
+        "file": "submission - David L/scripts/compute_blend_scores_test.py",
+        "line": 18,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/compute_bpe_budget.py",
+        "line": 16,
+        "text": "DATA_DIR = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/compute_lug40_scores.py",
+        "line": 14,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/data_prep.py",
+        "line": 18,
+        "text": "DATA_DIR = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/deploy_lug_answer_ce.py",
+        "line": 19,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/deploy_sel_answer_ce.py",
+        "line": 24,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/eda.py",
+        "line": 15,
+        "text": "DATA_DIR = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/eval_afrolm.py",
+        "line": 22,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/eval_aya101_aka.py",
+        "line": 23,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/eval_v1_val.py",
+        "line": 10,
+        "text": "DATA_DIR = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_aya101_aka.py",
+        "line": 22,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_blend_select.py",
+        "line": 32,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_blend_stability.py",
+        "line": 18,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_crossbase3_mbr.py",
+        "line": 20,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_crossbase4_mbr.py",
+        "line": 20,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_crossbase5_mbr.py",
+        "line": 20,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_crossbase_mbr.py",
+        "line": 24,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_error_analysis.py",
+        "line": 34,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_relfree.py",
+        "line": 10,
+        "text": "HF_HUB_CACHE=/mnt/docker/hf_cache MKL_THREADING_LAYER=GNU \\"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_relfree.py",
+        "line": 24,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_sel_subsets.py",
+        "line": 23,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_select.py",
+        "line": 21,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_select2.py",
+        "line": 26,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_xmodel.py",
+        "line": 19,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_lug40_ranker.py",
+        "line": 19,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_lug_deep.py",
+        "line": 24,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_lug_diag.py",
+        "line": 18,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_lug_push.py",
+        "line": 18,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_lug_validate.py",
+        "line": 14,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_mbr_decode.py",
+        "line": 32,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_mbr_select.py",
+        "line": 32,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_per_subset_pool.py",
+        "line": 21,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_percol_select.py",
+        "line": 21,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_pool_rerank.py",
+        "line": 31,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_rag_strongmodel.py",
+        "line": 30,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_ranker2_ansce.py",
+        "line": 22,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_rerank.py",
+        "line": 21,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_retriever_compare.py",
+        "line": 30,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_router.py",
+        "line": 31,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_router_judge.py",
+        "line": 32,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_router_judge_deploy.py",
+        "line": 29,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/fetch_external_mother.py",
+        "line": 21,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/hash_anchored_analysis.py",
+        "line": 21,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/infer.py",
+        "line": 31,
+        "text": "DATA_DIR = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/infer_rag.py",
+        "line": 34,
+        "text": "DATA_DIR = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/judge_proxy.py",
+        "line": 29,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/prepare_qwen_rag_sft.py",
+        "line": 26,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/prepare_raft_data.py",
+        "line": 27,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/retrieval_blend.py",
+        "line": 31,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/retrieval_embed.py",
+        "line": 30,
+        "text": "DATA_DIR = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/retrieval_length_aware.py",
+        "line": 31,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/retrieval_tfidf.py",
+        "line": 24,
+        "text": "DATA_DIR = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/sample_val_balanced.py",
+        "line": 9,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/train_aya101_aka.py",
+        "line": 25,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/train_ce_answer.py",
+        "line": 32,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/train_ce_reranker.py",
+        "line": 29,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/train_qlora.py",
+        "line": 31,
+        "text": "DATA_DIR = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/train_select_ranker.py",
+        "line": 30,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      },
+      {
+        "file": "submission - David L/scripts/train_select_ranker2.py",
+        "line": 35,
+        "text": "DATA = Path(\"/home/davidlow/Documents/multilingual-health-question-answering\")"
+      }
+    ],
+    "gpu_terms": [
+      {
+        "file": "requirements - David L.txt",
+        "line": 1,
+        "text": "# Reproducibility environment — verified versions (RTX 5090, CUDA 13, Python 3.13)."
+      },
+      {
+        "file": "requirements - David L.txt",
+        "line": 2,
+        "text": "# torch is built for CUDA 12.8 wheels (cu128); install it from the PyTorch index first:"
+      },
+      {
+        "file": "requirements - David L.txt",
+        "line": 9,
+        "text": "bitsandbytes==0.48.2"
+      },
+      {
+        "file": "requirements - David L.txt",
+        "line": 10,
+        "text": "vllm==0.13.0"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 11,
+        "text": "# Hardware: 1x NVIDIA RTX 5090 (32 GB). Serial — the full run is ~38 h of GPU time"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 12,
+        "text": "# (4 QLoRA fine-tunes + MBR decoding + judge passes + selection arm)."
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 26,
+        "text": "export MKL_THREADING_LAYER=GNU                              # else vLLM crashes under conda/MKL"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 27,
+        "text": "export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True     # avoids OOM fragmentation"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 38,
+        "text": "# Common QLoRA hyperparameters (seed-fixed) and the gen-subset decode flags."
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 86,
+        "text": "# STAGE C — Generation: 4 cross-base QLoRA models, MBR-decoded on the gen subsets"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 92,
+        "text": "banner C \"Generation — cross-base QLoRA + MBR decode\""
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 95,
+        "text": "run python train_qlora.py --model Qwen/Qwen2.5-14B-Instruct --run-name qwen25_14b_qlora_rag_final \\"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 100,
+        "text": "--lora $L/adapters/qwen25_14b_qlora_rag_final/final $GS --n-samples 32 --tag 14b_final_test_n32"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 103,
+        "text": "run python train_qlora.py --model Qwen/Qwen3-14B --run-name qwen3_14b_qlora_rag \\"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 106,
+        "text": "--lora $L/adapters/qwen3_14b_qlora_rag/final $GS --n-samples 16 --tag qwen3_14b_final_test_n16"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 107,
+        "text": "run python train_qlora.py --model unsloth/gemma-3-12b-it --run-name gemma3_12b_qlora_rag \\"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 109,
+        "text": "run python exp_mbr_decode.py --model unsloth/gemma-3-12b-it \\"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 110,
+        "text": "--lora $L/adapters/gemma3_12b_qlora_rag/final $GS --n-samples 16 --tag gemma_final_test_n16"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 111,
+        "text": "run python train_qlora.py --model unsloth/Mistral-Nemo-Instruct-2407 --run-name mistral_nemo_qlora_rag \\"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 113,
+        "text": "run python exp_mbr_decode.py --model unsloth/Mistral-Nemo-Instruct-2407 \\"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 114,
+        "text": "--lora $L/adapters/mistral_nemo_qlora_rag/final $GS --n-samples 16 --tag mistral_final_test_n16"
+      },
+      {
+        "file": "submission - David L/scripts/aya101_feas.py",
+        "line": 2,
+        "text": "from transformers import AutoModelForSeq2SeqLM, AutoTokenizer, BitsAndBytesConfig"
+      },
+      {
+        "file": "submission - David L/scripts/aya101_feas.py",
+        "line": 8,
+        "text": "enc=SentenceTransformer(\"sentence-transformers/LaBSE\",device=\"cuda\")"
+      },
+      {
+        "file": "submission - David L/scripts/aya101_feas.py",
+        "line": 10,
+        "text": "del enc; torch.cuda.empty_cache()"
+      },
+      {
+        "file": "submission - David L/scripts/aya101_feas.py",
+        "line": 11,
+        "text": "bnb=BitsAndBytesConfig(load_in_4bit=True,bnb_4bit_quant_type=\"nf4\",bnb_4bit_compute_dtype=torch.bfloat16,bnb_4bit_use_double_quant=True)"
+      },
+      {
+        "file": "submission - David L/scripts/aya101_feas.py",
+        "line": 13,
+        "text": "t0=time.time(); m=AutoModelForSeq2SeqLM.from_pretrained(\"CohereLabs/aya-101\",quantization_config=bnb,device_map=\"cuda\"); print(f\"load {time.time()-t0:.0f}s\")"
+      },
+      {
+        "file": "submission - David L/scripts/aya101_feas.py",
+        "line": 17,
+        "text": "inp=tok(sysm+\"\\n\\n\"+user, return_tensors=\"pt\", truncation=True, max_length=2048).to(\"cuda\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_mother_sft.py",
+        "line": 52,
+        "text": "dev = \"cuda\" if torch.cuda.is_available() else \"cpu\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v14_judgecol.py",
+        "line": 54,
+        "text": "dev = \"cuda\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v14_judgecol.py",
+        "line": 67,
+        "text": "torch.cuda.empty_cache()"
+      },
+      {
+        "file": "submission - David L/scripts/build_v14_judgecol.py",
+        "line": 69,
+        "text": "from vllm import LLM, SamplingParams"
+      },
+      {
+        "file": "submission - David L/scripts/build_v14_judgecol.py",
+        "line": 71,
+        "text": "tok = AutoTokenizer.from_pretrained(\"unsloth/qwen2.5-7b-instruct\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v14_judgecol.py",
+        "line": 72,
+        "text": "llm = LLM(model=\"unsloth/qwen2.5-7b-instruct\", dtype=\"bfloat16\","
+      },
+      {
+        "file": "submission - David L/scripts/build_v15_judgecol.py",
+        "line": 54,
+        "text": "dev = \"cuda\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v15_judgecol.py",
+        "line": 67,
+        "text": "torch.cuda.empty_cache()"
+      },
+      {
+        "file": "submission - David L/scripts/build_v15_judgecol.py",
+        "line": 69,
+        "text": "from vllm import LLM, SamplingParams"
+      },
+      {
+        "file": "submission - David L/scripts/build_v15_judgecol.py",
+        "line": 71,
+        "text": "tok = AutoTokenizer.from_pretrained(\"unsloth/qwen2.5-7b-instruct\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v15_judgecol.py",
+        "line": 72,
+        "text": "llm = LLM(model=\"unsloth/qwen2.5-7b-instruct\", dtype=\"bfloat16\","
+      },
+      {
+        "file": "submission - David L/scripts/build_v16.py",
+        "line": 4,
+        "text": "Eng_Uga: route between gen (qlora2 RAG) and sel (v7_retrieval, the deployed"
+      },
+      {
+        "file": "submission - David L/scripts/build_v17_judgecol.py",
+        "line": 58,
+        "text": "dev = \"cuda\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v17_judgecol.py",
+        "line": 71,
+        "text": "torch.cuda.empty_cache()"
+      },
+      {
+        "file": "submission - David L/scripts/build_v17_judgecol.py",
+        "line": 73,
+        "text": "from vllm import LLM, SamplingParams"
+      },
+      {
+        "file": "submission - David L/scripts/build_v17_judgecol.py",
+        "line": 75,
+        "text": "tok = AutoTokenizer.from_pretrained(\"unsloth/qwen2.5-7b-instruct\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v17_judgecol.py",
+        "line": 76,
+        "text": "llm = LLM(model=\"unsloth/qwen2.5-7b-instruct\", dtype=\"bfloat16\","
+      },
+      {
+        "file": "submission - David L/scripts/build_v21_judgecol.py",
+        "line": 56,
+        "text": "dev = \"cuda\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v21_judgecol.py",
+        "line": 69,
+        "text": "torch.cuda.empty_cache()"
+      },
+      {
+        "file": "submission - David L/scripts/build_v21_judgecol.py",
+        "line": 71,
+        "text": "from vllm import LLM, SamplingParams"
+      },
+      {
+        "file": "submission - David L/scripts/build_v21_judgecol.py",
+        "line": 73,
+        "text": "tok = AutoTokenizer.from_pretrained(\"unsloth/qwen2.5-7b-instruct\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v21_judgecol.py",
+        "line": 74,
+        "text": "llm = LLM(model=\"unsloth/qwen2.5-7b-instruct\", dtype=\"bfloat16\","
+      },
+      {
+        "file": "submission - David L/scripts/build_v23_judgecol.py",
+        "line": 56,
+        "text": "dev = \"cuda\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v23_judgecol.py",
+        "line": 69,
+        "text": "torch.cuda.empty_cache()"
+      },
+      {
+        "file": "submission - David L/scripts/build_v23_judgecol.py",
+        "line": 71,
+        "text": "from vllm import LLM, SamplingParams"
+      },
+      {
+        "file": "submission - David L/scripts/build_v23_judgecol.py",
+        "line": 73,
+        "text": "tok = AutoTokenizer.from_pretrained(\"unsloth/qwen2.5-7b-instruct\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v23_judgecol.py",
+        "line": 74,
+        "text": "llm = LLM(model=\"unsloth/qwen2.5-7b-instruct\", dtype=\"bfloat16\","
+      },
+      {
+        "file": "submission - David L/scripts/build_v24_judgecol.py",
+        "line": 51,
+        "text": "dev = \"cuda\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v24_judgecol.py",
+        "line": 63,
+        "text": "del encoder; torch.cuda.empty_cache()"
+      },
+      {
+        "file": "submission - David L/scripts/build_v24_judgecol.py",
+        "line": 65,
+        "text": "from vllm import LLM, SamplingParams"
+      },
+      {
+        "file": "submission - David L/scripts/build_v24_judgecol.py",
+        "line": 67,
+        "text": "tok = AutoTokenizer.from_pretrained(\"unsloth/qwen2.5-7b-instruct\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v24_judgecol.py",
+        "line": 68,
+        "text": "llm = LLM(model=\"unsloth/qwen2.5-7b-instruct\", dtype=\"bfloat16\","
+      },
+      {
+        "file": "submission - David L/scripts/build_v25_judgecol.py",
+        "line": 56,
+        "text": "dev = \"cuda\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v25_judgecol.py",
+        "line": 69,
+        "text": "torch.cuda.empty_cache()"
+      },
+      {
+        "file": "submission - David L/scripts/build_v25_judgecol.py",
+        "line": 71,
+        "text": "from vllm import LLM, SamplingParams"
+      },
+      {
+        "file": "submission - David L/scripts/build_v25_judgecol.py",
+        "line": 73,
+        "text": "tok = AutoTokenizer.from_pretrained(\"unsloth/qwen2.5-7b-instruct\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_v25_judgecol.py",
+        "line": 74,
+        "text": "llm = LLM(model=\"unsloth/qwen2.5-7b-instruct\", dtype=\"bfloat16\","
+      },
+      {
+        "file": "submission - David L/scripts/build_v7_testpool.py",
+        "line": 62,
+        "text": "dev = \"cuda\" if torch.cuda.is_available() else \"cpu\""
+      },
+      {
+        "file": "submission - David L/scripts/chain_qwen3.sh",
+        "line": 2,
+        "text": "# Chain: Qwen3-14B QLoRA stage 1 (honest val) — smoke -> train-only SFT -> val MBR-16."
+      },
+      {
+        "file": "submission - David L/scripts/chain_qwen3.sh",
+        "line": 8,
+        "text": "python train_qlora.py --model Qwen/Qwen3-14B --run-name qwen3_14b_smoke --smoke \\"
+      },
+      {
+        "file": "submission - David L/scripts/chain_qwen3.sh",
+        "line": 15,
+        "text": "python train_qlora.py --model Qwen/Qwen3-14B --run-name qwen3_14b_qlora_rag \\"
+      },
+      {
+        "file": "submission - David L/scripts/chain_qwen3.sh",
+        "line": 23,
+        "text": "--lora ../outputs/adapters/qwen3_14b_qlora_rag/final \\"
+      },
+      {
+        "file": "submission - David L/scripts/chain_v13.sh",
+        "line": 2,
+        "text": "# Chain: wait for 14B train+val QLoRA training -> MBR-16 test inference -> build v13."
+      },
+      {
+        "file": "submission - David L/scripts/chain_v13.sh",
+        "line": 7,
+        "text": "ADAPTER=../outputs/adapters/qwen25_14b_qlora_rag_final/final"
+      },
+      {
+        "file": "submission - David L/scripts/chain_v25.sh",
+        "line": 8,
+        "text": "export HF_HUB_CACHE=/mnt/docker/hf_cache MKL_THREADING_LAYER=GNU PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True"
+      },
+      {
+        "file": "submission - David L/scripts/chain_v25.sh",
+        "line": 20,
+        "text": "python train_qlora.py --model unsloth/gemma-3-12b-it --run-name gemma3_12b_qlora_rag_final \\"
+      },
+      {
+        "file": "submission - David L/scripts/chain_v25.sh",
+        "line": 23,
+        "text": "python exp_mbr_decode.py --model unsloth/gemma-3-12b-it \\"
+      },
+      {
+        "file": "submission - David L/scripts/chain_v25.sh",
+        "line": 24,
+        "text": "--lora ../outputs/adapters/gemma3_12b_qlora_rag_final/final $GS --tag gemma_tv_test_n16 > $L/log_v25_gemma_gen.txt 2>&1 || fail \"gemma-gen\""
+      },
+      {
+        "file": "submission - David L/scripts/chain_v25.sh",
+        "line": 28,
+        "text": "python train_qlora.py --model unsloth/Mistral-Nemo-Instruct-2407 --run-name mistral_nemo_qlora_rag_final \\"
+      },
+      {
+        "file": "submission - David L/scripts/chain_v25.sh",
+        "line": 31,
+        "text": "python exp_mbr_decode.py --model unsloth/Mistral-Nemo-Instruct-2407 \\"
+      },
+      {
+        "file": "submission - David L/scripts/chain_v25.sh",
+        "line": 32,
+        "text": "--lora ../outputs/adapters/mistral_nemo_qlora_rag_final/final $GS --tag mistral_tv_test_n16 > $L/log_v25_mistral_gen.txt 2>&1 || fail \"mistral-gen\""
+      },
+      {
+        "file": "submission - David L/scripts/chain_v25.sh",
+        "line": 36,
+        "text": "python train_qlora.py --model Qwen/Qwen3-14B --run-name qwen3_14b_qlora_rag_final \\"
+      },
+      {
+        "file": "submission - David L/scripts/chain_v25.sh",
+        "line": 40,
+        "text": "--lora ../outputs/adapters/qwen3_14b_qlora_rag_final/final $GS --tag qwen3_tv_test_n16 > $L/log_v25_qwen3_gen.txt 2>&1 || fail \"qwen3-gen\""
+      },
+      {
+        "file": "submission - David L/scripts/compute_blend_scores_test.py",
+        "line": 25,
+        "text": "dev = \"cuda\" if torch.cuda.is_available() else \"cpu\""
+      },
+      {
+        "file": "submission - David L/scripts/compute_lug40_scores.py",
+        "line": 21,
+        "text": "dev = \"cuda\" if torch.cuda.is_available() else \"cpu\""
+      },
+      {
+        "file": "submission - David L/scripts/deploy_lug_answer_ce.py",
+        "line": 42,
+        "text": "with torch.autocast(\"cuda\", dtype=torch.bfloat16):"
+      },
+      {
+        "file": "submission - David L/scripts/deploy_lug_answer_ce.py",
+        "line": 45,
+        "text": "del model; torch.cuda.empty_cache()"
+      },
+      {
+        "file": "submission - David L/scripts/deploy_lug_answer_ce.py",
+        "line": 50,
+        "text": "dev = \"cuda\""
+      },
+      {
+        "file": "submission - David L/scripts/deploy_sel_answer_ce.py",
+        "line": 52,
+        "text": "with torch.autocast(\"cuda\", dtype=torch.bfloat16):"
+      },
+      {
+        "file": "submission - David L/scripts/deploy_sel_answer_ce.py",
+        "line": 55,
+        "text": "del model; torch.cuda.empty_cache()"
+      },
+      {
+        "file": "submission - David L/scripts/deploy_sel_answer_ce.py",
+        "line": 60,
+        "text": "dev = \"cuda\""
+      },
+      {
+        "file": "submission - David L/scripts/eval_afrolm.py",
+        "line": 30,
+        "text": "def __init__(self, device=\"cuda\"):"
+      },
+      {
+        "file": "submission - David L/scripts/eval_aya101_aka.py",
+        "line": 1,
+        "text": "\"\"\"Greedy eval of fine-tuned Aya-101 on Aka_Gha val (HF generate, no vLLM since"
+      },
+      {
+        "file": "submission - David L/scripts/eval_aya101_aka.py",
+        "line": 18,
+        "text": "from transformers import AutoModelForSeq2SeqLM, AutoTokenizer, BitsAndBytesConfig"
+      },
+      {
+        "file": "submission - David L/scripts/eval_aya101_aka.py",
+        "line": 51,
+        "text": "enc = SentenceTransformer(\"sentence-transformers/LaBSE\", device=\"cuda\")"
+      },
+      {
+        "file": "submission - David L/scripts/eval_aya101_aka.py",
+        "line": 53,
+        "text": "del enc; torch.cuda.empty_cache()"
+      },
+      {
+        "file": "submission - David L/scripts/eval_aya101_aka.py",
+        "line": 56,
+        "text": "bnb = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type=\"nf4\","
+      },
+      {
+        "file": "submission - David L/scripts/eval_aya101_aka.py",
+        "line": 57,
+        "text": "bnb_4bit_compute_dtype=torch.bfloat16, bnb_4bit_use_double_quant=True)"
+      },
+      {
+        "file": "submission - David L/scripts/eval_aya101_aka.py",
+        "line": 59,
+        "text": "model = AutoModelForSeq2SeqLM.from_pretrained(MODEL, quantization_config=bnb, device_map=\"auto\")"
+      },
+      {
+        "file": "submission - David L/scripts/eval_aya101_aka.py",
+        "line": 67,
+        "text": "inp = tok(sysm + \"\\n\\n\" + user, return_tensors=\"pt\", truncation=True, max_length=1024).to(\"cuda\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_aya101_aka.py",
+        "line": 2,
+        "text": "Aka_Gha val. Greedy, transformers inference (vLLM lacks mT5 support)."
+      },
+      {
+        "file": "submission - David L/scripts/exp_aya101_aka.py",
+        "line": 4,
+        "text": "Baseline to beat: Qwen2.5-7B QLoRA + MBR-16 = 0.3268 (sample-comparable"
+      },
+      {
+        "file": "submission - David L/scripts/exp_aya101_aka.py",
+        "line": 49,
+        "text": "\"CohereLabs/aya-101\", torch_dtype=torch.bfloat16, device_map=\"cuda\")"
+      }
+    ],
+    "suspicious_names": [
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 4,
+        "text": "#   submission_v23_judgecol.csv  (public LB 0.697241, private LB 0.694836 = private best)"
+      },
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 70,
+        "text": "# Per-subset selectors (produce the selection-subset answers in submission_v12_mbr16.csv):"
+      },
+      {
+        "file": "submission - David L/scripts/aya101_feas.py",
+        "line": 20,
+        "text": "print(f\"    GOLD: {str(vq.iloc[i].output)[:150]}\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 4,
+        "text": "- a list of \"candidate sources\", each a (val_pred_csv, test_pred_csv, label) tuple"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 5,
+        "text": "- the gold Val data"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 13,
+        "text": "--candidate solution/outputs/val_pred_hybrid_tfidf_labse_per_lang.csv \\"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 14,
+        "text": "solution/submissions/submission_hybrid_tfidf_labse_per_lang.csv hybrid_retrieval \\"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 15,
+        "text": "--candidate solution/outputs/pred_v1_val.csv \\"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 16,
+        "text": "solution/submissions/submission_v1_test.csv aya_v1 \\"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 29,
+        "text": "OUT_DIR = DATA_DIR / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 30,
+        "text": "SUB_DIR = DATA_DIR / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 34,
+        "text": "def load_candidate(val_csv: Path, test_csv: Path, label: str) -> dict:"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 48,
+        "text": "return {\"label\": label, \"val\": val[[\"ID\", \"pred\"]], \"test\": test[[\"ID\", \"pred\"]]}"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 51,
+        "text": "def per_lang_proxy(val_gold: pd.DataFrame, cand_val: pd.DataFrame) -> pd.DataFrame:"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 52,
+        "text": "merged = val_gold[[\"ID\", \"subset\", \"output\"]].merge(cand_val, on=\"ID\", how=\"left\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 63,
+        "text": "metavar=(\"VAL_CSV\", \"TEST_CSV\", \"LABEL\"),"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 71,
+        "text": "load_candidate(Path(v), Path(t), label) for v, t, label in args.candidate"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 74,
+        "text": "val_gold = pd.read_csv(DATA_DIR / \"Val.csv\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 80,
+        "text": "pl = per_lang_proxy(val_gold, c[\"val\"])"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 81,
+        "text": "pl[\"candidate\"] = c[\"label\"]"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 88,
+        "text": "print(f\"  {'subset':12s}  \" + \"\".join(f\"{c['label'][:14]:>16s}\" for c in cands) + \"    winner\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 91,
+        "text": "row_text = \"\".join(f\"{sub.loc[c['label'], 'proxy']:>16.4f}\" for c in cands)"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 97,
+        "text": "label_to_val = {c[\"label\"]: dict(zip(c[\"val\"][\"ID\"].astype(str), c[\"val\"][\"pred\"].astype(str))) for c in cands}"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 98,
+        "text": "label_to_test = {c[\"label\"]: dict(zip(c[\"test\"][\"ID\"].astype(str), c[\"test\"][\"pred\"].astype(str))) for c in cands}"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 104,
+        "text": "\"ID\": val_gold[\"ID\"].values,"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 105,
+        "text": "\"subset\": val_gold[\"subset\"].values,"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 106,
+        "text": "\"pred\": [pick(i, s, label_to_val) for i, s in zip(val_gold[\"ID\"], val_gold[\"subset\"])],"
+      },
+      {
+        "file": "submission - David L/scripts/build_ensemble_submission.py",
+        "line": 111,
+        "text": "\"pred\": [pick(i, s, label_to_test) for i, s in zip(test[\"ID\"], test[\"subset\"])],"
+      },
+      {
+        "file": "submission - David L/scripts/build_hash_family_augmentation.py",
+        "line": 18,
+        "text": "Output: solution/outputs/sft_data/train_raft_xling.jsonl"
+      },
+      {
+        "file": "submission - David L/scripts/build_hash_family_augmentation.py",
+        "line": 40,
+        "text": "SFT = DATA / \"solution\" / \"outputs\" / \"sft_data\""
+      },
+      {
+        "file": "submission - David L/scripts/build_hybrid_submission.py",
+        "line": 18,
+        "text": "OUT_DIR = DATA_DIR / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_hybrid_submission.py",
+        "line": 19,
+        "text": "SUB_DIR = DATA_DIR / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_hybrid_submission.py",
+        "line": 37,
+        "text": "def per_lang_rouge(val_gold: pd.DataFrame, val_pred: pd.DataFrame) -> pd.DataFrame:"
+      },
+      {
+        "file": "submission - David L/scripts/build_hybrid_submission.py",
+        "line": 39,
+        "text": "merged = val_gold[[\"ID\", \"subset\", \"output\"]].merge(val_pred[[\"ID\", \"pred\"]], on=\"ID\", how=\"left\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_hybrid_submission.py",
+        "line": 44,
+        "text": "def choose_best_per_lang(val_gold: pd.DataFrame, preds: dict[str, dict[str, pd.DataFrame]]) -> dict[str, str]:"
+      },
+      {
+        "file": "submission - David L/scripts/build_hybrid_submission.py",
+        "line": 48,
+        "text": "scores[name] = per_lang_rouge(val_gold, dct[\"val\"])"
+      },
+      {
+        "file": "submission - David L/scripts/build_hybrid_submission.py",
+        "line": 68,
+        "text": "val_gold: pd.DataFrame,"
+      },
+      {
+        "file": "submission - David L/scripts/build_hybrid_submission.py",
+        "line": 99,
+        "text": "val_hybrid = gather(\"val\", val_gold, \"val\")"
+      },
+      {
+        "file": "submission - David L/scripts/build_mistral_sft.py",
+        "line": 18,
+        "text": "SFT = DATA / \"solution\" / \"outputs\" / \"sft_data\""
+      },
+      {
+        "file": "submission - David L/scripts/build_mother_sft.py",
+        "line": 4,
+        "text": "answer length (~66 words median) matching Eng_Gha golds (~70) and is on-domain"
+      },
+      {
+        "file": "submission - David L/scripts/build_mother_sft.py",
+        "line": 31,
+        "text": "SFT = DATA / \"solution\" / \"outputs\" / \"sft_data\""
+      },
+      {
+        "file": "submission - David L/scripts/build_mother_sft.py",
+        "line": 32,
+        "text": "MOTHER = DATA / \"solution\" / \"data_external\" / \"MOTHER\" / \"mother_qa_pairs.json\""
+      },
+      {
+        "file": "submission - David L/scripts/build_pdf.py",
+        "line": 12,
+        "text": "SOLUTION = Path(__file__).resolve().parents[1]"
+      },
+      {
+        "file": "submission - David L/scripts/build_pdf.py",
+        "line": 13,
+        "text": "SRC = SOLUTION / \"DOCUMENTATION.md\""
+      },
+      {
+        "file": "submission - David L/scripts/build_pdf.py",
+        "line": 14,
+        "text": "OUT = SOLUTION / \"DOCUMENTATION.pdf\""
+      },
+      {
+        "file": "submission - David L/scripts/build_pdf.py",
+        "line": 53,
+        "text": "HTML(string=html, base_url=str(SOLUTION)).write_pdf(str(OUT))"
+      },
+      {
+        "file": "submission - David L/scripts/build_v13.py",
+        "line": 12,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v13.py",
+        "line": 13,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v14_judgecol.py",
+        "line": 6,
+        "text": "column changes vs v13 (validated +0.046/+0.045/+0.020 with-gold 7B judge,"
+      },
+      {
+        "file": "submission - David L/scripts/build_v14_judgecol.py",
+        "line": 27,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v14_judgecol.py",
+        "line": 28,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v15.py",
+        "line": 14,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v15.py",
+        "line": 15,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v15_judgecol.py",
+        "line": 27,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v15_judgecol.py",
+        "line": 28,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v16.py",
+        "line": 16,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v16.py",
+        "line": 17,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v17.py",
+        "line": 21,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v17.py",
+        "line": 22,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v17_judgecol.py",
+        "line": 27,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v17_judgecol.py",
+        "line": 28,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v18.py",
+        "line": 6,
+        "text": "answers in a selection subset's TargetLLM are penalised by the (different) LB"
+      },
+      {
+        "file": "submission - David L/scripts/build_v18.py",
+        "line": 18,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v18.py",
+        "line": 19,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v19.py",
+        "line": 13,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v19.py",
+        "line": 14,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v20.py",
+        "line": 15,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v20.py",
+        "line": 16,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v21.py",
+        "line": 20,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v21.py",
+        "line": 21,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v21_judgecol.py",
+        "line": 24,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v21_judgecol.py",
+        "line": 25,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v23.py",
+        "line": 20,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v23.py",
+        "line": 21,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v23_judgecol.py",
+        "line": 24,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v23_judgecol.py",
+        "line": 25,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v24.py",
+        "line": 21,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v24.py",
+        "line": 22,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v24_judgecol.py",
+        "line": 20,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v24_judgecol.py",
+        "line": 21,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v25.py",
+        "line": 20,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v25.py",
+        "line": 21,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v25_judgecol.py",
+        "line": 24,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v25_judgecol.py",
+        "line": 25,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v26.py",
+        "line": 25,
+        "text": "SUB = DATA / \"solution\" / \"submissions\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v7_testpool.py",
+        "line": 3,
+        "text": "Standard final-submission practice: val is labeled, so test candidates are"
+      },
+      {
+        "file": "submission - David L/scripts/build_v7_testpool.py",
+        "line": 4,
+        "text": "retrieved from Train+Val (35k answers) instead of Train alone. Models stay as"
+      },
+      {
+        "file": "submission - David L/scripts/build_v7_testpool.py",
+        "line": 7,
+        "text": "ranker2  : Eng_Uga, Eng_Ken, Swa_Ken  (LGBMRanker trained on val labels with"
+      },
+      {
+        "file": "submission - David L/scripts/build_v7_testpool.py",
+        "line": 32,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/build_v7_testpool.py",
+        "line": 35,
+        "text": "CFG = json.loads((DATA / \"solution\" / \"scripts\" / \"blend_config_v4.json\").read_text())"
+      },
+      {
+        "file": "submission - David L/scripts/build_v7_testpool.py",
+        "line": 93,
+        "text": "# train LGBMRanker on val labels (train-pool features, as validated)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v7_testpool.py",
+        "line": 100,
+        "text": "labels = np.clip(7 - order, 0, 7) + (P > 0.6).astype(np.int32) * 2"
+      },
+      {
+        "file": "submission - David L/scripts/build_v7_testpool.py",
+        "line": 103,
+        "text": "label_gain=list(range(32)),"
+      },
+      {
+        "file": "submission - David L/scripts/build_v7_testpool.py",
+        "line": 105,
+        "text": "m.fit(Fv, labels.reshape(-1), group=[Cv] * nv)"
+      },
+      {
+        "file": "submission - David L/scripts/compute_blend_scores_test.py",
+        "line": 19,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/compute_blend_scores_test.py",
+        "line": 21,
+        "text": "CFG = json.loads((DATA / \"solution\" / \"scripts\" / \"blend_config_v4.json\").read_text())"
+      },
+      {
+        "file": "submission - David L/scripts/compute_bpe_budget.py",
+        "line": 17,
+        "text": "OUT_DIR = DATA_DIR / \"solution\" / \"outputs\" / \"sft_data\""
+      },
+      {
+        "file": "submission - David L/scripts/compute_bpe_budget.py",
+        "line": 27,
+        "text": "print(f\"Tokenizing {len(train)} train answers ...\")"
+      },
+      {
+        "file": "submission - David L/scripts/compute_lug40_scores.py",
+        "line": 15,
+        "text": "OUT = DATA / \"solution\" / \"outputs\""
+      },
+      {
+        "file": "submission - David L/scripts/data_prep.py",
+        "line": 8,
+        "text": "answer in the same language as the question. Assistant message holds the gold"
+      }
+    ]
+  },
+  "conflict_of_interest": false,
+  "submission_type": "FULL_REPRODUCIBLE_SOLUTION"
+}

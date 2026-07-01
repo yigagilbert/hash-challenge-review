@@ -1,0 +1,50 @@
+{
+  "prediction_file": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#7 Obiti/Q35_27B_v67case_ck1600_HEDGE_TTA_9 - Hiển Nguyễn.csv",
+  "read_error": null,
+  "header": [
+    "ID",
+    "TargetRLF1",
+    "TargetR1F1",
+    "TargetLLM"
+  ],
+  "row_count": 2618,
+  "id_column": "ID",
+  "prediction_columns": [
+    "TargetRLF1",
+    "TargetR1F1",
+    "TargetLLM"
+  ],
+  "acceptable_schema_exact_match": true,
+  "duplicate_id_count": 0,
+  "duplicate_ids_sample": [],
+  "empty_prediction_row_count": 0,
+  "empty_prediction_rows_sample": [],
+  "prediction_length_stats": {
+    "TargetRLF1": {
+      "min": 9,
+      "max": 2428,
+      "mean": 537.2662337662338,
+      "empty_count": 0
+    },
+    "TargetR1F1": {
+      "min": 9,
+      "max": 2428,
+      "mean": 537.2662337662338,
+      "empty_count": 0
+    },
+    "TargetLLM": {
+      "min": 9,
+      "max": 2428,
+      "mean": 537.2662337662338,
+      "empty_count": 0
+    }
+  },
+  "expected_comparison": null,
+  "language_distribution": null,
+  "valid_format": true,
+  "problems": [],
+  "notes": [
+    "Observed challenge submissions use ID,TargetRLF1,TargetR1F1,TargetLLM.",
+    "Row-count and ID validation require official Test.csv or SampleSubmission.csv."
+  ]
+}

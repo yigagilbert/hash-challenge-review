@@ -1,0 +1,1873 @@
+{
+  "original_path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#1 Magic",
+  "folder_name": "#1 Magic",
+  "team_id": "team_001_magic",
+  "participant_name": "Magic",
+  "leaderboard_rank": 1,
+  "file_count": 44,
+  "total_size_bytes": 9027766,
+  "total_size": "8.6 MB",
+  "suffix_counts": {
+    ".csv": 2,
+    ".json": 1,
+    ".md": 5,
+    ".py": 15,
+    ".sh": 2,
+    ".txt": 3,
+    ".yaml": 15,
+    "[none]": 1
+  },
+  "files": [
+    {
+      "path": ".DS_Store",
+      "name": ".DS_Store",
+      "suffix": "",
+      "size_bytes": 6148,
+      "size": "6.0 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/README.md",
+      "name": "README.md",
+      "suffix": ".md",
+      "size_bytes": 22170,
+      "size": "21.7 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/fewshot_e3_Q36.sh",
+      "name": "fewshot_e3_Q36.sh",
+      "suffix": ".sh",
+      "size_bytes": 1204,
+      "size": "1.2 KB",
+      "executable": true
+    },
+    {
+      "path": "Magic_submission/configs/qwen35_27b_fewshot_2ep_8gpu.yaml",
+      "name": "qwen35_27b_fewshot_2ep_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 971,
+      "size": "971 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen35_27b_fewshot_3ep_8gpu.yaml",
+      "name": "qwen35_27b_fewshot_3ep_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 971,
+      "size": "971 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen35_27b_fewshot_k4_3ep_8gpu.yaml",
+      "name": "qwen35_27b_fewshot_k4_3ep_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 974,
+      "size": "974 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen35_27b_fewshot_k5_v8_3ep_8gpu.yaml",
+      "name": "qwen35_27b_fewshot_k5_v8_3ep_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 980,
+      "size": "980 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen35_27b_fewshot_k7_3ep_8gpu.yaml",
+      "name": "qwen35_27b_fewshot_k7_3ep_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 974,
+      "size": "974 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen35_27b_nofewshots_5ep_bs64_8gpu.yaml",
+      "name": "qwen35_27b_nofewshots_5ep_bs64_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1019,
+      "size": "1019 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen36_27b_fewshot_k4_3ep_8gpu.yaml",
+      "name": "qwen36_27b_fewshot_k4_3ep_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 974,
+      "size": "974 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen36_27b_fewshot_k5_3ep_8gpu.yaml",
+      "name": "qwen36_27b_fewshot_k5_3ep_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 974,
+      "size": "974 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen36_27b_fewshot_k7_v8_3ep_8gpu.yaml",
+      "name": "qwen36_27b_fewshot_k7_v8_3ep_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 969,
+      "size": "969 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen36_27b_nofewshots_5ep_bs64_8gpu.yaml",
+      "name": "qwen36_27b_nofewshots_5ep_bs64_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 976,
+      "size": "976 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen3_32b_fewshot_3ep_bs64_r128_all_8gpu.yaml",
+      "name": "qwen3_32b_fewshot_3ep_bs64_r128_all_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 975,
+      "size": "975 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen3_32b_fewshot_3ep_r128_all_8gpu.yaml",
+      "name": "qwen3_32b_fewshot_3ep_r128_all_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 970,
+      "size": "970 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen3_32b_fewshot_k5_3ep_bs64_r128_all_8gpu.yaml",
+      "name": "qwen3_32b_fewshot_k5_3ep_bs64_r128_all_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 978,
+      "size": "978 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen3_32b_fewshot_k7_3ep_bs64_r128_all_8gpu.yaml",
+      "name": "qwen3_32b_fewshot_k7_3ep_bs64_r128_all_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 978,
+      "size": "978 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/configs/qwen3_32b_nofewshots_4ep_bs64_8gpu.yaml",
+      "name": "qwen3_32b_nofewshots_4ep_bs64_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1072,
+      "size": "1.0 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_afrie5_k5.py",
+      "name": "build_afrie5_k5.py",
+      "suffix": ".py",
+      "size_bytes": 6160,
+      "size": "6.0 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_test.py",
+      "name": "build_fewshot_test.py",
+      "suffix": ".py",
+      "size_bytes": 4935,
+      "size": "4.8 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_test_k4.py",
+      "name": "build_fewshot_test_k4.py",
+      "suffix": ".py",
+      "size_bytes": 3790,
+      "size": "3.7 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_test_k5.py",
+      "name": "build_fewshot_test_k5.py",
+      "suffix": ".py",
+      "size_bytes": 4003,
+      "size": "3.9 KB",
+      "executable": true
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_test_k7.py",
+      "name": "build_fewshot_test_k7.py",
+      "suffix": ".py",
+      "size_bytes": 3967,
+      "size": "3.9 KB",
+      "executable": true
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_train.py",
+      "name": "build_fewshot_train.py",
+      "suffix": ".py",
+      "size_bytes": 3198,
+      "size": "3.1 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_train_k4.py",
+      "name": "build_fewshot_train_k4.py",
+      "suffix": ".py",
+      "size_bytes": 3687,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_train_k5.py",
+      "name": "build_fewshot_train_k5.py",
+      "suffix": ".py",
+      "size_bytes": 4804,
+      "size": "4.7 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_train_k7.py",
+      "name": "build_fewshot_train_k7.py",
+      "suffix": ".py",
+      "size_bytes": 4775,
+      "size": "4.7 KB",
+      "executable": true
+    },
+    {
+      "path": "Magic_submission/docs/PIPELINE_DIAGRAM.md",
+      "name": "PIPELINE_DIAGRAM.md",
+      "suffix": ".md",
+      "size_bytes": 8348,
+      "size": "8.2 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/environment.md",
+      "name": "environment.md",
+      "suffix": ".md",
+      "size_bytes": 3716,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/go.csv",
+      "name": "go.csv",
+      "suffix": ".csv",
+      "size_bytes": 4437309,
+      "size": "4.2 MB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/requirements/ensemble.txt",
+      "name": "ensemble.txt",
+      "suffix": ".txt",
+      "size_bytes": 777,
+      "size": "777 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/requirements/infer.txt",
+      "name": "infer.txt",
+      "suffix": ".txt",
+      "size_bytes": 1195,
+      "size": "1.2 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/requirements/train.txt",
+      "name": "train.txt",
+      "suffix": ".txt",
+      "size_bytes": 1467,
+      "size": "1.4 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/scripts/build_ensemble.py",
+      "name": "build_ensemble.py",
+      "suffix": ".py",
+      "size_bytes": 7656,
+      "size": "7.5 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/scripts/build_v8_k5_fewshot.py",
+      "name": "build_v8_k5_fewshot.py",
+      "suffix": ".py",
+      "size_bytes": 1410,
+      "size": "1.4 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/scripts/build_v8_k7_fewshot.py",
+      "name": "build_v8_k7_fewshot.py",
+      "suffix": ".py",
+      "size_bytes": 1410,
+      "size": "1.4 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/scripts/ds_z3_config.json",
+      "name": "ds_z3_config.json",
+      "suffix": ".json",
+      "size_bytes": 789,
+      "size": "789 B",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/scripts/jsonl_rowidx_to_csv.py",
+      "name": "jsonl_rowidx_to_csv.py",
+      "suffix": ".py",
+      "size_bytes": 1791,
+      "size": "1.7 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/scripts/launch_all_predicts.sh",
+      "name": "launch_all_predicts.sh",
+      "suffix": ".sh",
+      "size_bytes": 9842,
+      "size": "9.6 KB",
+      "executable": true
+    },
+    {
+      "path": "Magic_submission/scripts/rag_to_zindi.py",
+      "name": "rag_to_zindi.py",
+      "suffix": ".py",
+      "size_bytes": 1454,
+      "size": "1.4 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/scripts/vllm_predict_extra.py",
+      "name": "vllm_predict_extra.py",
+      "suffix": ".py",
+      "size_bytes": 3811,
+      "size": "3.7 KB",
+      "executable": false
+    },
+    {
+      "path": "README - Magic Card.md",
+      "name": "README - Magic Card.md",
+      "suffix": ".md",
+      "size_bytes": 22170,
+      "size": "21.7 KB",
+      "executable": false
+    },
+    {
+      "path": "environment - Magic Card.md",
+      "name": "environment - Magic Card.md",
+      "suffix": ".md",
+      "size_bytes": 3716,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "go - Magic Card.csv",
+      "name": "go - Magic Card.csv",
+      "suffix": ".csv",
+      "size_bytes": 4437309,
+      "size": "4.2 MB",
+      "executable": false
+    }
+  ],
+  "largest_files": [
+    {
+      "path": "Magic_submission/go.csv",
+      "name": "go.csv",
+      "suffix": ".csv",
+      "size_bytes": 4437309,
+      "size": "4.2 MB",
+      "executable": false
+    },
+    {
+      "path": "go - Magic Card.csv",
+      "name": "go - Magic Card.csv",
+      "suffix": ".csv",
+      "size_bytes": 4437309,
+      "size": "4.2 MB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/README.md",
+      "name": "README.md",
+      "suffix": ".md",
+      "size_bytes": 22170,
+      "size": "21.7 KB",
+      "executable": false
+    },
+    {
+      "path": "README - Magic Card.md",
+      "name": "README - Magic Card.md",
+      "suffix": ".md",
+      "size_bytes": 22170,
+      "size": "21.7 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/scripts/launch_all_predicts.sh",
+      "name": "launch_all_predicts.sh",
+      "suffix": ".sh",
+      "size_bytes": 9842,
+      "size": "9.6 KB",
+      "executable": true
+    },
+    {
+      "path": "Magic_submission/docs/PIPELINE_DIAGRAM.md",
+      "name": "PIPELINE_DIAGRAM.md",
+      "suffix": ".md",
+      "size_bytes": 8348,
+      "size": "8.2 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/scripts/build_ensemble.py",
+      "name": "build_ensemble.py",
+      "suffix": ".py",
+      "size_bytes": 7656,
+      "size": "7.5 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_afrie5_k5.py",
+      "name": "build_afrie5_k5.py",
+      "suffix": ".py",
+      "size_bytes": 6160,
+      "size": "6.0 KB",
+      "executable": false
+    },
+    {
+      "path": ".DS_Store",
+      "name": ".DS_Store",
+      "suffix": "",
+      "size_bytes": 6148,
+      "size": "6.0 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_test.py",
+      "name": "build_fewshot_test.py",
+      "suffix": ".py",
+      "size_bytes": 4935,
+      "size": "4.8 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_train_k5.py",
+      "name": "build_fewshot_train_k5.py",
+      "suffix": ".py",
+      "size_bytes": 4804,
+      "size": "4.7 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_train_k7.py",
+      "name": "build_fewshot_train_k7.py",
+      "suffix": ".py",
+      "size_bytes": 4775,
+      "size": "4.7 KB",
+      "executable": true
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_test_k5.py",
+      "name": "build_fewshot_test_k5.py",
+      "suffix": ".py",
+      "size_bytes": 4003,
+      "size": "3.9 KB",
+      "executable": true
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_test_k7.py",
+      "name": "build_fewshot_test_k7.py",
+      "suffix": ".py",
+      "size_bytes": 3967,
+      "size": "3.9 KB",
+      "executable": true
+    },
+    {
+      "path": "Magic_submission/scripts/vllm_predict_extra.py",
+      "name": "vllm_predict_extra.py",
+      "suffix": ".py",
+      "size_bytes": 3811,
+      "size": "3.7 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_test_k4.py",
+      "name": "build_fewshot_test_k4.py",
+      "suffix": ".py",
+      "size_bytes": 3790,
+      "size": "3.7 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/environment.md",
+      "name": "environment.md",
+      "suffix": ".md",
+      "size_bytes": 3716,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "environment - Magic Card.md",
+      "name": "environment - Magic Card.md",
+      "suffix": ".md",
+      "size_bytes": 3716,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_train_k4.py",
+      "name": "build_fewshot_train_k4.py",
+      "suffix": ".py",
+      "size_bytes": 3687,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "Magic_submission/data_builders/build_fewshot_train.py",
+      "name": "build_fewshot_train.py",
+      "suffix": ".py",
+      "size_bytes": 3198,
+      "size": "3.1 KB",
+      "executable": false
+    }
+  ],
+  "categories": {
+    "readme_files": [
+      "Magic_submission/README.md",
+      "README - Magic Card.md"
+    ],
+    "documentation_files": [],
+    "requirements_files": [],
+    "environment_files": [],
+    "notebooks": [],
+    "python_scripts": [
+      "Magic_submission/data_builders/build_afrie5_k5.py",
+      "Magic_submission/data_builders/build_fewshot_test.py",
+      "Magic_submission/data_builders/build_fewshot_test_k4.py",
+      "Magic_submission/data_builders/build_fewshot_test_k5.py",
+      "Magic_submission/data_builders/build_fewshot_test_k7.py",
+      "Magic_submission/data_builders/build_fewshot_train.py",
+      "Magic_submission/data_builders/build_fewshot_train_k4.py",
+      "Magic_submission/data_builders/build_fewshot_train_k5.py",
+      "Magic_submission/data_builders/build_fewshot_train_k7.py",
+      "Magic_submission/scripts/build_ensemble.py",
+      "Magic_submission/scripts/build_v8_k5_fewshot.py",
+      "Magic_submission/scripts/build_v8_k7_fewshot.py",
+      "Magic_submission/scripts/jsonl_rowidx_to_csv.py",
+      "Magic_submission/scripts/rag_to_zindi.py",
+      "Magic_submission/scripts/vllm_predict_extra.py"
+    ],
+    "shell_scripts": [
+      "Magic_submission/configs/fewshot_e3_Q36.sh",
+      "Magic_submission/scripts/launch_all_predicts.sh"
+    ],
+    "training_code": [
+      "Magic_submission/data_builders/build_fewshot_train.py",
+      "Magic_submission/data_builders/build_fewshot_train_k4.py",
+      "Magic_submission/data_builders/build_fewshot_train_k5.py",
+      "Magic_submission/data_builders/build_fewshot_train_k7.py"
+    ],
+    "inference_code": [
+      "Magic_submission/scripts/launch_all_predicts.sh",
+      "Magic_submission/scripts/vllm_predict_extra.py"
+    ],
+    "evaluation_code": [],
+    "model_files": [],
+    "tokenizer_files": [],
+    "config_files": [
+      "Magic_submission/configs/qwen35_27b_fewshot_2ep_8gpu.yaml",
+      "Magic_submission/configs/qwen35_27b_fewshot_3ep_8gpu.yaml",
+      "Magic_submission/configs/qwen35_27b_fewshot_k4_3ep_8gpu.yaml",
+      "Magic_submission/configs/qwen35_27b_fewshot_k5_v8_3ep_8gpu.yaml",
+      "Magic_submission/configs/qwen35_27b_fewshot_k7_3ep_8gpu.yaml",
+      "Magic_submission/configs/qwen35_27b_nofewshots_5ep_bs64_8gpu.yaml",
+      "Magic_submission/configs/qwen36_27b_fewshot_k4_3ep_8gpu.yaml",
+      "Magic_submission/configs/qwen36_27b_fewshot_k5_3ep_8gpu.yaml",
+      "Magic_submission/configs/qwen36_27b_fewshot_k7_v8_3ep_8gpu.yaml",
+      "Magic_submission/configs/qwen36_27b_nofewshots_5ep_bs64_8gpu.yaml",
+      "Magic_submission/configs/qwen3_32b_fewshot_3ep_bs64_r128_all_8gpu.yaml",
+      "Magic_submission/configs/qwen3_32b_fewshot_3ep_r128_all_8gpu.yaml",
+      "Magic_submission/configs/qwen3_32b_fewshot_k5_3ep_bs64_r128_all_8gpu.yaml",
+      "Magic_submission/configs/qwen3_32b_fewshot_k7_3ep_bs64_r128_all_8gpu.yaml",
+      "Magic_submission/configs/qwen3_32b_nofewshots_4ep_bs64_8gpu.yaml",
+      "Magic_submission/scripts/ds_z3_config.json"
+    ],
+    "prediction_files": [
+      "Magic_submission/go.csv",
+      "go - Magic Card.csv"
+    ],
+    "logs": [],
+    "data_files": [
+      "Magic_submission/go.csv",
+      "Magic_submission/scripts/ds_z3_config.json",
+      "go - Magic Card.csv"
+    ],
+    "archives": [],
+    "hidden_files": [
+      ".DS_Store"
+    ],
+    "large_files": [],
+    "suspicious_files": [],
+    "cache_files": []
+  },
+  "entrypoint_candidates": [
+    "Magic_submission/scripts/launch_all_predicts.sh",
+    "Magic_submission/scripts/vllm_predict_extra.py"
+  ],
+  "model_references": [
+    "3/4",
+    "5/K",
+    "6144/8192",
+    "8/GPU",
+    "ADAPTER/adapter_model.safetensors",
+    "Akan/Amharic",
+    "CSV/JSONL",
+    "HUB/Qwen3-32B",
+    "HUB/Qwen3.5-27B",
+    "HUB/Qwen3.6-27B",
+    "HUB_ROOT/Qwen3-32B",
+    "HUB_ROOT/Qwen3.5-27B",
+    "HUB_ROOT/Qwen3.6-27B",
+    "LF/data",
+    "Luganda/Swahili",
+    "Magic_submission/LF",
+    "Magic_submission/README.md",
+    "Magic_submission/candidate_csvs",
+    "Magic_submission/checkpoints",
+    "Magic_submission/checkpoints_trained",
+    "Magic_submission/configs",
+    "Magic_submission/data",
+    "Magic_submission/data_builders",
+    "Magic_submission/docs",
+    "Magic_submission/environment.md",
+    "Magic_submission/go.csv",
+    "Magic_submission/hf_cache",
+    "Magic_submission/hub",
+    "Magic_submission/requirements",
+    "Magic_submission/scripts",
+    "Magic_submission/training_logs",
+    "McGill-NLP/AfriE5-Large-instruct",
+    "OUT_DIR/final_predictions.jsonl",
+    "Q3.5/3.6-27B",
+    "Q3.5/Q3-32B",
+    "Q3.5/Q3.6",
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3.5-27B",
+    "Qwen/Qwen3.6-27B",
+    "Qwen3.5-27B-5fewshots-bs64-3eps-v8prompt-ckpt-1500/predictions.jsonl",
+    "Qwen3.5/3.6",
+    "Qwen3.5/6",
+    "Qwen3.5/Qwen3.6",
+    "RL/RLHF",
+    "ROOT/LF",
+    "ROOT/_predict_workdir",
+    "ROOT/candidate_csvs",
+    "ROOT/checkpoints",
+    "ROOT/hub",
+    "ROOT/scripts",
+    "ROOT/training_logs",
+    "STI/HIV",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV.json",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV_fewshot_k3.json",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV_fewshot_k4.json",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV_fewshot_k5.json",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV_fewshot_k5_v8.json",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV_fewshot_k7.json",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV_fewshot_k7_v8.json",
+    "Test/SampleSubmission",
+    "Train/Val",
+    "WORK/predictions.jsonl",
+    "bin/bash",
+    "ck-1200/1100",
+    "configs/ds_z3_config.json",
+    "data/SampleSubmission.csv",
+    "data/Test.csv",
+    "data/Train.csv",
+    "data/Val.csv",
+    "data/msrh_rag_test_k3_AfriE5_TV",
+    "data/msrh_rag_test_k3_AfriE5_TV.json",
+    "data/msrh_rag_test_k3_AfriE5_TV_fewshot_k5_v8.json",
+    "data_builders/build_afrie5_k5.py",
+    "data_builders/build_fewshot_",
+    "data_builders/build_fewshot_test",
+    "data_builders/build_fewshot_test.py",
+    "data_builders/build_fewshot_test_k4.py",
+    "data_builders/build_fewshot_test_k5.py",
+    "data_builders/build_fewshot_test_k7.py",
+    "data_builders/build_fewshot_train.py"
+  ],
+  "gpu_required_likely": true,
+  "cpu_fallback_detected": false,
+  "internet_calls_detected": true,
+  "api_calls_detected": false,
+  "findings": {
+    "api_calls": [],
+    "network_calls": [
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 24,
+        "text": "# LlamaFactory installed in dev mode (git clone)"
+      },
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 25,
+        "text": "git clone https://github.com/hiyouga/LLaMA-Factory.git"
+      },
+      {
+        "file": "Magic_submission/go.csv",
+        "line": 2,
+        "text": "ID_TS_Aka_Gha_A3B1799D,\"Nneɛma bi a wɔde bɛyɛ nkyerɛkyerɛ nneɛma, adwumayɛbea ahorow, ne akuo ahorow a wɔreyɛ adwuma de asiw GBV ano ni: Planned Parenthood Association of Ghana (PPAG): https://www.ppag-gh.org/nu/ de nneɛma ne nhyiam ahorow a ɛfa GBV ano a wosi"
+      },
+      {
+        "file": "Magic_submission/requirements/infer.txt",
+        "line": 18,
+        "text": "--extra-index-url https://download.pytorch.org/whl/cu128"
+      },
+      {
+        "file": "Magic_submission/requirements/train.txt",
+        "line": 8,
+        "text": "# git clone https://github.com/hiyouga/LLaMA-Factory.git"
+      },
+      {
+        "file": "Magic_submission/requirements/train.txt",
+        "line": 19,
+        "text": "--extra-index-url https://download.pytorch.org/whl/cu128"
+      },
+      {
+        "file": "environment - Magic Card.md",
+        "line": 24,
+        "text": "# LlamaFactory installed in dev mode (git clone)"
+      },
+      {
+        "file": "environment - Magic Card.md",
+        "line": 25,
+        "text": "git clone https://github.com/hiyouga/LLaMA-Factory.git"
+      },
+      {
+        "file": "go - Magic Card.csv",
+        "line": 2,
+        "text": "ID_TS_Aka_Gha_A3B1799D,\"Nneɛma bi a wɔde bɛyɛ nkyerɛkyerɛ nneɛma, adwumayɛbea ahorow, ne akuo ahorow a wɔreyɛ adwuma de asiw GBV ano ni: Planned Parenthood Association of Ghana (PPAG): https://www.ppag-gh.org/nu/ de nneɛma ne nhyiam ahorow a ɛfa GBV ano a wosi"
+      }
+    ],
+    "hardcoded_paths": [
+      {
+        "file": "Magic_submission/README.md",
+        "line": 33,
+        "text": "**All paths in this package are hard-coded to `/mnt/msrh/Magic_submission/`.** Extract this archive to that exact location (or mount/symlink it there) so every script — data builders, training YAMLs, inference launcher, ensemble — works without editing."
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 38,
+        "text": "# (a) Extract the archive to /mnt/msrh/"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 39,
+        "text": "sudo mkdir -p /mnt/msrh && sudo chown $USER /mnt/msrh"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 40,
+        "text": "tar -xf Magic_submission.tar -C /mnt/msrh/        # extracts to /mnt/msrh/Magic_submission/"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 43,
+        "text": "ln -s /path/to/existing/Magic_submission /mnt/msrh/Magic_submission"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 46,
+        "text": "ls /mnt/msrh/Magic_submission/{go.csv,checkpoints,configs,scripts,data_builders}"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 49,
+        "text": "After extraction, you must also place under `/mnt/msrh/Magic_submission/`:"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 55,
+        "text": "/mnt/msrh/Magic_submission/"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 143,
+        "text": "All commands below run from `/mnt/msrh/Magic_submission/` (paths are hard-coded — no editing required)."
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 146,
+        "text": "cd /mnt/msrh/Magic_submission"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 204,
+        "text": "cd /mnt/msrh/Magic_submission"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 219,
+        "text": "# /mnt/msrh/Magic_submission/checkpoints_trained/<config-name>/ as set inside each YAML."
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 222,
+        "text": "llamafactory-cli train /mnt/msrh/Magic_submission/configs/qwen35_27b_fewshot_k5_v8_3ep_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 235,
+        "text": "- Path expected: `/mnt/msrh/Magic_submission/data/{Train,Val,Test,SampleSubmission}.csv` (no editing needed — every builder and script reads from this fixed location)"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 327,
+        "text": "llamafactory-cli train /mnt/msrh/Magic_submission/configs/qwen35_27b_fewshot_k5_v8_3ep_8gpu.yaml \\"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 328,
+        "text": "> /mnt/msrh/Magic_submission/training_logs/q35_k5_v8.log 2>&1"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 350,
+        "text": "bash /mnt/msrh/Magic_submission/scripts/launch_all_predicts.sh"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 351,
+        "text": "# Outputs: /mnt/msrh/Magic_submission/candidate_csvs/{Qwen3.5-27B-..., Qwen3.6-27B-..., Qwen3-32B-...}.csv (19 files)"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 356,
+        "text": "ROOT=/mnt/msrh/Magic_submission"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 360,
+        "text": "--rag_test $ROOT/LF/data/msrh_rag_test_k3_AfriE5_TV_fewshot_k5_v8.json \\"
+      },
+      {
+        "file": "Magic_submission/configs/fewshot_e3_Q36.sh",
+        "line": 4,
+        "text": "ROOT=/mnt/msrh/Magic_submission"
+      },
+      {
+        "file": "Magic_submission/configs/fewshot_e3_Q36.sh",
+        "line": 17,
+        "text": "--rag_test $ROOT/LF/data/msrh_rag_test_k3_AfriE5_TV.json \\"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_2ep_8gpu.yaml",
+        "line": 2,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3.5-27B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_2ep_8gpu.yaml",
+        "line": 14,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_2ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen35_27b_fewshot_2ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_2ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_3ep_8gpu.yaml",
+        "line": 2,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3.5-27B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_3ep_8gpu.yaml",
+        "line": 14,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen35_27b_fewshot_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k4_3ep_8gpu.yaml",
+        "line": 2,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3.5-27B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k4_3ep_8gpu.yaml",
+        "line": 14,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k4_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen35_27b_fewshot_k4_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k4_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k5_v8_3ep_8gpu.yaml",
+        "line": 2,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3.5-27B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k5_v8_3ep_8gpu.yaml",
+        "line": 14,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k5_v8_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen35_27b_fewshot_k5_v8_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k5_v8_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k7_3ep_8gpu.yaml",
+        "line": 2,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3.5-27B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k7_3ep_8gpu.yaml",
+        "line": 14,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k7_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen35_27b_fewshot_k7_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k7_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_nofewshots_5ep_bs64_8gpu.yaml",
+        "line": 3,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3.5-27B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_nofewshots_5ep_bs64_8gpu.yaml",
+        "line": 17,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_nofewshots_5ep_bs64_8gpu.yaml",
+        "line": 25,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen35_27b_nofewshots_5ep_bs64_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_nofewshots_5ep_bs64_8gpu.yaml",
+        "line": 44,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k4_3ep_8gpu.yaml",
+        "line": 2,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3.6-27B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k4_3ep_8gpu.yaml",
+        "line": 14,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k4_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen36_27b_fewshot_k4_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k4_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k5_3ep_8gpu.yaml",
+        "line": 2,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3.6-27B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k5_3ep_8gpu.yaml",
+        "line": 14,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k5_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen36_27b_fewshot_k5_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k5_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k7_v8_3ep_8gpu.yaml",
+        "line": 2,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3.6-27B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k7_v8_3ep_8gpu.yaml",
+        "line": 14,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k7_v8_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen36_27b_fewshot_k7_v8_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k7_v8_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_nofewshots_5ep_bs64_8gpu.yaml",
+        "line": 3,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3.6-27B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_nofewshots_5ep_bs64_8gpu.yaml",
+        "line": 17,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_nofewshots_5ep_bs64_8gpu.yaml",
+        "line": 25,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen36_27b_nofewshots_5ep_bs64_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_nofewshots_5ep_bs64_8gpu.yaml",
+        "line": 44,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 2,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3-32B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 16,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 24,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen3_32b_fewshot_3ep_bs64_r128_all_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 43,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_3ep_r128_all_8gpu.yaml",
+        "line": 2,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3-32B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_3ep_r128_all_8gpu.yaml",
+        "line": 16,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_3ep_r128_all_8gpu.yaml",
+        "line": 24,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen3_32b_fewshot_3ep_r128_all_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_3ep_r128_all_8gpu.yaml",
+        "line": 43,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_k5_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 2,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3-32B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_k5_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 16,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_k5_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 24,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen3_32b_fewshot_k5_3ep_bs64_r128_all_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_k5_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 43,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_k7_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 2,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3-32B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_k7_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 16,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_k7_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 24,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen3_32b_fewshot_k7_3ep_bs64_r128_all_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_k7_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 43,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_nofewshots_4ep_bs64_8gpu.yaml",
+        "line": 2,
+        "text": "model_name_or_path: /mnt/msrh/Magic_submission/hub/Qwen3-32B"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_nofewshots_4ep_bs64_8gpu.yaml",
+        "line": 16,
+        "text": "dataset_dir: /mnt/msrh/Magic_submission/LF/data"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_nofewshots_4ep_bs64_8gpu.yaml",
+        "line": 24,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen3_32b_nofewshots_4ep_bs64_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_nofewshots_4ep_bs64_8gpu.yaml",
+        "line": 43,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_afrie5_k5.py",
+        "line": 10,
+        "text": "os.environ[\"HF_HOME\"] = \"/mnt/msrh/Magic_submission/hf_cache\""
+      },
+      {
+        "file": "Magic_submission/data_builders/build_afrie5_k5.py",
+        "line": 17,
+        "text": "ap.add_argument(\"--out_dir\", default=\"/mnt/msrh/Magic_submission/LF/data\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_afrie5_k5.py",
+        "line": 24,
+        "text": "WORK = pathlib.Path(\"/mnt/msrh/Magic_submission\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_afrie5_k5.py",
+        "line": 34,
+        "text": "MODEL = \"/mnt/msrh/Magic_submission/hub/AfriE5-Large-instruct\""
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test.py",
+        "line": 9,
+        "text": "os.environ[\"HF_HOME\"] = \"/mnt/msrh/Magic_submission/hf_cache\""
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test.py",
+        "line": 16,
+        "text": "WORK = pathlib.Path(\"/mnt/msrh/Magic_submission\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test.py",
+        "line": 20,
+        "text": "TEST_ORIG = WORK/\"LF/data/msrh_rag_test_k3_AfriE5_TV.json\""
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test.py",
+        "line": 21,
+        "text": "OUT_DIR   = WORK/\"LF/data\"   # Direct write to LF/data/ — output is fewshot test json"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test.py",
+        "line": 32,
+        "text": "MODEL = \"/mnt/msrh/Magic_submission/hub/AfriE5-Large-instruct\""
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k4.py",
+        "line": 9,
+        "text": "os.environ[\"HF_HOME\"] = \"/mnt/msrh/Magic_submission/hf_cache\""
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k4.py",
+        "line": 16,
+        "text": "WORK = pathlib.Path(\"/mnt/msrh/Magic_submission\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k4.py",
+        "line": 20,
+        "text": "TEST_ORIG = WORK/\"LF/data/msrh_rag_test_k3_AfriE5_TV.json\""
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k4.py",
+        "line": 30,
+        "text": "MODEL = \"/mnt/msrh/Magic_submission/hub/AfriE5-Large-instruct\""
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k5.py",
+        "line": 9,
+        "text": "os.environ[\"HF_HOME\"] = \"/mnt/msrh/Magic_submission/hf_cache\""
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k5.py",
+        "line": 16,
+        "text": "WORK = pathlib.Path(\"/mnt/msrh/Magic_submission\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k5.py",
+        "line": 20,
+        "text": "TEST_ORIG = WORK/\"LF/data/msrh_rag_test_k3_AfriE5_TV.json\""
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k5.py",
+        "line": 32,
+        "text": "MODEL = \"/mnt/msrh/Magic_submission/hub/AfriE5-Large-instruct\""
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k7.py",
+        "line": 9,
+        "text": "os.environ[\"HF_HOME\"] = \"/mnt/msrh/Magic_submission/hf_cache\""
+      }
+    ],
+    "gpu_terms": [
+      {
+        "file": "Magic_submission/README.md",
+        "line": 93,
+        "text": "│   ├── infer.txt                     #   Phase 3 (vLLM inference)"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 107,
+        "text": "│   ├── qwen35_27b_fewshot_3ep_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 108,
+        "text": "│   ├── qwen35_27b_fewshot_k4_3ep_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 109,
+        "text": "│   ├── qwen35_27b_fewshot_k5_v8_3ep_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 110,
+        "text": "│   ├── qwen35_27b_fewshot_k7_3ep_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 111,
+        "text": "│   ├── qwen35_27b_fewshot_2ep_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 112,
+        "text": "│   ├── qwen36_27b_fewshot_k4_3ep_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 113,
+        "text": "│   ├── qwen36_27b_fewshot_k5_3ep_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 114,
+        "text": "│   ├── qwen36_27b_fewshot_k7_v8_3ep_8gpu.yaml       # Q3.6 K=7 v8 prompt 3ep  → ck-1600"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 115,
+        "text": "│   ├── qwen3_32b_fewshot_3ep_bs64_r128_all_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 116,
+        "text": "│   ├── qwen3_32b_fewshot_3ep_r128_all_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 117,
+        "text": "│   ├── qwen3_32b_fewshot_k5_3ep_bs64_r128_all_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 118,
+        "text": "│   ├── qwen3_32b_fewshot_k7_3ep_bs64_r128_all_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 120,
+        "text": "│   ├── qwen35_27b_nofewshots_5ep_bs64_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 121,
+        "text": "│   ├── qwen36_27b_nofewshots_5ep_bs64_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 122,
+        "text": "│   ├── qwen3_32b_nofewshots_4ep_bs64_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 127,
+        "text": "│   ├── vllm_predict_extra.py         # vLLM batch inference w/ LoRA"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 150,
+        "text": "conda activate vllm       && pip install -r requirements/infer.txt    # Phase 3"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 165,
+        "text": "conda activate vllm"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 177,
+        "text": "We E2E-verified this pipeline on a fresh 8×H100 box (vLLM 0.19.1 + torch 2.10+cu128)."
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 187,
+        "text": "**Root cause of the ~0.005 gap**: vLLM 0.19.1 paged-attention has **inherent non-determinism**"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 188,
+        "text": "between runs even at `--temperature 0.0` with identical flags (CUDA atomic ops, bfloat16"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 222,
+        "text": "llamafactory-cli train /mnt/msrh/Magic_submission/configs/qwen35_27b_fewshot_k5_v8_3ep_8gpu.yaml"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 268,
+        "text": "All training uses **LlamaFactory + DeepSpeed ZeRO-3** on 8× H100 (80GB)."
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 282,
+        "text": "deepspeed: configs/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/fewshot_e3_Q36.sh",
+        "line": 8,
+        "text": "conda activate vllm"
+      },
+      {
+        "file": "Magic_submission/configs/fewshot_e3_Q36.sh",
+        "line": 13,
+        "text": "CUDA_VISIBLE_DEVICES=1 python \\"
+      },
+      {
+        "file": "Magic_submission/configs/fewshot_e3_Q36.sh",
+        "line": 14,
+        "text": "$ROOT/scripts/vllm_predict_extra.py \\"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_2ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen35_27b_fewshot_2ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_2ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen35_27b_fewshot_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k4_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen35_27b_fewshot_k4_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k4_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k5_v8_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen35_27b_fewshot_k5_v8_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k5_v8_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k7_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen35_27b_fewshot_k7_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_fewshot_k7_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_nofewshots_5ep_bs64_8gpu.yaml",
+        "line": 25,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen35_27b_nofewshots_5ep_bs64_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen35_27b_nofewshots_5ep_bs64_8gpu.yaml",
+        "line": 44,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k4_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen36_27b_fewshot_k4_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k4_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k5_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen36_27b_fewshot_k5_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k5_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k7_v8_3ep_8gpu.yaml",
+        "line": 21,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen36_27b_fewshot_k7_v8_3ep_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_fewshot_k7_v8_3ep_8gpu.yaml",
+        "line": 39,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_nofewshots_5ep_bs64_8gpu.yaml",
+        "line": 25,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen36_27b_nofewshots_5ep_bs64_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen36_27b_nofewshots_5ep_bs64_8gpu.yaml",
+        "line": 44,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 24,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen3_32b_fewshot_3ep_bs64_r128_all_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 43,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_3ep_r128_all_8gpu.yaml",
+        "line": 24,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen3_32b_fewshot_3ep_r128_all_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_3ep_r128_all_8gpu.yaml",
+        "line": 43,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_k5_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 24,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen3_32b_fewshot_k5_3ep_bs64_r128_all_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_k5_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 43,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_k7_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 24,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen3_32b_fewshot_k7_3ep_bs64_r128_all_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_fewshot_k7_3ep_bs64_r128_all_8gpu.yaml",
+        "line": 43,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_nofewshots_4ep_bs64_8gpu.yaml",
+        "line": 24,
+        "text": "output_dir: /mnt/msrh/Magic_submission/checkpoints_trained/qwen3_32b_nofewshots_4ep_bs64_8gpu"
+      },
+      {
+        "file": "Magic_submission/configs/qwen3_32b_nofewshots_4ep_bs64_8gpu.yaml",
+        "line": 43,
+        "text": "deepspeed: /mnt/msrh/Magic_submission/scripts/ds_z3_config.json"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_afrie5_k5.py",
+        "line": 19,
+        "text": "os.environ[\"CUDA_VISIBLE_DEVICES\"] = args.gpu"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_afrie5_k5.py",
+        "line": 36,
+        "text": "model = SentenceTransformer(MODEL, device=\"cuda\", trust_remote_code=True)"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test.py",
+        "line": 10,
+        "text": "os.environ.setdefault(\"CUDA_VISIBLE_DEVICES\", \"4\")  # use GPU 4 to avoid pre_rationale on 0-3"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test.py",
+        "line": 33,
+        "text": "print(f\"[{time.strftime('%H:%M:%S')}] loading {MODEL} on GPU {os.environ.get('CUDA_VISIBLE_DEVICES')}\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test.py",
+        "line": 34,
+        "text": "model = SentenceTransformer(MODEL, device=\"cuda\", trust_remote_code=True)"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k4.py",
+        "line": 10,
+        "text": "os.environ.setdefault(\"CUDA_VISIBLE_DEVICES\", \"4\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k4.py",
+        "line": 31,
+        "text": "print(f\"[{time.strftime('%H:%M:%S')}] loading {MODEL} on GPU {os.environ.get('CUDA_VISIBLE_DEVICES')}\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k4.py",
+        "line": 32,
+        "text": "model = SentenceTransformer(MODEL, device=\"cuda\", trust_remote_code=True)"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k5.py",
+        "line": 10,
+        "text": "os.environ.setdefault(\"CUDA_VISIBLE_DEVICES\", \"4\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k5.py",
+        "line": 33,
+        "text": "print(f\"[{time.strftime('%H:%M:%S')}] loading {MODEL} on GPU {os.environ.get('CUDA_VISIBLE_DEVICES')}\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k5.py",
+        "line": 34,
+        "text": "model = SentenceTransformer(MODEL, device=\"cuda\", trust_remote_code=True)"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k7.py",
+        "line": 10,
+        "text": "os.environ.setdefault(\"CUDA_VISIBLE_DEVICES\", \"4\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k7.py",
+        "line": 32,
+        "text": "print(f\"[{time.strftime('%H:%M:%S')}] loading {MODEL} on GPU {os.environ.get('CUDA_VISIBLE_DEVICES')}\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k7.py",
+        "line": 33,
+        "text": "model = SentenceTransformer(MODEL, device=\"cuda\", trust_remote_code=True)"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_train.py",
+        "line": 7,
+        "text": "os.environ.setdefault(\"CUDA_VISIBLE_DEVICES\", \"4\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_train.py",
+        "line": 25,
+        "text": "model = SentenceTransformer(MODEL, device=\"cuda\", trust_remote_code=True)"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_train_k4.py",
+        "line": 4,
+        "text": "os.environ.setdefault(\"CUDA_VISIBLE_DEVICES\", \"4\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_train_k4.py",
+        "line": 22,
+        "text": "model = SentenceTransformer(MODEL, device=\"cuda\", trust_remote_code=True)"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_train_k5.py",
+        "line": 4,
+        "text": "os.environ.setdefault(\"CUDA_VISIBLE_DEVICES\", \"4\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_train_k5.py",
+        "line": 26,
+        "text": "model = SentenceTransformer(MODEL, device=\"cuda\", trust_remote_code=True)"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_train_k7.py",
+        "line": 4,
+        "text": "os.environ.setdefault(\"CUDA_VISIBLE_DEVICES\", \"4\")"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_train_k7.py",
+        "line": 26,
+        "text": "model = SentenceTransformer(MODEL, device=\"cuda\", trust_remote_code=True)"
+      },
+      {
+        "file": "Magic_submission/docs/PIPELINE_DIAGRAM.md",
+        "line": 41,
+        "text": "│  Training recipes (LlamaFactory + DeepSpeed ZeRO-3):         │"
+      },
+      {
+        "file": "Magic_submission/docs/PIPELINE_DIAGRAM.md",
+        "line": 73,
+        "text": "│   vllm_predict_extra.py                                      │"
+      },
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 4,
+        "text": "- 8× NVIDIA H100 80GB (or A100 80GB) per training run"
+      },
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 6,
+        "text": "- ~200 GB system RAM recommended (DeepSpeed ZeRO-3 large weights gathering)"
+      },
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 10,
+        "text": "- CUDA 12.8 drivers (12.4+ should also work)"
+      },
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 15,
+        "text": "training (LlamaFactory + DeepSpeed) and inference (vLLM), plus a tiny CPU-only"
+      },
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 26,
+        "text": "cd LLaMA-Factory && pip install -e \".[deepspeed]\""
+      },
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 29,
+        "text": "### Env 2: `vllm` (INFERENCE — Phase 3)"
+      },
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 32,
+        "text": "conda create -n vllm python=3.12 -y"
+      },
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 33,
+        "text": "conda activate vllm"
+      },
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 94,
+        "text": "| vllm | — | 0.19.1 | Inference only |"
+      },
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 97,
+        "text": "| deepspeed | 0.18.8 | — | ZeRO-3 |"
+      },
+      {
+        "file": "Magic_submission/requirements/infer.txt",
+        "line": 4,
+        "text": "# conda create -n vllm python=3.12 -y"
+      },
+      {
+        "file": "Magic_submission/requirements/infer.txt",
+        "line": 5,
+        "text": "# conda activate vllm"
+      },
+      {
+        "file": "Magic_submission/requirements/infer.txt",
+        "line": 9,
+        "text": "#   - scripts/vllm_predict_extra.py          (vLLM batched generation w/ LoRA)"
+      },
+      {
+        "file": "Magic_submission/requirements/infer.txt",
+        "line": 17,
+        "text": "# PyTorch (cu128 wheels) — older than training env to satisfy vLLM 0.19 ABI"
+      },
+      {
+        "file": "Magic_submission/requirements/infer.txt",
+        "line": 21,
+        "text": "# vLLM inference engine"
+      },
+      {
+        "file": "Magic_submission/requirements/infer.txt",
+        "line": 22,
+        "text": "vllm==0.19.1"
+      },
+      {
+        "file": "Magic_submission/requirements/infer.txt",
+        "line": 24,
+        "text": "# HF stack — older transformers compatible with vllm 0.19"
+      },
+      {
+        "file": "Magic_submission/requirements/train.txt",
+        "line": 9,
+        "text": "# cd LLaMA-Factory && pip install -e \".[deepspeed]\""
+      }
+    ],
+    "suspicious_names": [
+      {
+        "file": "Magic_submission/README.md",
+        "line": 1,
+        "text": "# Top 1 Private Solution - Magic Team"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 6,
+        "text": "Public LB: **0.738783** · Private LB: **Top 1 🏆**"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 10,
+        "text": "## 1. Solution overview"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 179,
+        "text": "will reproduce within ~0.005 public / ~0.001 private of the winning result."
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 181,
+        "text": "| Run | Public LB | Private LB | Row match vs `go.csv` |"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 191,
+        "text": "drift, leaving ~32% of per-row picks different but only a ~0.001 private-LB hit."
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 193,
+        "text": "**Acceptance criterion**: if the regenerated CSV yields **Private LB ≥ 0.728** (within −0.003"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 258,
+        "text": "The retrieved contexts are your source of truth — copy or paraphrase their"
+      },
+      {
+        "file": "Magic_submission/README.md",
+        "line": 398,
+        "text": "1. Compute pairwise ROUGE-1.F + ROUGE-2.F between all 19 candidate answers"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_afrie5_k5.py",
+        "line": 46,
+        "text": "train_topk = {}  # id -> list of K context answers"
+      },
+      {
+        "file": "Magic_submission/docs/PIPELINE_DIAGRAM.md",
+        "line": 110,
+        "text": "│  Private LB Top 1🏆│"
+      },
+      {
+        "file": "Magic_submission/scripts/build_v8_k5_fewshot.py",
+        "line": 9,
+        "text": "V8 = 'The retrieved contexts are your source of truth — copy or paraphrase their exact phrasing to answer. Reply in the same language and script as the question. Plain prose, no disclaimers or meta-commentary.'"
+      },
+      {
+        "file": "Magic_submission/scripts/build_v8_k7_fewshot.py",
+        "line": 9,
+        "text": "V8 = 'The retrieved contexts are your source of truth — copy or paraphrase their exact phrasing to answer. Reply in the same language and script as the question. Plain prose, no disclaimers or meta-commentary.'"
+      },
+      {
+        "file": "README - Magic Card.md",
+        "line": 1,
+        "text": "# Top 1 Private Solution - Magic Team"
+      },
+      {
+        "file": "README - Magic Card.md",
+        "line": 6,
+        "text": "Public LB: **0.738783** · Private LB: **Top 1 🏆**"
+      },
+      {
+        "file": "README - Magic Card.md",
+        "line": 10,
+        "text": "## 1. Solution overview"
+      },
+      {
+        "file": "README - Magic Card.md",
+        "line": 179,
+        "text": "will reproduce within ~0.005 public / ~0.001 private of the winning result."
+      },
+      {
+        "file": "README - Magic Card.md",
+        "line": 181,
+        "text": "| Run | Public LB | Private LB | Row match vs `go.csv` |"
+      },
+      {
+        "file": "README - Magic Card.md",
+        "line": 191,
+        "text": "drift, leaving ~32% of per-row picks different but only a ~0.001 private-LB hit."
+      },
+      {
+        "file": "README - Magic Card.md",
+        "line": 193,
+        "text": "**Acceptance criterion**: if the regenerated CSV yields **Private LB ≥ 0.728** (within −0.003"
+      },
+      {
+        "file": "README - Magic Card.md",
+        "line": 258,
+        "text": "The retrieved contexts are your source of truth — copy or paraphrase their"
+      },
+      {
+        "file": "README - Magic Card.md",
+        "line": 398,
+        "text": "1. Compute pairwise ROUGE-1.F + ROUGE-2.F between all 19 candidate answers"
+      }
+    ]
+  },
+  "conflict_of_interest": false,
+  "submission_type": "CODE_ONLY"
+}

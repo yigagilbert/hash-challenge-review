@@ -1,0 +1,32 @@
+{
+  "team_id": "team_007_obiti",
+  "submission": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#7 Obiti",
+  "leakage_or_rule_concern_detected": false,
+  "concern_categories": [],
+  "suspicious_files": [],
+  "large_mapping_files": [],
+  "pattern_hits": {
+    "solution_or_gold_file_reference": [],
+    "id_to_answer_mapping": [],
+    "test_id_condition": [],
+    "private_leaderboard_language": [],
+    "external_service": [],
+    "unknown_download": []
+  },
+  "api_calls_detected": false,
+  "internet_calls_detected": true,
+  "model_references": [
+    "RUN_HOME/models",
+    "RUN_HOME/raw",
+    "STI/HIV",
+    "github.com/hiyouga",
+    "human/gpt",
+    "question/answer",
+    "system/user",
+    "workspace/healthqa"
+  ],
+  "notes": [
+    "This is a static scan. Hits require manual review before any rule conclusion.",
+    "References to public model downloads are not automatically violations."
+  ]
+}

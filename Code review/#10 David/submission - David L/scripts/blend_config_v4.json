@@ -1,0 +1,10 @@
+{
+  "Eng_Uga": {"source": "bge",   "w": [0.3, 0.5, 0.2, 0.0]},
+  "Eng_Ken": {"source": "e5",    "w": [0.6, 0.4, 0.0, 0.0]},
+  "Swa_Ken": {"source": "bge",   "w": [0.6, 0.2, 0.0, 0.2]},
+  "Lug_Uga": {"source": "fused", "w": [0.4, 0.3, 0.1, 0.2]},
+  "Eng_Eth": {"source": "fused", "w": [0.1, 0.7, 0.2, 0.0]},
+  "Aka_Gha": {"source": "fused", "w": [0.1, 0.3, 0.5, 0.1]},
+  "Amh_Eth": {"source": "fused", "w": [0.4, 0.2, 0.2, 0.2]},
+  "Eng_Gha": {"source": "fused", "w": [0.3, 0.1, 0.4, 0.2]}
+}

@@ -1,0 +1,806 @@
+{
+  "original_path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#5 Somun",
+  "folder_name": "#5 Somun",
+  "team_id": "team_005_somun",
+  "participant_name": "Somun",
+  "leaderboard_rank": 5,
+  "file_count": 19,
+  "total_size_bytes": 4553856,
+  "total_size": "4.3 MB",
+  "suffix_counts": {
+    ".csv": 1,
+    ".md": 2,
+    ".py": 7,
+    ".txt": 4,
+    ".yaml": 3,
+    "[none]": 2
+  },
+  "files": [
+    {
+      "path": ".DS_Store",
+      "name": ".DS_Store",
+      "suffix": "",
+      "size_bytes": 6148,
+      "size": "6.0 KB",
+      "executable": false
+    },
+    {
+      "path": "DOCS - Ngọc Phạm.md",
+      "name": "DOCS - Ngọc Phạm.md",
+      "suffix": ".md",
+      "size_bytes": 6907,
+      "size": "6.7 KB",
+      "executable": false
+    },
+    {
+      "path": "requirements-train - Ngọc Phạm.txt",
+      "name": "requirements-train - Ngọc Phạm.txt",
+      "suffix": ".txt",
+      "size_bytes": 324,
+      "size": "324 B",
+      "executable": false
+    },
+    {
+      "path": "submission - Ngọc Phạm.csv",
+      "name": "submission - Ngọc Phạm.csv",
+      "suffix": ".csv",
+      "size_bytes": 4511724,
+      "size": "4.3 MB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/DOCS.md",
+      "name": "DOCS.md",
+      "suffix": ".md",
+      "size_bytes": 6907,
+      "size": "6.7 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/config.py",
+      "name": "config.py",
+      "suffix": ".py",
+      "size_bytes": 2395,
+      "size": "2.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/configs/qwen35_27b_k5.yaml",
+      "name": "qwen35_27b_k5.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 592,
+      "size": "592 B",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/configs/qwen3_14b_k5.yaml",
+      "name": "qwen3_14b_k5.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 444,
+      "size": "444 B",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/configs/qwen3_32b_k5.yaml",
+      "name": "qwen3_32b_k5.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 445,
+      "size": "445 B",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/data/.gitkeep",
+      "name": ".gitkeep",
+      "suffix": "",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/generate_rag_datasets.py",
+      "name": "generate_rag_datasets.py",
+      "suffix": ".py",
+      "size_bytes": 3391,
+      "size": "3.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/main.py",
+      "name": "main.py",
+      "suffix": ".py",
+      "size_bytes": 3730,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/prompt.py",
+      "name": "prompt.py",
+      "suffix": ".py",
+      "size_bytes": 1840,
+      "size": "1.8 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/requirements-agg.txt",
+      "name": "requirements-agg.txt",
+      "suffix": ".txt",
+      "size_bytes": 81,
+      "size": "81 B",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/requirements-serve.txt",
+      "name": "requirements-serve.txt",
+      "suffix": ".txt",
+      "size_bytes": 318,
+      "size": "318 B",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/requirements-train.txt",
+      "name": "requirements-train.txt",
+      "suffix": ".txt",
+      "size_bytes": 324,
+      "size": "324 B",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/retrieval.py",
+      "name": "retrieval.py",
+      "suffix": ".py",
+      "size_bytes": 2720,
+      "size": "2.7 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/vllm_inference.py",
+      "name": "vllm_inference.py",
+      "suffix": ".py",
+      "size_bytes": 2951,
+      "size": "2.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/vote_exps.py",
+      "name": "vote_exps.py",
+      "suffix": ".py",
+      "size_bytes": 2615,
+      "size": "2.6 KB",
+      "executable": false
+    }
+  ],
+  "largest_files": [
+    {
+      "path": "submission - Ngọc Phạm.csv",
+      "name": "submission - Ngọc Phạm.csv",
+      "suffix": ".csv",
+      "size_bytes": 4511724,
+      "size": "4.3 MB",
+      "executable": false
+    },
+    {
+      "path": "DOCS - Ngọc Phạm.md",
+      "name": "DOCS - Ngọc Phạm.md",
+      "suffix": ".md",
+      "size_bytes": 6907,
+      "size": "6.7 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/DOCS.md",
+      "name": "DOCS.md",
+      "suffix": ".md",
+      "size_bytes": 6907,
+      "size": "6.7 KB",
+      "executable": false
+    },
+    {
+      "path": ".DS_Store",
+      "name": ".DS_Store",
+      "suffix": "",
+      "size_bytes": 6148,
+      "size": "6.0 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/main.py",
+      "name": "main.py",
+      "suffix": ".py",
+      "size_bytes": 3730,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/generate_rag_datasets.py",
+      "name": "generate_rag_datasets.py",
+      "suffix": ".py",
+      "size_bytes": 3391,
+      "size": "3.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/vllm_inference.py",
+      "name": "vllm_inference.py",
+      "suffix": ".py",
+      "size_bytes": 2951,
+      "size": "2.9 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/retrieval.py",
+      "name": "retrieval.py",
+      "suffix": ".py",
+      "size_bytes": 2720,
+      "size": "2.7 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/vote_exps.py",
+      "name": "vote_exps.py",
+      "suffix": ".py",
+      "size_bytes": 2615,
+      "size": "2.6 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/config.py",
+      "name": "config.py",
+      "suffix": ".py",
+      "size_bytes": 2395,
+      "size": "2.3 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/prompt.py",
+      "name": "prompt.py",
+      "suffix": ".py",
+      "size_bytes": 1840,
+      "size": "1.8 KB",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/configs/qwen35_27b_k5.yaml",
+      "name": "qwen35_27b_k5.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 592,
+      "size": "592 B",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/configs/qwen3_32b_k5.yaml",
+      "name": "qwen3_32b_k5.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 445,
+      "size": "445 B",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/configs/qwen3_14b_k5.yaml",
+      "name": "qwen3_14b_k5.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 444,
+      "size": "444 B",
+      "executable": false
+    },
+    {
+      "path": "requirements-train - Ngọc Phạm.txt",
+      "name": "requirements-train - Ngọc Phạm.txt",
+      "suffix": ".txt",
+      "size_bytes": 324,
+      "size": "324 B",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/requirements-train.txt",
+      "name": "requirements-train.txt",
+      "suffix": ".txt",
+      "size_bytes": 324,
+      "size": "324 B",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/requirements-serve.txt",
+      "name": "requirements-serve.txt",
+      "suffix": ".txt",
+      "size_bytes": 318,
+      "size": "318 B",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/requirements-agg.txt",
+      "name": "requirements-agg.txt",
+      "suffix": ".txt",
+      "size_bytes": 81,
+      "size": "81 B",
+      "executable": false
+    },
+    {
+      "path": "submission_0.72/data/.gitkeep",
+      "name": ".gitkeep",
+      "suffix": "",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    }
+  ],
+  "categories": {
+    "readme_files": [],
+    "documentation_files": [
+      "DOCS - Ngọc Phạm.md",
+      "submission_0.72/DOCS.md"
+    ],
+    "requirements_files": [
+      "requirements-train - Ngọc Phạm.txt",
+      "submission_0.72/requirements-agg.txt",
+      "submission_0.72/requirements-serve.txt",
+      "submission_0.72/requirements-train.txt"
+    ],
+    "environment_files": [],
+    "notebooks": [],
+    "python_scripts": [
+      "submission_0.72/config.py",
+      "submission_0.72/generate_rag_datasets.py",
+      "submission_0.72/main.py",
+      "submission_0.72/prompt.py",
+      "submission_0.72/retrieval.py",
+      "submission_0.72/vllm_inference.py",
+      "submission_0.72/vote_exps.py"
+    ],
+    "shell_scripts": [],
+    "training_code": [],
+    "inference_code": [
+      "submission_0.72/generate_rag_datasets.py",
+      "submission_0.72/vllm_inference.py",
+      "submission_0.72/vote_exps.py"
+    ],
+    "evaluation_code": [
+      "submission_0.72/retrieval.py"
+    ],
+    "model_files": [],
+    "tokenizer_files": [],
+    "config_files": [
+      "submission_0.72/configs/qwen35_27b_k5.yaml",
+      "submission_0.72/configs/qwen3_14b_k5.yaml",
+      "submission_0.72/configs/qwen3_32b_k5.yaml"
+    ],
+    "prediction_files": [
+      "submission - Ngọc Phạm.csv"
+    ],
+    "logs": [],
+    "data_files": [
+      "submission - Ngọc Phạm.csv"
+    ],
+    "archives": [],
+    "hidden_files": [
+      ".DS_Store",
+      "submission_0.72/data/.gitkeep"
+    ],
+    "large_files": [],
+    "suspicious_files": [],
+    "cache_files": []
+  },
+  "entrypoint_candidates": [
+    "submission_0.72/generate_rag_datasets.py",
+    "submission_0.72/vllm_inference.py",
+    "submission_0.72/vote_exps.py"
+  ],
+  "model_references": [
+    "14B/27B",
+    "GPUs/terminals",
+    "McGill-NLP/AfriE5-Large-instruct",
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3.5-27B",
+    "Qwen3/Qwen3.5",
+    "STI/HIV",
+    "configs/qwen35_27b_k5.yaml",
+    "configs/qwen3_14b_k3.yaml",
+    "configs/qwen3_14b_k5.yaml",
+    "configs/qwen3_32b_k5.yaml",
+    "data/Test.csv",
+    "data/Train.csv",
+    "data/Val.csv",
+    "download.pytorch.org/whl",
+    "hub/Qwen3-14B",
+    "hub/Qwen3-32B",
+    "hub/Qwen3.5-27B",
+    "k/total",
+    "mnt/somun",
+    "ms/row",
+    "out/adapters",
+    "out/preds",
+    "out/test_k3.jsonl",
+    "out/test_k5.jsonl",
+    "out/train_k3.jsonl",
+    "out/train_k5.jsonl",
+    "submission_0.72/DOCS.md",
+    "submission_0.72/config.py",
+    "submission_0.72/configs",
+    "submission_0.72/generate_rag_datasets.py",
+    "submission_0.72/main.py",
+    "submission_0.72/prompt.py",
+    "submission_0.72/requirements-agg.txt",
+    "submission_0.72/requirements-serve.txt",
+    "submission_0.72/requirements-train.txt",
+    "submission_0.72/retrieval.py",
+    "submission_0.72/vllm_inference.py",
+    "submission_0.72/vote_exps.py",
+    "transformers/trl",
+    "usr/bin",
+    "venv-agg/bin",
+    "venv-serve/bin",
+    "venv-train/bin"
+  ],
+  "gpu_required_likely": true,
+  "cpu_fallback_detected": false,
+  "internet_calls_detected": true,
+  "api_calls_detected": false,
+  "findings": {
+    "api_calls": [],
+    "network_calls": [
+      {
+        "file": "requirements-train - Ngọc Phạm.txt",
+        "line": 2,
+        "text": "--extra-index-url https://download.pytorch.org/whl/cu128"
+      },
+      {
+        "file": "submission_0.72/requirements-serve.txt",
+        "line": 3,
+        "text": "--extra-index-url https://download.pytorch.org/whl/cu128"
+      },
+      {
+        "file": "submission_0.72/requirements-train.txt",
+        "line": 2,
+        "text": "--extra-index-url https://download.pytorch.org/whl/cu128"
+      }
+    ],
+    "hardcoded_paths": [
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 87,
+        "text": "(default `/mnt/somun/hub/<name>`):"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 89,
+        "text": "hf download Qwen/Qwen3-14B    --local-dir /mnt/somun/hub/Qwen3-14B"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 90,
+        "text": "hf download Qwen/Qwen3-32B    --local-dir /mnt/somun/hub/Qwen3-32B"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 91,
+        "text": "hf download Qwen/Qwen3.5-27B  --local-dir /mnt/somun/hub/Qwen3.5-27B"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 87,
+        "text": "(default `/mnt/somun/hub/<name>`):"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 89,
+        "text": "hf download Qwen/Qwen3-14B    --local-dir /mnt/somun/hub/Qwen3-14B"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 90,
+        "text": "hf download Qwen/Qwen3-32B    --local-dir /mnt/somun/hub/Qwen3-32B"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 91,
+        "text": "hf download Qwen/Qwen3.5-27B  --local-dir /mnt/somun/hub/Qwen3.5-27B"
+      },
+      {
+        "file": "submission_0.72/configs/qwen35_27b_k5.yaml",
+        "line": 4,
+        "text": "base_model: /mnt/somun/hub/Qwen3.5-27B"
+      },
+      {
+        "file": "submission_0.72/configs/qwen3_14b_k5.yaml",
+        "line": 3,
+        "text": "base_model: /mnt/somun/hub/Qwen3-14B"
+      },
+      {
+        "file": "submission_0.72/configs/qwen3_32b_k5.yaml",
+        "line": 3,
+        "text": "base_model: /mnt/somun/hub/Qwen3-32B"
+      }
+    ],
+    "gpu_terms": [
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 4,
+        "text": "datasets → fine-tune a few models with Unsloth → generate with vLLM → combine"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 10,
+        "text": "- **Fine-tunes:** three single-GPU Unsloth LoRA runs — Qwen3-14B, Qwen3-32B and"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 39,
+        "text": "main.py                   Unsloth LoRA fine-tune for one run (single GPU)"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 40,
+        "text": "vllm_inference.py         greedy vLLM generation, one CSV per saved step"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 72,
+        "text": "- **A single 80GB GPU (A100 / H100) is sufficient.** Unsloth trains on one GPU"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 75,
+        "text": "- Three environments (Unsloth training, vLLM serving and CPU voting). Pinned"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 76,
+        "text": "versions — transformers 5.2 / trl 0.24 / unsloth 2026.6.9 / vLLM 0.19 — are"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 96,
+        "text": "> **Import order:** `main.py` imports `unsloth` before transformers/trl on"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 101,
+        "text": "Pick one free GPU per fine-tune (Unsloth is single-GPU); the three runs are"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 103,
+        "text": "Unsloth + sentence-transformers; `serve` env = vLLM."
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 107,
+        "text": "CUDA_VISIBLE_DEVICES=0 python generate_rag_datasets.py \\"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 115,
+        "text": "CUDA_VISIBLE_DEVICES=0 python main.py --config configs/qwen3_14b_k5.yaml \\"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 117,
+        "text": "CUDA_VISIBLE_DEVICES=1 python main.py --config configs/qwen3_32b_k5.yaml \\"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 119,
+        "text": "CUDA_VISIBLE_DEVICES=2 python main.py --config configs/qwen35_27b_k5.yaml \\"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 126,
+        "text": "CUDA_VISIBLE_DEVICES=0 python vllm_inference.py --config configs/qwen3_14b_k5.yaml \\"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 128,
+        "text": "CUDA_VISIBLE_DEVICES=1 python vllm_inference.py --config configs/qwen3_32b_k5.yaml \\"
+      },
+      {
+        "file": "DOCS - Ngọc Phạm.md",
+        "line": 130,
+        "text": "CUDA_VISIBLE_DEVICES=2 python vllm_inference.py --config configs/qwen35_27b_k5.yaml \\"
+      },
+      {
+        "file": "requirements-train - Ngọc Phạm.txt",
+        "line": 1,
+        "text": "# Training (Unsloth single-GPU). Versions match what loads Qwen3/Qwen3.5."
+      },
+      {
+        "file": "requirements-train - Ngọc Phạm.txt",
+        "line": 4,
+        "text": "unsloth==2026.6.9"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 4,
+        "text": "datasets → fine-tune a few models with Unsloth → generate with vLLM → combine"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 10,
+        "text": "- **Fine-tunes:** three single-GPU Unsloth LoRA runs — Qwen3-14B, Qwen3-32B and"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 39,
+        "text": "main.py                   Unsloth LoRA fine-tune for one run (single GPU)"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 40,
+        "text": "vllm_inference.py         greedy vLLM generation, one CSV per saved step"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 72,
+        "text": "- **A single 80GB GPU (A100 / H100) is sufficient.** Unsloth trains on one GPU"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 75,
+        "text": "- Three environments (Unsloth training, vLLM serving and CPU voting). Pinned"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 76,
+        "text": "versions — transformers 5.2 / trl 0.24 / unsloth 2026.6.9 / vLLM 0.19 — are"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 96,
+        "text": "> **Import order:** `main.py` imports `unsloth` before transformers/trl on"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 101,
+        "text": "Pick one free GPU per fine-tune (Unsloth is single-GPU); the three runs are"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 103,
+        "text": "Unsloth + sentence-transformers; `serve` env = vLLM."
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 107,
+        "text": "CUDA_VISIBLE_DEVICES=0 python generate_rag_datasets.py \\"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 115,
+        "text": "CUDA_VISIBLE_DEVICES=0 python main.py --config configs/qwen3_14b_k5.yaml \\"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 117,
+        "text": "CUDA_VISIBLE_DEVICES=1 python main.py --config configs/qwen3_32b_k5.yaml \\"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 119,
+        "text": "CUDA_VISIBLE_DEVICES=2 python main.py --config configs/qwen35_27b_k5.yaml \\"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 126,
+        "text": "CUDA_VISIBLE_DEVICES=0 python vllm_inference.py --config configs/qwen3_14b_k5.yaml \\"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 128,
+        "text": "CUDA_VISIBLE_DEVICES=1 python vllm_inference.py --config configs/qwen3_32b_k5.yaml \\"
+      },
+      {
+        "file": "submission_0.72/DOCS.md",
+        "line": 130,
+        "text": "CUDA_VISIBLE_DEVICES=2 python vllm_inference.py --config configs/qwen35_27b_k5.yaml \\"
+      },
+      {
+        "file": "submission_0.72/main.py",
+        "line": 2,
+        "text": "\"\"\"Fine-tune one run with Unsloth LoRA + TRL (single GPU)."
+      },
+      {
+        "file": "submission_0.72/main.py",
+        "line": 4,
+        "text": "CUDA_VISIBLE_DEVICES=0 python main.py --config configs/qwen3_14b_k3.yaml \\"
+      },
+      {
+        "file": "submission_0.72/main.py",
+        "line": 7,
+        "text": "IMPORTANT: unsloth is imported before transformers/trl so its patches (chat"
+      },
+      {
+        "file": "submission_0.72/main.py",
+        "line": 13,
+        "text": "import unsloth  # noqa: F401  # isort: skip  -- must be first"
+      },
+      {
+        "file": "submission_0.72/main.py",
+        "line": 45,
+        "text": "from unsloth import FastLanguageModel"
+      },
+      {
+        "file": "submission_0.72/main.py",
+        "line": 56,
+        "text": "use_gradient_checkpointing=\"unsloth\", random_state=t.seed)"
+      },
+      {
+        "file": "submission_0.72/requirements-serve.txt",
+        "line": 1,
+        "text": "# Inference (vLLM). sentence-transformers is needed at data-build time (AfriE5),"
+      },
+      {
+        "file": "submission_0.72/requirements-serve.txt",
+        "line": 5,
+        "text": "vllm==0.19.1"
+      },
+      {
+        "file": "submission_0.72/requirements-train.txt",
+        "line": 1,
+        "text": "# Training (Unsloth single-GPU). Versions match what loads Qwen3/Qwen3.5."
+      },
+      {
+        "file": "submission_0.72/requirements-train.txt",
+        "line": 4,
+        "text": "unsloth==2026.6.9"
+      },
+      {
+        "file": "submission_0.72/retrieval.py",
+        "line": 32,
+        "text": "device: str = \"cuda\", batch_size: int = 128) -> None:"
+      },
+      {
+        "file": "submission_0.72/vllm_inference.py",
+        "line": 2,
+        "text": "\"\"\"Greedy vLLM inference for every saved step of a run."
+      },
+      {
+        "file": "submission_0.72/vllm_inference.py",
+        "line": 4,
+        "text": "CUDA_VISIBLE_DEVICES=0 python vllm_inference.py --config configs/qwen3_14b_k3.yaml \\"
+      },
+      {
+        "file": "submission_0.72/vllm_inference.py",
+        "line": 40,
+        "text": "from vllm import LLM, SamplingParams"
+      },
+      {
+        "file": "submission_0.72/vllm_inference.py",
+        "line": 41,
+        "text": "from vllm.lora.request import LoRARequest"
+      },
+      {
+        "file": "submission_0.72/vllm_inference.py",
+        "line": 54,
+        "text": "llm = LLM(model=cfg.train.base_model, tensor_parallel_size=a.tp_size,"
+      },
+      {
+        "file": "submission_0.72/vllm_inference.py",
+        "line": 69,
+        "text": "print(f\"[vllm] {cfg.run_id} step {step} -> {fp.name}\")"
+      }
+    ],
+    "suspicious_names": [
+      {
+        "file": "submission_0.72/generate_rag_datasets.py",
+        "line": 40,
+        "text": "return [[(corpus.questions[j], corpus.answers[j]) for j in idxs] for idxs in picks]"
+      },
+      {
+        "file": "submission_0.72/retrieval.py",
+        "line": 23,
+        "text": "answers: list[str]"
+      },
+      {
+        "file": "submission_0.72/retrieval.py",
+        "line": 50,
+        "text": "def build_corpus(self, ids, questions, answers, subsets) -> Corpus:"
+      },
+      {
+        "file": "submission_0.72/retrieval.py",
+        "line": 51,
+        "text": "c = Corpus(list(ids), list(questions), list(answers), list(subsets))"
+      }
+    ]
+  },
+  "conflict_of_interest": false,
+  "submission_type": "FULL_REPRODUCIBLE_SOLUTION"
+}

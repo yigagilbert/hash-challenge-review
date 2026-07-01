@@ -1,0 +1,4 @@
+# Voting step (CPU only — needs no ML deps).
+pandas>=2.0
+numpy>=1.24
+pyyaml>=6

@@ -1,0 +1,31 @@
+cand_id: exp9
+family: gemma3-27b
+n_shots: 7
+target_step: 1600
+
+train:
+  base_model: /mnt/zindi/models/base/gemma-3-27b-it
+  lora_rank: 128
+  lora_alpha: 256
+  lora_dropout: 0.1
+  learning_rate: 0.00012
+  epochs: 3.0
+  micro_batch: 1
+  grad_accum: 16
+  max_seq_len: 9216
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  seed: 65294
+  warmup_ratio: 0.05
+  weight_decay: 0.01
+  save_every_n_steps: 100
+
+infer:
+  max_lora_rank: 128
+  max_model_len: 9216
+  max_num_seqs: 36
+  max_new_tokens: 512
+  gpu_memory_util: 0.9
+  swap_space_gib: 4
+
+extra:
+  notes: "Long-context Gemma counterpart; widens fusion when 27B Qwens overlap."

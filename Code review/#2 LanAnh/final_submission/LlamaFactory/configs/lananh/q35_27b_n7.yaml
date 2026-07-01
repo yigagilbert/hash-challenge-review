@@ -1,0 +1,47 @@
+id: q35_27b_n7
+base_model: Qwen3.5-27B
+n_shots: 7
+peak_step: 1600
+seed: 53641
+lora_rank: 128
+runtime:
+  max_model_len: 10240
+  max_num_seqs: 32
+  max_new_tokens: 512
+train:
+  model_name_or_path: /srv/lananh/models/base/Qwen3.5-27B
+  trust_remote_code: true
+  stage: sft
+  do_train: true
+  finetuning_type: lora
+  lora_rank: 128
+  lora_alpha: 256
+  lora_dropout: 0.1
+  lora_target: q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj
+  dataset: train_n7
+  dataset_dir: /srv/lananh/data/n7
+  template: qwen
+  cutoff_len: 10240
+  preprocessing_num_workers: 16
+  dataloader_num_workers: 4
+  overwrite_cache: false
+  output_dir: /srv/lananh/adapters/q35_27b_n7
+  logging_steps: 50
+  save_steps: 200
+  save_total_limit: 12
+  plot_loss: true
+  overwrite_output_dir: true
+  save_only_model: true
+  report_to: none
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 8
+  learning_rate: 0.00012
+  num_train_epochs: 3.0
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.03
+  weight_decay: 0.01
+  bf16: true
+  gradient_checkpointing: true
+  ddp_timeout: 86400
+  deepspeed: /srv/lananh/lananh_submission/LlamaFactory/configs/lananh/ds_z3_config.json
+  optim: adamw_torch_fused

@@ -1,0 +1,16 @@
+# Order matters — Stage 05 reads predictions in this order.
+fusion: chrf_rrf
+rrf_k: 60
+chrf_orders: [2, 3, 4, 5, 6]
+
+candidates:
+  - exp0
+  - exp1
+  - exp2
+  - exp3
+  - exp4
+  - exp5
+  - exp6
+  - exp7
+  - exp8
+  - exp9

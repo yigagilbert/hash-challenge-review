@@ -1,0 +1,199 @@
+{
+  "root": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge",
+  "top_level_tree_max_depth_3": [
+    ".DS_Store",
+    "Code review/",
+    "  #1 Magic/",
+    "    .DS_Store",
+    "    Magic_submission/",
+    "    README - Magic Card.md",
+    "    environment - Magic Card.md",
+    "    go - Magic Card.csv",
+    "  #10 David/",
+    "    .DS_Store",
+    "    DOCUMENTATION - David L.pdf",
+    "    requirements - David L.txt",
+    "    submission - David L/",
+    "    submission_v23_judgecol - David L.csv",
+    "  #2 LanAnh/",
+    "    .DS_Store",
+    "    README - Lan Anh.md",
+    "    final_submission/",
+    "    pyproject - Lan Anh.toml",
+    "    submission - Lan Anh.csv",
+    "  #3 Nailiw/",
+    "    .DS_Store",
+    "    16_swapppp - Hùng Phạm Vũ.csv",
+    "    Nailiw_Solution/",
+    "    README - Hùng Phạm Vũ.md",
+    "    pyproject - Hùng Phạm Vũ.toml",
+    "  #5 Somun/",
+    "    .DS_Store",
+    "    DOCS - Ngọc Phạm.md",
+    "    requirements-train - Ngọc Phạm.txt",
+    "    submission - Ngọc Phạm.csv",
+    "    submission_0.72/",
+    "  #6 Brainiac/",
+    "    Solution_Documentation - Darius Moruri (1).pdf",
+    "    requirements - Darius Moruri.txt",
+    "    sub_v40 - Darius Moruri.csv",
+    "  #7 Obiti/",
+    "    .DS_Store",
+    "    Q35_27B_v67case_ck1600_HEDGE_TTA_9 - Hiển Nguyễn.csv",
+    "    pipeline 2.ipynb",
+    "    pipeline.ipynb",
+    "    pipeline_Hiển_Nguyễn.ipynb",
+    "  .DS_Store",
+    "reurgentevaluationmetricsreviewconcerns/",
+    "  Makere_Metrics_Check.ipynb",
+    "  afrollm_judge_batched_tokens_async.py",
+    "  afrolm_bertscore_f1_cached_par.py",
+    "  benchmark.csv",
+    "  rouge_1_f1_correct_cached_par.py",
+    "  rouge_l_f1_correct_cached_par.py",
+    "review_outputs/",
+    "  final_team_reports/",
+    "  folder_inventory.json",
+    "  folder_inventory.md",
+    "  review_asset_discovery.json",
+    "  review_asset_discovery.md",
+    "review_workspace/",
+    "  official/",
+    "    data/",
+    "    evaluation/",
+    "  review_outputs/",
+    "  scripts/",
+    "    __pycache__/",
+    "    compare_top_predictions.py",
+    "    dependency_audit.py",
+    "    discover_review_assets.py",
+    "    generate_final_review_report.py",
+    "    inspect_submission.py",
+    "    parse_runtime_logs.py",
+    "    prediction_audit_sampler.py",
+    "    prepare_gpu_run_commands.py",
+    "    review_utils.py",
+    "    run_official_evaluation_wrapper.py",
+    "    scan_for_leakage.py",
+    "    validate_submission_format.py",
+    "  submissions/"
+  ],
+  "top_level_directories": [
+    "review_workspace",
+    "review_outputs",
+    "reurgentevaluationmetricsreviewconcerns",
+    "Code review"
+  ],
+  "detected_evaluation_folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/reurgentevaluationmetricsreviewconcerns",
+  "detected_submissions_folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review",
+  "detected_official_data_files": [],
+  "detected_sample_submission_files": [],
+  "detected_official_evaluation_files": [
+    "reurgentevaluationmetricsreviewconcerns/Makere_Metrics_Check.ipynb",
+    "reurgentevaluationmetricsreviewconcerns/afrollm_judge_batched_tokens_async.py",
+    "reurgentevaluationmetricsreviewconcerns/afrolm_bertscore_f1_cached_par.py",
+    "reurgentevaluationmetricsreviewconcerns/benchmark.csv",
+    "reurgentevaluationmetricsreviewconcerns/rouge_1_f1_correct_cached_par.py",
+    "reurgentevaluationmetricsreviewconcerns/rouge_l_f1_correct_cached_par.py"
+  ],
+  "candidate_leaderboard_score_files": [],
+  "participant_folder_count": 7,
+  "participant_folders": [
+    {
+      "team_id": "team_001_magic",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#1 Magic",
+      "relative_folder": "Code review/#1 Magic",
+      "file_count": 44,
+      "total_size_bytes": 9027766,
+      "total_size": "8.6 MB",
+      "empty": false
+    },
+    {
+      "team_id": "team_010_david",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#10 David",
+      "relative_folder": "Code review/#10 David",
+      "file_count": 98,
+      "total_size_bytes": 5123982,
+      "total_size": "4.9 MB",
+      "empty": false
+    },
+    {
+      "team_id": "team_002_lananh",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#2 LanAnh",
+      "relative_folder": "Code review/#2 LanAnh",
+      "file_count": 347,
+      "total_size_bytes": 6481920,
+      "total_size": "6.2 MB",
+      "empty": false
+    },
+    {
+      "team_id": "team_003_nailiw",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#3 Nailiw",
+      "relative_folder": "Code review/#3 Nailiw",
+      "file_count": 32,
+      "total_size_bytes": 4547683,
+      "total_size": "4.3 MB",
+      "empty": false
+    },
+    {
+      "team_id": "team_005_somun",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#5 Somun",
+      "relative_folder": "Code review/#5 Somun",
+      "file_count": 19,
+      "total_size_bytes": 4553856,
+      "total_size": "4.3 MB",
+      "empty": false
+    },
+    {
+      "team_id": "team_006_brainiac",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#6 Brainiac",
+      "relative_folder": "Code review/#6 Brainiac",
+      "file_count": 3,
+      "total_size_bytes": 4979812,
+      "total_size": "4.7 MB",
+      "empty": false
+    },
+    {
+      "team_id": "team_007_obiti",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#7 Obiti",
+      "relative_folder": "Code review/#7 Obiti",
+      "file_count": 5,
+      "total_size_bytes": 4472171,
+      "total_size": "4.3 MB",
+      "empty": false
+    }
+  ],
+  "empty_or_suspicious_folders": [],
+  "duplicate_looking_folders": [],
+  "archive_files": [],
+  "misplaced_files": [
+    "Code review/.DS_Store"
+  ],
+  "top_level_sizes": [
+    {
+      "path": ".DS_Store",
+      "size_bytes": 8196,
+      "size": "8.0 KB"
+    },
+    {
+      "path": "Code review",
+      "size_bytes": 39207674,
+      "size": "37.4 MB"
+    },
+    {
+      "path": "reurgentevaluationmetricsreviewconcerns",
+      "size_bytes": 322570,
+      "size": "315.0 KB"
+    },
+    {
+      "path": "review_outputs",
+      "size_bytes": 42050,
+      "size": "41.1 KB"
+    },
+    {
+      "path": "review_workspace",
+      "size_bytes": 109473,
+      "size": "106.9 KB"
+    }
+  ]
+}

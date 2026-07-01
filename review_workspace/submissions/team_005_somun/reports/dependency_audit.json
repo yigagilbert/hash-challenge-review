@@ -1,0 +1,128 @@
+{
+  "team_id": "team_005_somun",
+  "submission": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#5 Somun",
+  "dependency_files": [
+    "requirements-train - Ngọc Phạm.txt",
+    "submission_0.72/requirements-agg.txt",
+    "submission_0.72/requirements-serve.txt",
+    "submission_0.72/requirements-train.txt"
+  ],
+  "parsed_dependency_files": [
+    {
+      "path": "requirements-train - Ngọc Phạm.txt",
+      "line_count": 13,
+      "unpinned_requirements": [],
+      "git_installs": [],
+      "private_indexes": [
+        {
+          "line": 2,
+          "text": "--extra-index-url https://download.pytorch.org/whl/cu128"
+        }
+      ],
+      "editable_installs": [],
+      "credential_or_token_references": [],
+      "paid_api_references": []
+    },
+    {
+      "path": "submission_0.72/requirements-agg.txt",
+      "line_count": 3,
+      "unpinned_requirements": [],
+      "git_installs": [],
+      "private_indexes": [],
+      "editable_installs": [],
+      "credential_or_token_references": [],
+      "paid_api_references": []
+    },
+    {
+      "path": "submission_0.72/requirements-serve.txt",
+      "line_count": 9,
+      "unpinned_requirements": [],
+      "git_installs": [],
+      "private_indexes": [
+        {
+          "line": 3,
+          "text": "--extra-index-url https://download.pytorch.org/whl/cu128"
+        }
+      ],
+      "editable_installs": [],
+      "credential_or_token_references": [],
+      "paid_api_references": []
+    },
+    {
+      "path": "submission_0.72/requirements-train.txt",
+      "line_count": 13,
+      "unpinned_requirements": [],
+      "git_installs": [],
+      "private_indexes": [
+        {
+          "line": 2,
+          "text": "--extra-index-url https://download.pytorch.org/whl/cu128"
+        }
+      ],
+      "editable_installs": [],
+      "credential_or_token_references": [],
+      "paid_api_references": []
+    }
+  ],
+  "model_files": [],
+  "model_references": [
+    "14B/27B",
+    "GPUs/terminals",
+    "McGill-NLP/AfriE5-Large-instruct",
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3.5-27B",
+    "Qwen3/Qwen3.5",
+    "STI/HIV",
+    "configs/qwen35_27b_k5.yaml",
+    "configs/qwen3_14b_k3.yaml",
+    "configs/qwen3_14b_k5.yaml",
+    "configs/qwen3_32b_k5.yaml",
+    "data/Test.csv",
+    "data/Train.csv",
+    "data/Val.csv",
+    "download.pytorch.org/whl",
+    "hub/Qwen3-14B",
+    "hub/Qwen3-32B",
+    "hub/Qwen3.5-27B",
+    "k/total",
+    "mnt/somun",
+    "ms/row",
+    "out/adapters",
+    "out/preds",
+    "out/test_k3.jsonl",
+    "out/test_k5.jsonl",
+    "out/train_k3.jsonl",
+    "out/train_k5.jsonl",
+    "submission_0.72/DOCS.md",
+    "submission_0.72/config.py",
+    "submission_0.72/configs",
+    "submission_0.72/generate_rag_datasets.py",
+    "submission_0.72/main.py",
+    "submission_0.72/prompt.py",
+    "submission_0.72/requirements-agg.txt",
+    "submission_0.72/requirements-serve.txt",
+    "submission_0.72/requirements-train.txt",
+    "submission_0.72/retrieval.py",
+    "submission_0.72/vllm_inference.py",
+    "submission_0.72/vote_exps.py",
+    "transformers/trl",
+    "usr/bin",
+    "venv-agg/bin",
+    "venv-serve/bin",
+    "venv-train/bin"
+  ],
+  "gpu_required_likely": true,
+  "cpu_fallback_detected": false,
+  "dependency_concern_detected": true,
+  "concern_categories": [
+    "external_model_download_required",
+    "gpu_cuda_assumptions",
+    "private_package_index"
+  ],
+  "notes": [
+    "Public Hugging Face model references are acceptable only if accessible without private credentials.",
+    "Unpinned packages reduce reproducibility but are not alone a rule violation.",
+    "External API references require manual rule review because the challenge disallows paid services/free trials requiring a credit card."
+  ]
+}

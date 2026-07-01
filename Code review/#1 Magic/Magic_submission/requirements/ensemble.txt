@@ -1,0 +1,21 @@
+# ======================================================================
+# Ensemble environment — Phase 4 (V2 medoid_ngram → go_reproduced.csv)
+#
+# CPU only — no GPU, no torch. Any Python ≥ 3.10 works.
+#
+# conda create -n rouge python=3.12 -y         # or use any base python
+# conda activate rouge
+# pip install -r requirements/ensemble.txt
+#
+# Used by:
+#   - scripts/build_ensemble.py              (V2 medoid_ngram on 19 cand CSVs,
+#                                             171 pairwise ROUGE per row × 2618)
+# ======================================================================
+
+# ROUGE scorer (NIST tokenization — required by V2 medoid_ngram algorithm)
+rouge-score==0.1.2
+
+# Stdlib supplements (rouge-score depends on these transitively)
+nltk
+absl-py
+six

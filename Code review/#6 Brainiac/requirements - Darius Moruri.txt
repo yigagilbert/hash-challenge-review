@@ -1,0 +1,20 @@
+# Requirements for the FAST reproduction (Path A — CPU, rebuilds sub_v40 byte-for-byte).
+# These are the only libraries reproduce.sh actually imports, pinned to the exact
+# versions in the frozen environment (env/requirements-venv.txt). Python 3.11.
+#
+#   python3.11 -m venv .venv && . .venv/bin/activate
+#   pip install -r requirements.txt
+#   bash reproduce.sh
+#
+# Full frozen environments (the GPU Path B — generation / judge / fine-tune — needs these):
+#   env/requirements-venv.txt    full CPU fast-path lockfile (superset of this file)
+#   env/requirements-serve.txt   vLLM GPU env (live gemma-4-31B judge + generation)
+#   env/requirements-train.txt   fine-tuning GPU env (deepspeed + peft + unsloth)
+
+lightgbm==4.6.0
+numpy==1.26.4
+pandas==3.0.3
+pyarrow==24.0.0
+regex==2026.5.9
+rouge_score==0.1.2
+scikit-learn==1.8.0

@@ -1,0 +1,383 @@
+{
+  "submissions_root": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions",
+  "prediction_files_compared": [
+    {
+      "team": "team_001_magic",
+      "path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_001_magic/outputs/submitted_prediction.csv",
+      "row_count": 2618,
+      "header": [
+        "ID",
+        "TargetRLF1",
+        "TargetR1F1",
+        "TargetLLM"
+      ]
+    },
+    {
+      "team": "team_002_lananh",
+      "path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_002_lananh/outputs/submitted_prediction.csv",
+      "row_count": 2618,
+      "header": [
+        "ID",
+        "TargetRLF1",
+        "TargetR1F1",
+        "TargetLLM"
+      ]
+    },
+    {
+      "team": "team_003_nailiw",
+      "path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_003_nailiw/outputs/submitted_prediction.csv",
+      "row_count": 2618,
+      "header": [
+        "ID",
+        "TargetRLF1",
+        "TargetR1F1",
+        "TargetLLM"
+      ]
+    },
+    {
+      "team": "team_005_somun",
+      "path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_005_somun/outputs/submitted_prediction.csv",
+      "row_count": 2618,
+      "header": [
+        "ID",
+        "TargetRLF1",
+        "TargetR1F1",
+        "TargetLLM"
+      ]
+    },
+    {
+      "team": "team_006_brainiac",
+      "path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_006_brainiac/outputs/submitted_prediction.csv",
+      "row_count": 2618,
+      "header": [
+        "ID",
+        "TargetRLF1",
+        "TargetR1F1",
+        "TargetLLM"
+      ]
+    },
+    {
+      "team": "team_007_obiti",
+      "path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_007_obiti/outputs/submitted_prediction.csv",
+      "row_count": 2618,
+      "header": [
+        "ID",
+        "TargetRLF1",
+        "TargetR1F1",
+        "TargetLLM"
+      ]
+    },
+    {
+      "team": "team_010_david",
+      "path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_010_david/outputs/submitted_prediction.csv",
+      "row_count": 2618,
+      "header": [
+        "ID",
+        "TargetRLF1",
+        "TargetR1F1",
+        "TargetLLM"
+      ]
+    }
+  ],
+  "pairwise_comparisons": [
+    {
+      "team_a": "team_002_lananh",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_002_lananh/outputs/submitted_prediction.csv",
+      "team_b": "team_003_nailiw",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_003_nailiw/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1813,
+        "exact_row_match_rate": 0.6925133689839572,
+        "any_column_match_count": 1813,
+        "any_column_match_rate": 0.6925133689839572
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_002_lananh",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_002_lananh/outputs/submitted_prediction.csv",
+      "team_b": "team_005_somun",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_005_somun/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1784,
+        "exact_row_match_rate": 0.6814362108479756,
+        "any_column_match_count": 1784,
+        "any_column_match_rate": 0.6814362108479756
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_001_magic",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_001_magic/outputs/submitted_prediction.csv",
+      "team_b": "team_003_nailiw",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_003_nailiw/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1772,
+        "exact_row_match_rate": 0.6768525592055004,
+        "any_column_match_count": 1772,
+        "any_column_match_rate": 0.6768525592055004
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_003_nailiw",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_003_nailiw/outputs/submitted_prediction.csv",
+      "team_b": "team_005_somun",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_005_somun/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1613,
+        "exact_row_match_rate": 0.6161191749427044,
+        "any_column_match_count": 1613,
+        "any_column_match_rate": 0.6161191749427044
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_001_magic",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_001_magic/outputs/submitted_prediction.csv",
+      "team_b": "team_002_lananh",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_002_lananh/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1602,
+        "exact_row_match_rate": 0.6119174942704354,
+        "any_column_match_count": 1602,
+        "any_column_match_rate": 0.6119174942704354
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_001_magic",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_001_magic/outputs/submitted_prediction.csv",
+      "team_b": "team_005_somun",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_005_somun/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1481,
+        "exact_row_match_rate": 0.5656990068754775,
+        "any_column_match_count": 1481,
+        "any_column_match_rate": 0.5656990068754775
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_002_lananh",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_002_lananh/outputs/submitted_prediction.csv",
+      "team_b": "team_007_obiti",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_007_obiti/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1349,
+        "exact_row_match_rate": 0.5152788388082505,
+        "any_column_match_count": 1349,
+        "any_column_match_rate": 0.5152788388082505
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_001_magic",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_001_magic/outputs/submitted_prediction.csv",
+      "team_b": "team_007_obiti",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_007_obiti/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1346,
+        "exact_row_match_rate": 0.5141329258976318,
+        "any_column_match_count": 1346,
+        "any_column_match_rate": 0.5141329258976318
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_003_nailiw",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_003_nailiw/outputs/submitted_prediction.csv",
+      "team_b": "team_007_obiti",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_007_obiti/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1343,
+        "exact_row_match_rate": 0.512987012987013,
+        "any_column_match_count": 1343,
+        "any_column_match_rate": 0.512987012987013
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_005_somun",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_005_somun/outputs/submitted_prediction.csv",
+      "team_b": "team_007_obiti",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_007_obiti/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1321,
+        "exact_row_match_rate": 0.5045836516424752,
+        "any_column_match_count": 1321,
+        "any_column_match_rate": 0.5045836516424752
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_003_nailiw",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_003_nailiw/outputs/submitted_prediction.csv",
+      "team_b": "team_006_brainiac",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_006_brainiac/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1231,
+        "exact_row_match_rate": 0.4702062643239114,
+        "any_column_match_count": 1231,
+        "any_column_match_rate": 0.4702062643239114
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_001_magic",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_001_magic/outputs/submitted_prediction.csv",
+      "team_b": "team_006_brainiac",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_006_brainiac/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1226,
+        "exact_row_match_rate": 0.46829640947288004,
+        "any_column_match_count": 1226,
+        "any_column_match_rate": 0.46829640947288004
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_002_lananh",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_002_lananh/outputs/submitted_prediction.csv",
+      "team_b": "team_006_brainiac",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_006_brainiac/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1226,
+        "exact_row_match_rate": 0.46829640947288004,
+        "any_column_match_count": 1226,
+        "any_column_match_rate": 0.46829640947288004
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_005_somun",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_005_somun/outputs/submitted_prediction.csv",
+      "team_b": "team_006_brainiac",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_006_brainiac/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1213,
+        "exact_row_match_rate": 0.46333078686019863,
+        "any_column_match_count": 1213,
+        "any_column_match_rate": 0.46333078686019863
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_006_brainiac",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_006_brainiac/outputs/submitted_prediction.csv",
+      "team_b": "team_010_david",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_010_david/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1201,
+        "exact_row_match_rate": 0.4587471352177235,
+        "any_column_match_count": 1211,
+        "any_column_match_rate": 0.4625668449197861
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_006_brainiac",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_006_brainiac/outputs/submitted_prediction.csv",
+      "team_b": "team_007_obiti",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_007_obiti/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1176,
+        "exact_row_match_rate": 0.44919786096256686,
+        "any_column_match_count": 1176,
+        "any_column_match_rate": 0.44919786096256686
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_003_nailiw",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_003_nailiw/outputs/submitted_prediction.csv",
+      "team_b": "team_010_david",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_010_david/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1153,
+        "exact_row_match_rate": 0.44041252864782277,
+        "any_column_match_count": 1163,
+        "any_column_match_rate": 0.4442322383498854
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_001_magic",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_001_magic/outputs/submitted_prediction.csv",
+      "team_b": "team_010_david",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_010_david/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1149,
+        "exact_row_match_rate": 0.43888464476699773,
+        "any_column_match_count": 1159,
+        "any_column_match_rate": 0.44270435446906037
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_002_lananh",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_002_lananh/outputs/submitted_prediction.csv",
+      "team_b": "team_010_david",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_010_david/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1137,
+        "exact_row_match_rate": 0.4343009931245225,
+        "any_column_match_count": 1147,
+        "any_column_match_rate": 0.43812070282658516
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_005_somun",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_005_somun/outputs/submitted_prediction.csv",
+      "team_b": "team_010_david",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_010_david/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1130,
+        "exact_row_match_rate": 0.43162719633307867,
+        "any_column_match_count": 1140,
+        "any_column_match_rate": 0.43544690603514136
+      },
+      "potential_similarity_concern": false
+    },
+    {
+      "team_a": "team_007_obiti",
+      "file_a": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_007_obiti/outputs/submitted_prediction.csv",
+      "team_b": "team_010_david",
+      "file_b": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/review_workspace/submissions/team_010_david/outputs/submitted_prediction.csv",
+      "metrics": {
+        "common_ids": 2618,
+        "exact_row_match_count": 1112,
+        "exact_row_match_rate": 0.4247517188693659,
+        "any_column_match_count": 1121,
+        "any_column_match_rate": 0.4281894576012223
+      },
+      "potential_similarity_concern": false
+    }
+  ],
+  "concerns": [],
+  "notes": [
+    "High similarity is not an accusation. It requires organiser review in context.",
+    "Submitted/generated predictions may legitimately match if teams ensemble public baselines or reference-like outputs."
+  ]
+}

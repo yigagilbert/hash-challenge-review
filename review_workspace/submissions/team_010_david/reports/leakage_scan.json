@@ -1,0 +1,527 @@
+{
+  "team_id": "team_010_david",
+  "submission": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#10 David",
+  "leakage_or_rule_concern_detected": true,
+  "concern_categories": [
+    "solution_or_gold_file_reference",
+    "test_id_condition",
+    "external_service",
+    "large_mapping_files"
+  ],
+  "suspicious_files": [],
+  "large_mapping_files": [
+    {
+      "path": "submission_v23_judgecol - David L.csv",
+      "size_bytes": 4635142
+    }
+  ],
+  "pattern_hits": {
+    "solution_or_gold_file_reference": [
+      {
+        "file": "submission - David L/scripts/exp_judge_select2.py",
+        "line": 6,
+        "text": "scores from phase B1 (judge_samples_b1_gold.csv) on the same questions."
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_select2.py",
+        "line": 48,
+        "text": "b1 = pd.read_csv(OUT / \"judge_samples_b1_gold.csv\")  # ID,subset,sample_idx,text,judge,judge_norm,..."
+      }
+    ],
+    "id_to_answer_mapping": [],
+    "test_id_condition": [
+      {
+        "file": "submission - David L/scripts/build_hash_family_augmentation.py",
+        "line": 182,
+        "text": "if neighbor_id and neighbor_id in id_to_row:"
+      },
+      {
+        "file": "submission - David L/scripts/build_v13.py",
+        "line": 28,
+        "text": "v12.loc[mask, col] = v12.loc[mask, \"ID\"].map(pred_map)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v14_judgecol.py",
+        "line": 61,
+        "text": "qs = [str(test.loc[i, \"input\"]) for i in sids]"
+      },
+      {
+        "file": "submission - David L/scripts/build_v14_judgecol.py",
+        "line": 78,
+        "text": "q=str(test.loc[r.ID, \"input\"])[:2000], ref=pseudo[r.ID][:3000],"
+      },
+      {
+        "file": "submission - David L/scripts/build_v14_judgecol.py",
+        "line": 98,
+        "text": "newllm = v13.loc[mask, \"ID\"].map(picks)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v15.py",
+        "line": 30,
+        "text": "v12.loc[mask, col] = v12.loc[mask, \"ID\"].map(pred_map)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v15_judgecol.py",
+        "line": 61,
+        "text": "qs = [str(test.loc[i, \"input\"]) for i in sids]"
+      },
+      {
+        "file": "submission - David L/scripts/build_v15_judgecol.py",
+        "line": 78,
+        "text": "q=str(test.loc[r.ID, \"input\"])[:2000], ref=pseudo[r.ID][:3000],"
+      },
+      {
+        "file": "submission - David L/scripts/build_v15_judgecol.py",
+        "line": 98,
+        "text": "newllm = base.loc[mask, \"ID\"].map(picks)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v16.py",
+        "line": 30,
+        "text": "before = base.loc[mask].set_index(\"ID\")[\"TargetRLF1\"]"
+      },
+      {
+        "file": "submission - David L/scripts/build_v16.py",
+        "line": 34,
+        "text": "base.loc[mask, col] = base.loc[mask, \"ID\"].map(pred_map)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v17.py",
+        "line": 76,
+        "text": "before = base.loc[mask].set_index(\"ID\")[\"TargetRLF1\"]"
+      },
+      {
+        "file": "submission - David L/scripts/build_v17.py",
+        "line": 79,
+        "text": "base.loc[mask, col] = base.loc[mask, \"ID\"].map(picks)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v17_judgecol.py",
+        "line": 65,
+        "text": "qs = [str(test.loc[i, \"input\"]) for i in sids]"
+      },
+      {
+        "file": "submission - David L/scripts/build_v17_judgecol.py",
+        "line": 82,
+        "text": "q=str(test.loc[r.ID, \"input\"])[:2000], ref=pseudo[r.ID][:3000],"
+      },
+      {
+        "file": "submission - David L/scripts/build_v17_judgecol.py",
+        "line": 102,
+        "text": "newllm = base.loc[mask, \"ID\"].map(picks)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v18.py",
+        "line": 31,
+        "text": "before = base.loc[mask].set_index(\"ID\")[\"TargetLLM\"].astype(str)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v18.py",
+        "line": 32,
+        "text": "base.loc[mask, \"TargetLLM\"] = base.loc[mask, \"ID\"].map(sel_map)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v18.py",
+        "line": 33,
+        "text": "after = base.loc[mask].set_index(\"ID\")[\"TargetLLM\"].astype(str)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v19.py",
+        "line": 24,
+        "text": "before = base.loc[mask].set_index(\"ID\")[\"TargetRLF1\"].astype(str)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v19.py",
+        "line": 27,
+        "text": "base.loc[mask, col] = base.loc[mask, \"ID\"].map(pmap)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v20.py",
+        "line": 26,
+        "text": "before = base.loc[mask].set_index(\"ID\")[\"TargetRLF1\"].astype(str)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v20.py",
+        "line": 29,
+        "text": "base.loc[mask, col] = base.loc[mask, \"ID\"].map(pmap)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v20.py",
+        "line": 37,
+        "text": "bd = test.loc[chg_ids, \"subset\"].value_counts().to_dict()"
+      },
+      {
+        "file": "submission - David L/scripts/build_v21.py",
+        "line": 76,
+        "text": "before = base.loc[mask].set_index(\"ID\")[\"TargetRLF1\"]"
+      },
+      {
+        "file": "submission - David L/scripts/build_v21.py",
+        "line": 79,
+        "text": "base.loc[mask, col] = base.loc[mask, \"ID\"].map(picks)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v21_judgecol.py",
+        "line": 63,
+        "text": "qs = [str(test.loc[i, \"input\"]) for i in sids]"
+      },
+      {
+        "file": "submission - David L/scripts/build_v21_judgecol.py",
+        "line": 80,
+        "text": "q=str(test.loc[r.ID, \"input\"])[:2000], ref=pseudo[r.ID][:3000],"
+      },
+      {
+        "file": "submission - David L/scripts/build_v21_judgecol.py",
+        "line": 100,
+        "text": "newllm = base.loc[mask, \"ID\"].map(picks)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v23.py",
+        "line": 77,
+        "text": "before = base.loc[mask].set_index(\"ID\")[\"TargetRLF1\"]"
+      },
+      {
+        "file": "submission - David L/scripts/build_v23.py",
+        "line": 80,
+        "text": "base.loc[mask, col] = base.loc[mask, \"ID\"].map(picks)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v23_judgecol.py",
+        "line": 63,
+        "text": "qs = [str(test.loc[i, \"input\"]) for i in sids]"
+      },
+      {
+        "file": "submission - David L/scripts/build_v23_judgecol.py",
+        "line": 80,
+        "text": "q=str(test.loc[r.ID, \"input\"])[:2000], ref=pseudo[r.ID][:3000],"
+      },
+      {
+        "file": "submission - David L/scripts/build_v23_judgecol.py",
+        "line": 100,
+        "text": "newllm = base.loc[mask, \"ID\"].map(picks)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v24.py",
+        "line": 68,
+        "text": "before = base.loc[mask].set_index(\"ID\")[\"TargetRLF1\"]"
+      },
+      {
+        "file": "submission - David L/scripts/build_v24.py",
+        "line": 71,
+        "text": "base.loc[mask, col] = base.loc[mask, \"ID\"].map(picks)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v24_judgecol.py",
+        "line": 58,
+        "text": "qs = [str(test.loc[i, \"input\"]) for i in sids]"
+      },
+      {
+        "file": "submission - David L/scripts/build_v24_judgecol.py",
+        "line": 72,
+        "text": "q=str(test.loc[r.ID, \"input\"])[:2000], ref=pseudo[r.ID][:3000], cand=str(r[\"text\"])[:3000])}],"
+      },
+      {
+        "file": "submission - David L/scripts/build_v24_judgecol.py",
+        "line": 89,
+        "text": "newllm = base.loc[mask, \"ID\"].map(picks)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v25.py",
+        "line": 77,
+        "text": "before = base.loc[mask].set_index(\"ID\")[\"TargetRLF1\"]"
+      },
+      {
+        "file": "submission - David L/scripts/build_v25.py",
+        "line": 80,
+        "text": "base.loc[mask, col] = base.loc[mask, \"ID\"].map(picks)"
+      },
+      {
+        "file": "submission - David L/scripts/build_v25_judgecol.py",
+        "line": 63,
+        "text": "qs = [str(test.loc[i, \"input\"]) for i in sids]"
+      },
+      {
+        "file": "submission - David L/scripts/build_v25_judgecol.py",
+        "line": 80,
+        "text": "q=str(test.loc[r.ID, \"input\"])[:2000], ref=pseudo[r.ID][:3000],"
+      },
+      {
+        "file": "submission - David L/scripts/build_v25_judgecol.py",
+        "line": 100,
+        "text": "newllm = base.loc[mask, \"ID\"].map(picks)"
+      },
+      {
+        "file": "submission - David L/scripts/eval_v1_val.py",
+        "line": 22,
+        "text": "gold = val.set_index(\"ID\").loc[ex[\"ID\"], \"output\"]"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_relfree.py",
+        "line": 70,
+        "text": "prompts = [RELFREE_PROMPT.format(q=str(val.loc[r.ID, \"input\"])[:2000],"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_relfree.py",
+        "line": 84,
+        "text": "best = cands.loc[cands.relfree.idxmax()]"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_relfree.py",
+        "line": 101,
+        "text": "prompts = [PROMPT.format(q=str(val.loc[r.ID, \"input\"])[:2000],"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_relfree.py",
+        "line": 102,
+        "text": "ref=str(val.loc[r.ID, \"output\"])[:3000],"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_sel_subsets.py",
+        "line": 60,
+        "text": "tasks.append((sid, s, \"deployed\", str(cur.loc[sid, \"pred\"])))"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_sel_subsets.py",
+        "line": 73,
+        "text": "m = vmeta.loc[r.ID]"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_select.py",
+        "line": 69,
+        "text": "m = meta.loc[r.ID]"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_select2.py",
+        "line": 63,
+        "text": "qs = [str(val.loc[i, \"input\"]) for i in sids]"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_select2.py",
+        "line": 81,
+        "text": "q=str(val.loc[r.ID, \"input\"])[:2000], ref=pseudo[r.ID][:3000],"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_xmodel.py",
+        "line": 65,
+        "text": "q=str(val.loc[r.ID, \"input\"])[:2000],"
+      },
+      {
+        "file": "submission - David L/scripts/exp_judge_xmodel.py",
+        "line": 66,
+        "text": "ref=str(val.loc[r.ID, \"output\"])[:3000],"
+      },
+      {
+        "file": "submission - David L/scripts/exp_mbr_decode.py",
+        "line": 128,
+        "text": "lang = LANG_NAME[vq.loc[gid, \"subset\"]]"
+      },
+      {
+        "file": "submission - David L/scripts/exp_mbr_decode.py",
+        "line": 131,
+        "text": "sys, user = build_prompt(lang, fewshot[gid], str(vq.loc[gid, \"input\"]), budget)"
+      },
+      {
+        "file": "submission - David L/scripts/exp_mbr_decode.py",
+        "line": 154,
+        "text": "rows.append({\"ID\": vq.loc[gid, \"ID\"], \"subset\": vq.loc[gid, \"subset\"],"
+      },
+      {
+        "file": "submission - David L/scripts/exp_rag_strongmodel.py",
+        "line": 158,
+        "text": "lang = LANG_NAME[vq.loc[gid, \"subset\"]]"
+      },
+      {
+        "file": "submission - David L/scripts/exp_rag_strongmodel.py",
+        "line": 163,
+        "text": "sys, user = build_prompt(lang, fewshot[gid], str(vq.loc[gid, \"input\"]), budget)"
+      },
+      {
+        "file": "submission - David L/scripts/hash_anchored_analysis.py",
+        "line": 59,
+        "text": "hash_pred = str(train.loc[sibling_idx, \"output\"])"
+      },
+      {
+        "file": "submission - David L/scripts/prepare_raft_data.py",
+        "line": 130,
+        "text": "if nid in id_to_row:"
+      },
+      {
+        "file": "submission - David L/scripts/retrieval_length_aware.py",
+        "line": 148,
+        "text": "out.loc[gid, \"pred\"] = str(tr.iloc[chosen_tr_idx][\"output\"])"
+      },
+      {
+        "file": "submission - David L/scripts/retrieval_length_aware.py",
+        "line": 149,
+        "text": "out.loc[gid, \"sim_top1\"] = float(cand_sims[0])"
+      },
+      {
+        "file": "submission - David L/scripts/retrieval_length_aware.py",
+        "line": 150,
+        "text": "out.loc[gid, \"sim_chosen\"] = float(cand_sims[chosen])"
+      }
+    ],
+    "private_leaderboard_language": [],
+    "external_service": [
+      {
+        "file": "submission - David L/reproduce.sh",
+        "line": 89,
+        "text": "#   train-only (n=16 decode). Together they form v23's 4-way cross-base pool."
+      },
+      {
+        "file": "submission - David L/scripts/aya101_feas.py",
+        "line": 12,
+        "text": "tok=AutoTokenizer.from_pretrained(\"CohereLabs/aya-101\")"
+      },
+      {
+        "file": "submission - David L/scripts/aya101_feas.py",
+        "line": 13,
+        "text": "t0=time.time(); m=AutoModelForSeq2SeqLM.from_pretrained(\"CohereLabs/aya-101\",quantization_config=bnb,device_map=\"cuda\"); print(f\"load {time.time()-t0:.0f}s\")"
+      },
+      {
+        "file": "submission - David L/scripts/compute_bpe_budget.py",
+        "line": 22,
+        "text": "tok = AutoTokenizer.from_pretrained(\"CohereLabs/aya-expanse-8b\")"
+      },
+      {
+        "file": "submission - David L/scripts/eval_aya101_aka.py",
+        "line": 26,
+        "text": "MODEL = \"CohereLabs/aya-101\""
+      },
+      {
+        "file": "submission - David L/scripts/exp_aya101_aka.py",
+        "line": 47,
+        "text": "tok = AutoTokenizer.from_pretrained(\"CohereLabs/aya-101\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_aya101_aka.py",
+        "line": 49,
+        "text": "\"CohereLabs/aya-101\", torch_dtype=torch.bfloat16, device_map=\"cuda\")"
+      },
+      {
+        "file": "submission - David L/scripts/exp_mbr_decode.py",
+        "line": 116,
+        "text": "use_lora = args.lora != \"none\"  # \"none\" -> args.model is a pre-merged model (e.g. Aya: vLLM Cohere2+LoRA is broken)"
+      },
+      {
+        "file": "submission - David L/scripts/infer.py",
+        "line": 61,
+        "text": "p.add_argument(\"--base\", default=\"CohereLabs/aya-expanse-8b\")"
+      },
+      {
+        "file": "submission - David L/scripts/infer_rag.py",
+        "line": 51,
+        "text": "p.add_argument(\"--base\", default=\"CohereLabs/aya-expanse-8b\")"
+      },
+      {
+        "file": "submission - David L/scripts/merge_lora.py",
+        "line": 2,
+        "text": "vLLM's LoRA path is broken for the architecture, e.g. Cohere2/Aya).\"\"\""
+      },
+      {
+        "file": "submission - David L/scripts/retrieval_length_aware.py",
+        "line": 82,
+        "text": "tok = AutoTokenizer.from_pretrained(\"CohereLabs/aya-expanse-8b\")"
+      },
+      {
+        "file": "submission - David L/scripts/train_aya101_aka.py",
+        "line": 28,
+        "text": "MODEL = \"CohereLabs/aya-101\""
+      },
+      {
+        "file": "submission - David L/scripts/train_qlora.py",
+        "line": 39,
+        "text": "p.add_argument(\"--model\", default=\"CohereLabs/aya-expanse-8b\")"
+      }
+    ],
+    "unknown_download": []
+  },
+  "api_calls_detected": true,
+  "internet_calls_detected": true,
+  "model_references": [
+    "0.347/0.422",
+    "0.41/0.51",
+    "0.5/0.5",
+    "0.682/0.6076",
+    "10.7910/DVN",
+    "110/374",
+    "187/744",
+    "ADAPTER/adapter_config.json",
+    "Aka/Eng_Gha",
+    "Aka_Gha/Lug_Uga",
+    "Akan/Luganda",
+    "Akan/Twi-capable",
+    "Amharic/Akan",
+    "BAAI/bge-m3",
+    "BAAI/bge-reranker-v2-m3",
+    "CPU/disk",
+    "Cohere2/Aya",
+    "CohereLabs/aya-101",
+    "CohereLabs/aya-expanse-8b",
+    "Davlan/afro-xlmr-large-76L",
+    "Documents/multilingual-health-question-answering",
+    "Eng_Gha/Eng_Eth",
+    "Eng_Ken/Lug_Uga",
+    "Eng_Ken/Uga",
+    "Eng_Uga/Eng_Ken",
+    "L/adapters",
+    "L/emb_cache",
+    "L/log_v25_build.txt",
+    "L/log_v25_gemma_gen.txt",
+    "L/log_v25_gemma_train.txt",
+    "L/log_v25_judgecol.txt",
+    "L/log_v25_mistral_gen.txt",
+    "L/log_v25_mistral_train.txt",
+    "L/log_v25_qwen3_gen.txt",
+    "L/log_v25_qwen3_train.txt",
+    "L/log_v25_step0.txt",
+    "L/reproduce.sh",
+    "L/scripts",
+    "L/sft_data",
+    "LaTeX/mermaid",
+    "Luganda/Swahili",
+    "MOTHER/mother_qa_pairs.json",
+    "Mozilla/5.0",
+    "Qwen/Gemma",
+    "Qwen/Qwen2.5-14B-Instruct",
+    "Qwen/Qwen2.5-7B-Instruct",
+    "Qwen/Qwen3-14B",
+    "Qwen3/Gemma",
+    "R/X",
+    "R1/RL",
+    "RL/2",
+    "Retrieval/embedding",
+    "STI/HIV",
+    "Testing/debugging",
+    "Train/Val",
+    "U/A",
+    "Val/Test",
+    "access/datafile",
+    "aya_expanse_8b_qlora_v1/final",
+    "base/judge",
+    "bin/bash",
+    "bonadossou/afrolm_active_learning",
+    "build_v15/_v17",
+    "clustered/duplicated",
+    "conda/MKL",
+    "dataverse.harvard.edu/api",
+    "deep/ambiguous",
+    "dev/null",
+    "download.pytorch.org/whl",
+    "dropna/empty",
+    "emb_cache/blend_scores_test_",
+    "eta/60",
+    "folds/seed",
+    "gemma3_12b_qlora_rag/final",
+    "gemma3_12b_qlora_rag_final/final",
+    "gen/sel",
+    "home/davidlow",
+    "in/out",
+    "input/output",
+    "intfloat/multilingual-e5-large"
+  ],
+  "notes": [
+    "This is a static scan. Hits require manual review before any rule conclusion.",
+    "References to public model downloads are not automatically violations."
+  ]
+}

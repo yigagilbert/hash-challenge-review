@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lananh-msrh"
+version = "1.0.0"
+description = "Multilingual SRH-QA solution — Unsloth-trained LoRA pool with Pairwise Agreement consensus"
+authors = [{name = "LanAnh"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "pandas>=2.0",
+    "numpy<2",
+    "pyyaml>=6.0",
+    "click>=8.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.scripts]
+lananh-consensus = "pipeline.consensus:cli"
+lananh-prepare-demos = "pipeline.demo_prep:cli"
+
+[tool.setuptools.packages.find]
+include = ["pipeline*"]

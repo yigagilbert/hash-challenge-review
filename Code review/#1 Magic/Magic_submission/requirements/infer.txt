@@ -1,0 +1,35 @@
+# ======================================================================
+# Inference environment — Phase 3 (19 LoRA cands → candidate_csvs/)
+#
+# conda create -n vllm python=3.12 -y
+# conda activate vllm
+# pip install -r requirements/infer.txt
+#
+# Used by:
+#   - scripts/vllm_predict_extra.py          (vLLM batched generation w/ LoRA)
+#   - scripts/launch_all_predicts.sh         (orchestrates 19 inferences on 8 GPUs)
+#   - scripts/jsonl_rowidx_to_csv.py         (JSONL → Zindi 3-target CSV)
+#   - scripts/rag_to_zindi.py                (alternate CSV builder, optional)
+#
+# NOTE: torch + transformers versions DIFFER from training env; keep separate.
+# ======================================================================
+
+# PyTorch (cu128 wheels) — older than training env to satisfy vLLM 0.19 ABI
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.10.0+cu128
+
+# vLLM inference engine
+vllm==0.19.1
+
+# HF stack — older transformers compatible with vllm 0.19
+transformers==4.57.6
+tokenizers==0.23.0rc0
+safetensors==0.8.0rc0
+peft==0.19.1
+
+# Tokenizer extras
+sentencepiece==0.2.1
+
+# CSV/JSONL utilities (used by jsonl_rowidx_to_csv.py + rag_to_zindi.py)
+pandas
+numpy<2

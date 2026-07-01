@@ -1,0 +1,24 @@
+run_id: qwen3_14b_k5
+train:
+  base_model: /mnt/somun/hub/Qwen3-14B
+  n_shots: 5
+  max_seq_len: 6172
+  lora_rank: 64
+  lora_alpha: 64
+  lora_dropout: 0.1
+  learning_rate: 2.0e-4
+  epochs: 3.0
+  micro_batch: 4
+  grad_accum: 4
+  warmup_ratio: 0.03
+  weight_decay: 0.0
+  lr_scheduler: cosine
+  save_every: 100
+  seed: 17
+infer:
+  steps: [3900]
+  max_model_len: 6172
+  max_new_tokens: 512
+  max_num_seqs: 64
+  gpu_mem_util: 0.90
+  max_lora_rank: 64

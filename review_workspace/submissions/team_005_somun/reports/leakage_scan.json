@@ -1,0 +1,76 @@
+{
+  "team_id": "team_005_somun",
+  "submission": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#5 Somun",
+  "leakage_or_rule_concern_detected": true,
+  "concern_categories": [
+    "large_mapping_files"
+  ],
+  "suspicious_files": [],
+  "large_mapping_files": [
+    {
+      "path": "submission - Ngọc Phạm.csv",
+      "size_bytes": 4511724
+    }
+  ],
+  "pattern_hits": {
+    "solution_or_gold_file_reference": [],
+    "id_to_answer_mapping": [],
+    "test_id_condition": [],
+    "private_leaderboard_language": [],
+    "external_service": [],
+    "unknown_download": []
+  },
+  "api_calls_detected": false,
+  "internet_calls_detected": true,
+  "model_references": [
+    "14B/27B",
+    "GPUs/terminals",
+    "McGill-NLP/AfriE5-Large-instruct",
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3.5-27B",
+    "Qwen3/Qwen3.5",
+    "STI/HIV",
+    "configs/qwen35_27b_k5.yaml",
+    "configs/qwen3_14b_k3.yaml",
+    "configs/qwen3_14b_k5.yaml",
+    "configs/qwen3_32b_k5.yaml",
+    "data/Test.csv",
+    "data/Train.csv",
+    "data/Val.csv",
+    "download.pytorch.org/whl",
+    "hub/Qwen3-14B",
+    "hub/Qwen3-32B",
+    "hub/Qwen3.5-27B",
+    "k/total",
+    "mnt/somun",
+    "ms/row",
+    "out/adapters",
+    "out/preds",
+    "out/test_k3.jsonl",
+    "out/test_k5.jsonl",
+    "out/train_k3.jsonl",
+    "out/train_k5.jsonl",
+    "submission_0.72/DOCS.md",
+    "submission_0.72/config.py",
+    "submission_0.72/configs",
+    "submission_0.72/generate_rag_datasets.py",
+    "submission_0.72/main.py",
+    "submission_0.72/prompt.py",
+    "submission_0.72/requirements-agg.txt",
+    "submission_0.72/requirements-serve.txt",
+    "submission_0.72/requirements-train.txt",
+    "submission_0.72/retrieval.py",
+    "submission_0.72/vllm_inference.py",
+    "submission_0.72/vote_exps.py",
+    "transformers/trl",
+    "usr/bin",
+    "venv-agg/bin",
+    "venv-serve/bin",
+    "venv-train/bin"
+  ],
+  "notes": [
+    "This is a static scan. Hits require manual review before any rule conclusion.",
+    "References to public model downloads are not automatically violations."
+  ]
+}

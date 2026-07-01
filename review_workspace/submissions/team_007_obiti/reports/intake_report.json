@@ -1,0 +1,423 @@
+{
+  "original_path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#7 Obiti",
+  "folder_name": "#7 Obiti",
+  "team_id": "team_007_obiti",
+  "participant_name": "Obiti",
+  "leaderboard_rank": 7,
+  "file_count": 5,
+  "total_size_bytes": 4472171,
+  "total_size": "4.3 MB",
+  "suffix_counts": {
+    ".csv": 1,
+    ".ipynb": 3,
+    "[none]": 1
+  },
+  "files": [
+    {
+      "path": ".DS_Store",
+      "name": ".DS_Store",
+      "suffix": "",
+      "size_bytes": 6148,
+      "size": "6.0 KB",
+      "executable": false
+    },
+    {
+      "path": "Q35_27B_v67case_ck1600_HEDGE_TTA_9 - Hiển Nguyễn.csv",
+      "name": "Q35_27B_v67case_ck1600_HEDGE_TTA_9 - Hiển Nguyễn.csv",
+      "suffix": ".csv",
+      "size_bytes": 4403529,
+      "size": "4.2 MB",
+      "executable": false
+    },
+    {
+      "path": "pipeline 2.ipynb",
+      "name": "pipeline 2.ipynb",
+      "suffix": ".ipynb",
+      "size_bytes": 19999,
+      "size": "19.5 KB",
+      "executable": false
+    },
+    {
+      "path": "pipeline.ipynb",
+      "name": "pipeline.ipynb",
+      "suffix": ".ipynb",
+      "size_bytes": 19999,
+      "size": "19.5 KB",
+      "executable": false
+    },
+    {
+      "path": "pipeline_Hiển_Nguyễn.ipynb",
+      "name": "pipeline_Hiển_Nguyễn.ipynb",
+      "suffix": ".ipynb",
+      "size_bytes": 22496,
+      "size": "22.0 KB",
+      "executable": false
+    }
+  ],
+  "largest_files": [
+    {
+      "path": "Q35_27B_v67case_ck1600_HEDGE_TTA_9 - Hiển Nguyễn.csv",
+      "name": "Q35_27B_v67case_ck1600_HEDGE_TTA_9 - Hiển Nguyễn.csv",
+      "suffix": ".csv",
+      "size_bytes": 4403529,
+      "size": "4.2 MB",
+      "executable": false
+    },
+    {
+      "path": "pipeline_Hiển_Nguyễn.ipynb",
+      "name": "pipeline_Hiển_Nguyễn.ipynb",
+      "suffix": ".ipynb",
+      "size_bytes": 22496,
+      "size": "22.0 KB",
+      "executable": false
+    },
+    {
+      "path": "pipeline 2.ipynb",
+      "name": "pipeline 2.ipynb",
+      "suffix": ".ipynb",
+      "size_bytes": 19999,
+      "size": "19.5 KB",
+      "executable": false
+    },
+    {
+      "path": "pipeline.ipynb",
+      "name": "pipeline.ipynb",
+      "suffix": ".ipynb",
+      "size_bytes": 19999,
+      "size": "19.5 KB",
+      "executable": false
+    },
+    {
+      "path": ".DS_Store",
+      "name": ".DS_Store",
+      "suffix": "",
+      "size_bytes": 6148,
+      "size": "6.0 KB",
+      "executable": false
+    }
+  ],
+  "categories": {
+    "readme_files": [],
+    "documentation_files": [],
+    "requirements_files": [],
+    "environment_files": [],
+    "notebooks": [
+      "pipeline 2.ipynb",
+      "pipeline.ipynb",
+      "pipeline_Hiển_Nguyễn.ipynb"
+    ],
+    "python_scripts": [],
+    "shell_scripts": [],
+    "training_code": [],
+    "inference_code": [
+      "pipeline 2.ipynb",
+      "pipeline.ipynb",
+      "pipeline_Hiển_Nguyễn.ipynb"
+    ],
+    "evaluation_code": [],
+    "model_files": [],
+    "tokenizer_files": [],
+    "config_files": [],
+    "prediction_files": [
+      "Q35_27B_v67case_ck1600_HEDGE_TTA_9 - Hiển Nguyễn.csv"
+    ],
+    "logs": [],
+    "data_files": [
+      "Q35_27B_v67case_ck1600_HEDGE_TTA_9 - Hiển Nguyễn.csv"
+    ],
+    "archives": [],
+    "hidden_files": [
+      ".DS_Store"
+    ],
+    "large_files": [],
+    "suspicious_files": [],
+    "cache_files": []
+  },
+  "entrypoint_candidates": [
+    "pipeline 2.ipynb",
+    "pipeline.ipynb",
+    "pipeline_Hiển_Nguyễn.ipynb"
+  ],
+  "model_references": [
+    "RUN_HOME/models",
+    "RUN_HOME/raw",
+    "STI/HIV",
+    "github.com/hiyouga",
+    "human/gpt",
+    "question/answer",
+    "system/user",
+    "workspace/healthqa"
+  ],
+  "gpu_required_likely": true,
+  "cpu_fallback_detected": false,
+  "internet_calls_detected": true,
+  "api_calls_detected": false,
+  "findings": {
+    "api_calls": [],
+    "network_calls": [
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 122,
+        "text": "\"# %pip install -q \\\"llamafactory[deepspeed,metrics]@git+https://github.com/hiyouga/LLaMA-Factory.git\\\"\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 122,
+        "text": "\"# %pip install -q \\\"llamafactory[deepspeed,metrics]@git+https://github.com/hiyouga/LLaMA-Factory.git\\\"\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 132,
+        "text": "\"# %pip install -q \\\"llamafactory[deepspeed,metrics]@git+https://github.com/hiyouga/LLaMA-Factory.git\\\"\\n\","
+      }
+    ],
+    "hardcoded_paths": [
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 50,
+        "text": "\"Everything is keyed off `$RUN_HOME` (default `/workspace/healthqa`). Paths and\\n\","
+      },
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 67,
+        "text": "\"HOME = Path(os.environ.get(\\\"RUN_HOME\\\", \\\"/workspace/healthqa\\\"))\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 50,
+        "text": "\"Everything is keyed off `$RUN_HOME` (default `/workspace/healthqa`). Paths and\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 67,
+        "text": "\"HOME = Path(os.environ.get(\\\"RUN_HOME\\\", \\\"/workspace/healthqa\\\"))\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 54,
+        "text": "\"Everything is keyed off `$RUN_HOME` (default `/workspace/healthqa`). Paths and\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 73,
+        "text": "\"HOME = Path(os.environ.get(\\\"RUN_HOME\\\", \\\"/workspace/healthqa\\\"))\\n\","
+      }
+    ],
+    "gpu_terms": [
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 40,
+        "text": "\"hours; a single 80 GB card is enough for the vLLM generation pass.\\n\""
+      },
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 107,
+        "text": "\"Two stacks that do not share a torch ABI: LlamaFactory for training, vLLM for\\n\","
+      },
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 122,
+        "text": "\"# %pip install -q \\\"llamafactory[deepspeed,metrics]@git+https://github.com/hiyouga/LLaMA-Factory.git\\\"\\n\","
+      },
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 124,
+        "text": "\"# %pip install -q vllm==0.19.*           # serving stack — separate env recommended\\n\","
+      },
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 398,
+        "text": "\"    flash_attn: fa2\\n\","
+      },
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 399,
+        "text": "\"    deepspeed: {BUILD / 'ds_z2.json'}\\n\","
+      },
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 416,
+        "text": "\"## 6 · Generate with vLLM\\n\","
+      },
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 430,
+        "text": "\"from vllm import LLM, SamplingParams\\n\","
+      },
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 431,
+        "text": "\"from vllm.lora.request import LoRARequest\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 40,
+        "text": "\"hours; a single 80 GB card is enough for the vLLM generation pass.\\n\""
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 107,
+        "text": "\"Two stacks that do not share a torch ABI: LlamaFactory for training, vLLM for\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 122,
+        "text": "\"# %pip install -q \\\"llamafactory[deepspeed,metrics]@git+https://github.com/hiyouga/LLaMA-Factory.git\\\"\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 124,
+        "text": "\"# %pip install -q vllm==0.19.*           # serving stack — separate env recommended\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 398,
+        "text": "\"    flash_attn: fa2\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 399,
+        "text": "\"    deepspeed: {BUILD / 'ds_z2.json'}\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 416,
+        "text": "\"## 6 · Generate with vLLM\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 430,
+        "text": "\"from vllm import LLM, SamplingParams\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 431,
+        "text": "\"from vllm.lora.request import LoRARequest\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 42,
+        "text": "\"hours; a single 80 GB card is enough for the vLLM generation pass.\\n\""
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 115,
+        "text": "\"Two stacks that do not share a torch ABI: LlamaFactory for training, vLLM for\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 132,
+        "text": "\"# %pip install -q \\\"llamafactory[deepspeed,metrics]@git+https://github.com/hiyouga/LLaMA-Factory.git\\\"\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 134,
+        "text": "\"# %pip install -q vllm==0.19.*           # serving stack — separate env recommended\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 424,
+        "text": "\"    flash_attn: fa2\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 425,
+        "text": "\"    deepspeed: {BUILD / 'ds_z2.json'}\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 444,
+        "text": "\"## 6 · Generate with vLLM\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 460,
+        "text": "\"from vllm import LLM, SamplingParams\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 461,
+        "text": "\"from vllm.lora.request import LoRARequest\\n\","
+      }
+    ],
+    "suspicious_names": [
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 8,
+        "text": "\"# 7th Place Solution — Health-QA (Zindi MSRH)\\n\","
+      },
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 141,
+        "text": "\"`PrecedentIndex` embeds the train pool once per language subset and answers\\n\","
+      },
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 460,
+        "text": "\"print(\\\"generated\\\", len(answer_by_id), \\\"answers\\\")\\n\""
+      },
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 482,
+        "text": "\"answers = [answer_by_id.get(i, \\\"\\\") for i in order]\\n\","
+      },
+      {
+        "file": "pipeline 2.ipynb",
+        "line": 486,
+        "text": "\"    submission[col] = answers\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 8,
+        "text": "\"# 7th Place Solution — Health-QA (Zindi MSRH)\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 141,
+        "text": "\"`PrecedentIndex` embeds the train pool once per language subset and answers\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 460,
+        "text": "\"print(\\\"generated\\\", len(answer_by_id), \\\"answers\\\")\\n\""
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 482,
+        "text": "\"answers = [answer_by_id.get(i, \\\"\\\") for i in order]\\n\","
+      },
+      {
+        "file": "pipeline.ipynb",
+        "line": 486,
+        "text": "\"    submission[col] = answers\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 10,
+        "text": "\"# 7th Place Solution — Health-QA (Zindi MSRH)\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 153,
+        "text": "\"`PrecedentIndex` embeds the train pool once per language subset and answers\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 490,
+        "text": "\"print(\\\"generated\\\", len(answer_by_id), \\\"answers\\\")\\n\""
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 516,
+        "text": "\"answers = [answer_by_id.get(i, \\\"\\\") for i in order]\\n\","
+      },
+      {
+        "file": "pipeline_Hiển_Nguyễn.ipynb",
+        "line": 520,
+        "text": "\"    submission[col] = answers\\n\","
+      }
+    ]
+  },
+  "conflict_of_interest": false,
+  "submission_type": "NOTEBOOK_ONLY"
+}

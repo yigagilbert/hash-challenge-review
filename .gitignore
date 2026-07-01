@@ -1,0 +1,71 @@
+# macOS
+.DS_Store
+._*
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local secrets and machine-specific config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# Python packaging/build artifacts
+build/
+dist/
+*.egg-info/
+
+# Node/tooling caches, in case helpers are added later
+node_modules/
+.cache/
+.parcel-cache/
+.next/
+
+# ML experiment artifacts that should not go to GitHub
+wandb/
+mlruns/
+runs/
+checkpoints/
+checkpoint*/
+model_artifacts/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.bin
+*.gguf
+
+# Local editor settings
+.idea/
+.vscode/
+*.swp
+*.swo

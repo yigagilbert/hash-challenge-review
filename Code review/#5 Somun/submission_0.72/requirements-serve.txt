@@ -1,0 +1,11 @@
+# Inference (vLLM). sentence-transformers is needed at data-build time (AfriE5),
+# kept here too so a single env can build + serve.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.10.0
+vllm==0.19.1
+transformers==4.57.6
+sentence-transformers==5.5.0
+sentencepiece==0.2.0
+pyyaml>=6
+pandas>=2.0
+numpy>=2

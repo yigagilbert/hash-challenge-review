@@ -1,0 +1,16 @@
+# Inference phase (vLLM). Install into a fresh python -m venv:
+#   python3.11 -m venv .venv-serve
+#   source .venv-serve/bin/activate
+#   pip install -r requirements/serve.txt
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1
+vllm==0.6.4.post1
+transformers==4.46.3
+peft==0.13.2
+sentencepiece==0.2.0
+typer>=0.12
+pyyaml>=6
+pandas>=2.0
+rich>=13
+tqdm
+numpy<2

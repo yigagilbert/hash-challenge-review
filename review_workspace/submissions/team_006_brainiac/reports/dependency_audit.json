@@ -1,0 +1,39 @@
+{
+  "team_id": "team_006_brainiac",
+  "submission": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#6 Brainiac",
+  "dependency_files": [
+    "requirements - Darius Moruri.txt"
+  ],
+  "parsed_dependency_files": [
+    {
+      "path": "requirements - Darius Moruri.txt",
+      "line_count": 7,
+      "unpinned_requirements": [],
+      "git_installs": [],
+      "private_indexes": [],
+      "editable_installs": [],
+      "credential_or_token_references": [],
+      "paid_api_references": []
+    }
+  ],
+  "model_files": [],
+  "model_references": [
+    "STI/HIV",
+    "env/requirements-serve.txt",
+    "env/requirements-train.txt",
+    "env/requirements-venv.txt",
+    "venv/bin"
+  ],
+  "gpu_required_likely": true,
+  "cpu_fallback_detected": false,
+  "dependency_concern_detected": true,
+  "concern_categories": [
+    "external_model_download_required",
+    "gpu_cuda_assumptions"
+  ],
+  "notes": [
+    "Public Hugging Face model references are acceptable only if accessible without private credentials.",
+    "Unpinned packages reduce reproducibility but are not alone a rule violation.",
+    "External API references require manual rule review because the challenge disallows paid services/free trials requiring a credit card."
+  ]
+}

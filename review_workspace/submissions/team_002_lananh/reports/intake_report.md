@@ -1,0 +1,362 @@
+# Submission Discovery - LanAnh
+
+- Original folder path: `/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#2 LanAnh`
+- Team id: `team_002_lananh`
+- Leaderboard rank inferred from folder: `2`
+- Detected submission type: `FULL_REPRODUCIBLE_SOLUTION`
+- File count: 347
+- Total size: 6.2 MB
+- GPU required likely: Yes
+- CPU fallback detected: Yes
+- Internet calls detected: Yes
+- API calls detected: Yes
+
+## Key Files
+
+### README files
+- `README - Lan Anh.md`
+- `final_submission/LlamaFactory/README.md`
+- `final_submission/LlamaFactory/examples/README.md`
+- `final_submission/LlamaFactory/examples/README_zh.md`
+- `final_submission/README.md`
+
+### Documentation/report files
+- None detected
+
+### Requirements/environment files
+- `final_submission/LlamaFactory/pyproject.toml`
+- `final_submission/pyproject.toml`
+- `pyproject - Lan Anh.toml`
+
+### Notebook files
+- None detected
+
+### Python/shell code
+- `final_submission/LlamaFactory/src/api.py`
+- `final_submission/LlamaFactory/src/llamafactory/__init__.py`
+- `final_submission/LlamaFactory/src/llamafactory/api/__init__.py`
+- `final_submission/LlamaFactory/src/llamafactory/api/app.py`
+- `final_submission/LlamaFactory/src/llamafactory/api/chat.py`
+- `final_submission/LlamaFactory/src/llamafactory/api/common.py`
+- `final_submission/LlamaFactory/src/llamafactory/api/protocol.py`
+- `final_submission/LlamaFactory/src/llamafactory/chat/__init__.py`
+- `final_submission/LlamaFactory/src/llamafactory/chat/base_engine.py`
+- `final_submission/LlamaFactory/src/llamafactory/chat/chat_model.py`
+- `final_submission/LlamaFactory/src/llamafactory/chat/hf_engine.py`
+- `final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py`
+- `final_submission/LlamaFactory/src/llamafactory/chat/vllm_engine.py`
+- `final_submission/LlamaFactory/src/llamafactory/cli.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/__init__.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/collator.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/converter.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/data_utils.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/formatter.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/loader.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/parser.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/processor/__init__.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/processor/pretrain.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/processor/processor_utils.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/template.py`
+- `final_submission/LlamaFactory/src/llamafactory/data/tool_utils.py`
+- `final_submission/LlamaFactory/src/llamafactory/eval/__init__.py`
+- `final_submission/LlamaFactory/src/llamafactory/eval/evaluator.py`
+- `final_submission/LlamaFactory/src/llamafactory/eval/template.py`
+- `final_submission/LlamaFactory/src/llamafactory/extras/__init__.py`
+- `final_submission/LlamaFactory/src/llamafactory/extras/constants.py`
+- `final_submission/LlamaFactory/src/llamafactory/extras/env.py`
+- `final_submission/LlamaFactory/src/llamafactory/extras/logging.py`
+- `final_submission/LlamaFactory/src/llamafactory/extras/misc.py`
+- `final_submission/LlamaFactory/src/llamafactory/extras/packages.py`
+- `final_submission/LlamaFactory/src/llamafactory/extras/ploting.py`
+- `final_submission/LlamaFactory/src/llamafactory/hparams/__init__.py`
+- `final_submission/LlamaFactory/src/llamafactory/hparams/data_args.py`
+- `final_submission/LlamaFactory/src/llamafactory/hparams/evaluation_args.py`
+- `final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py`
+- `final_submission/LlamaFactory/src/llamafactory/hparams/generating_args.py`
+- `final_submission/LlamaFactory/src/llamafactory/hparams/model_args.py`
+- `final_submission/LlamaFactory/src/llamafactory/hparams/parser.py`
+- `final_submission/LlamaFactory/src/llamafactory/hparams/training_args.py`
+- `final_submission/LlamaFactory/src/llamafactory/launcher.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/__init__.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/adapter.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/loader.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/__init__.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/attention.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/checkpointing.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/embedding.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/kv_cache.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/liger_kernel.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/longlora.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/misc.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/mod.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/moe.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/packing.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/quantization.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/rope.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/unsloth.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/valuehead.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/model_utils/visual.py`
+- `final_submission/LlamaFactory/src/llamafactory/model/patcher.py`
+- `final_submission/LlamaFactory/src/llamafactory/third_party/__init__.py`
+- `final_submission/LlamaFactory/src/llamafactory/third_party/muon/__init__.py`
+- `final_submission/LlamaFactory/src/llamafactory/third_party/muon/muon.py`
+- `final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_delta_h.py`
+- `final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_gated_delta_rule.py`
+- `final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_o.py`
+- `final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_scaled_dot_kkt.py`
+- `final_submission/LlamaFactory/src/llamafactory/third_party/triton/cumsum.py`
+- `final_submission/LlamaFactory/src/llamafactory/third_party/triton/solve_tril.py`
+- `final_submission/LlamaFactory/src/llamafactory/third_party/triton/utils.py`
+- `final_submission/LlamaFactory/examples/extras/fsdp_qlora/train.sh`
+- `final_submission/LlamaFactory/examples/extras/llama_pro/expand.sh`
+- `final_submission/LlamaFactory/examples/extras/pissa/init.sh`
+- `final_submission/LlamaFactory/examples/train_lora/qwen3_lora_sft.sh`
+- `final_submission/runners/stage1_prepare_data.sh`
+- `final_submission/runners/stage2_train_all.sh`
+- `final_submission/runners/stage3_infer_all.sh`
+- `final_submission/runners/stage4_consensus.sh`
+
+### Inference entry point candidates
+- `final_submission/LlamaFactory/src/llamafactory/launcher.py`
+- `final_submission/LlamaFactory/src/llamafactory/v1/core/utils/inference_engine.py`
+- `final_submission/LlamaFactory/src/llamafactory/v1/launcher.py`
+- `final_submission/LlamaFactory/src/llamafactory/webui/components/infer.py`
+- `final_submission/pipeline/batch_infer.py`
+- `final_submission/runners/stage3_infer_all.sh`
+- `final_submission/runners/stage4_consensus.sh`
+
+### Model/checkpoint/tokenizer files
+- None detected
+
+### Model references detected in text/config
+- `1/2`
+- `1/3`
+- `1/4`
+- `2/3`
+- `3/4`
+- `4.0.0/src`
+- `4/8`
+- `4/8-bit`
+- `5/6`
+- `5/N`
+- `77476af84cc074edf5a6437f8d5ea418d7a54916/verl`
+- `8/4`
+- `AI-ModelScope/Jamba-v0.1`
+- `AI-ModelScope/Mistral-7B-Instruct-v0.1`
+- `AI-ModelScope/Mistral-7B-Instruct-v0.2`
+- `AI-ModelScope/Mistral-7B-v0.1`
+- `AI-ModelScope/Mistral-7B-v0.2-hf`
+- `AI-ModelScope/Mistral-Nemo-Instruct-2407`
+- `AI-ModelScope/Mixtral-8x22B-Instruct-v0.1`
+- `AI-ModelScope/Mixtral-8x22B-v0.1`
+- `AI-ModelScope/Mixtral-8x7B-Instruct-v0.1`
+- `AI-ModelScope/Mixtral-8x7B-v0.1`
+- `AI-ModelScope/bloom-3b`
+- `AI-ModelScope/bloom-560m`
+- `AI-ModelScope/bloom-7b1`
+- `AI-ModelScope/bloomz-3b`
+- `AI-ModelScope/bloomz-560m`
+- `AI-ModelScope/bloomz-7b1-mt`
+- `AI-ModelScope/c4ai-command-r-plus`
+- `AI-ModelScope/c4ai-command-r-v01`
+- `AI-ModelScope/chinese-alpaca-2-1.3b`
+- `AI-ModelScope/chinese-alpaca-2-13b`
+- `AI-ModelScope/chinese-alpaca-2-7b`
+- `AI-ModelScope/chinese-llama-2-1.3b`
+- `AI-ModelScope/chinese-llama-2-13b`
+- `AI-ModelScope/chinese-llama-2-7b`
+- `AI-ModelScope/codegemma-7b-it`
+- `AI-ModelScope/dbrx-base`
+- `AI-ModelScope/dbrx-instruct`
+- `AI-ModelScope/falcon-40b`
+- `AI-ModelScope/falcon-40b-instruct`
+- `AI-ModelScope/falcon-7b`
+- `AI-ModelScope/falcon-7b-instruct`
+- `AI-ModelScope/gemma-2b`
+- `AI-ModelScope/gemma-2b-it`
+- `AI-ModelScope/gemma-7b`
+- `AI-ModelScope/gemma-7b-it`
+- `AI-ModelScope/gpt2`
+- `AI-ModelScope/gpt2-large`
+- `AI-ModelScope/gpt2-medium`
+- `AI-ModelScope/granite-3.0-1b-a400m-base`
+- `AI-ModelScope/granite-3.0-1b-a400m-instruct`
+- `AI-ModelScope/granite-3.0-2b-base`
+- `AI-ModelScope/granite-3.0-2b-instruct`
+- `AI-ModelScope/granite-3.0-3b-a800m-base`
+- `AI-ModelScope/granite-3.0-3b-a800m-instruct`
+- `AI-ModelScope/granite-3.0-8b-base`
+- `AI-ModelScope/granite-3.0-8b-instruct`
+- `AI-ModelScope/granite-3.1-1b-a400m-base`
+- `AI-ModelScope/granite-3.1-1b-a400m-instruct`
+- `AI-ModelScope/granite-3.1-2b-base`
+- `AI-ModelScope/granite-3.1-2b-instruct`
+- `AI-ModelScope/granite-3.1-3b-a800m-base`
+- `AI-ModelScope/granite-3.1-3b-a800m-instruct`
+- `AI-ModelScope/granite-3.1-8b-base`
+- `AI-ModelScope/granite-3.1-8b-instruct`
+- `AI-ModelScope/granite-3.2-2b-instruct`
+- `AI-ModelScope/granite-3.2-8b-instruct`
+- `AI-ModelScope/granite-3.3-2b-base`
+- `AI-ModelScope/granite-3.3-2b-instruct`
+- `AI-ModelScope/granite-3.3-8b-base`
+- `AI-ModelScope/granite-3.3-8b-instruct`
+- `AI-ModelScope/granite-vision-3.2-2b`
+- `AI-ModelScope/llava-next-110b-hf`
+- `AI-ModelScope/llava-next-72b-hf`
+- `AI-ModelScope/paligemma-3b-mix-224`
+- `AI-ModelScope/paligemma-3b-mix-448`
+- `AI-ModelScope/paligemma-3b-pt-224`
+- `AI-ModelScope/paligemma-3b-pt-448`
+- `AI-ModelScope/paligemma-3b-pt-896`
+
+### Prediction/submission CSV files
+- `submission - Lan Anh.csv`
+
+### Archives
+- None detected
+
+### Suspicious or review-sensitive files
+- None detected
+
+## Largest Files
+- `submission - Lan Anh.csv` - 4.3 MB
+- `final_submission/LlamaFactory/src/llamafactory/extras/constants.py` - 125.7 KB
+- `final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py` - 119.4 KB
+- `final_submission/LlamaFactory/src/llamafactory/webui/locales.py` - 105.8 KB
+- `final_submission/LlamaFactory/src/llamafactory/data/template.py` - 98.4 KB
+- `final_submission/LlamaFactory/src/llamafactory/train/trainer_utils.py` - 37.4 KB
+- `final_submission/LlamaFactory/src/llamafactory/data/tool_utils.py` - 34.4 KB
+- `final_submission/LlamaFactory/src/llamafactory/data/collator.py` - 27.9 KB
+- `final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/fsdp2.py` - 27.8 KB
+- `final_submission/LlamaFactory/src/llamafactory/train/callbacks.py` - 25.4 KB
+- `final_submission/LlamaFactory/src/llamafactory/hparams/parser.py` - 24.6 KB
+- `final_submission/LlamaFactory/src/llamafactory/model/patcher.py` - 23.9 KB
+- `final_submission/LlamaFactory/src/llamafactory/train/ppo/trainer.py` - 23.2 KB
+- `final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_delta_h.py` - 23.2 KB
+- `final_submission/LlamaFactory/src/llamafactory/hparams/model_args.py` - 23.1 KB
+
+## Static Flags
+### Api Calls
+- `README - Lan Anh.md:60` together with `LlamaFactory/configs/lananh/ds_z3_config.json` (the DeepSpeed
+- `final_submission/LlamaFactory/examples/README.md:213` #### Launch OpenAI-style API
+- `final_submission/LlamaFactory/examples/README_zh.md:213` #### 启动 OpenAI 风格 API
+- `final_submission/LlamaFactory/src/llamafactory/data/converter.py:373` "openai": OpenAIDatasetConverter,
+- `final_submission/LlamaFactory/src/llamafactory/data/parser.py:33` formatting: Literal["alpaca", "sharegpt", "openai"] = "alpaca"
+- `final_submission/LlamaFactory/src/llamafactory/data/template.py:759` name="cohere",
+- `final_submission/LlamaFactory/src/llamafactory/data/template.py:1199` default_system="You are ChatGPT, a large language model trained by OpenAI.",
+- `final_submission/LlamaFactory/src/llamafactory/extras/constants.py:197` template="cohere",
+- `final_submission/LlamaFactory/src/llamafactory/extras/constants.py:345` template="cohere",
+- `final_submission/LlamaFactory/src/llamafactory/extras/constants.py:1030` DownloadSource.DEFAULT: "openai-community/gpt2",
+- `final_submission/LlamaFactory/src/llamafactory/extras/constants.py:1034` DownloadSource.DEFAULT: "openai-community/gpt2-medium",
+- `final_submission/LlamaFactory/src/llamafactory/extras/constants.py:1038` DownloadSource.DEFAULT: "openai-community/gpt2-large",
+- `final_submission/LlamaFactory/src/llamafactory/extras/constants.py:1042` DownloadSource.DEFAULT: "openai-community/gpt2-xl",
+- `final_submission/LlamaFactory/src/llamafactory/extras/constants.py:1052` DownloadSource.DEFAULT: "openai/gpt-oss-20b",
+- `final_submission/LlamaFactory/src/llamafactory/extras/constants.py:1053` DownloadSource.MODELSCOPE: "openai/gpt-oss-20b",
+- `final_submission/LlamaFactory/src/llamafactory/extras/constants.py:1056` DownloadSource.DEFAULT: "openai/gpt-oss-120b",
+- `final_submission/LlamaFactory/src/llamafactory/extras/constants.py:1057` DownloadSource.MODELSCOPE: "openai/gpt-oss-120b",
+- `final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py:601` raise ValueError("Cannot use LoRA with GaLore, APOLLO or BAdam together.")
+- `final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py:604` raise ValueError("Cannot use GaLore, APOLLO or BAdam together.")
+- `final_submission/LlamaFactory/src/llamafactory/hparams/parser.py:372` raise ValueError("Cannot use `predict_with_generate` and `compute_accuracy` together.")
+- `final_submission/LlamaFactory/src/llamafactory/launcher.py:25` + "|   llamafactory-cli api -h: launch an OpenAI-style API server       |\n"
+- `final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py:21` - mp_replicate: Replicate model across multiple devices.
+- `final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py:59` """Model parallel replicate size, default to 1."""
+- `final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/parallelization/ulysses.py:114` # TODO (Reza): change the api on the megatron-deepspeed side so that we only receive all data (q,k, and v) together!
+- `final_submission/LlamaFactory/src/llamafactory/v1/utils/types.py:83` """Model parallel replicate size, default to 1."""
+### Network Calls
+- `final_submission/LlamaFactory/examples/README.md:158` To launch an elastic job with `MAX_RESTARTS` failures retries, run the following on at least `MIN_NNODES` nodes and at most `MAX_NNODES` nodes. `RDZV_ID` should be set as a unique job id (shared by all nodes participating in the job). See also [torchrun](https
+- `final_submission/LlamaFactory/examples/README_zh.md:99` 要启动一个支持弹性节点和容错的多机指令微调，在每个节点上执行以下命令。弹性节点数量范围为 `MIN_NNODES:MAX_NNODES`，每个节点最多允许因为错误重启 `MAX_RESTARTS` 次。`RDZV_ID` 应设置为一个唯一的作业 ID（由参与该作业的所有节点共享）。更多细节可以参考官方文档 [torchrun](https://docs.pytorch.org/docs/stable/elastic/run.html)。
+- `final_submission/LlamaFactory/examples/deepspeed/ds_z2_autotp_config.json:2` "_comment": "suooprted model list: https://www.deepspeed.ai/tutorials/automatic-tensor-parallelism/#supported-models",
+- `final_submission/LlamaFactory/src/api.py:7` #     http://www.apache.org/licenses/LICENSE-2.0
+- `final_submission/LlamaFactory/src/api.py:28` print(f"Visit http://localhost:{api_port}/docs for API document.")
+- `final_submission/LlamaFactory/src/llamafactory/__init__.py:7` #     http://www.apache.org/licenses/LICENSE-2.0
+- `final_submission/LlamaFactory/src/llamafactory/api/app.py:7` #     http://www.apache.org/licenses/LICENSE-2.0
+- `final_submission/LlamaFactory/src/llamafactory/api/app.py:132` print(f"Visit http://localhost:{api_port}/docs for API document.")
+- `final_submission/LlamaFactory/src/llamafactory/api/chat.py:7` #     http://www.apache.org/licenses/LICENSE-2.0
+- `final_submission/LlamaFactory/src/llamafactory/api/chat.py:131` image_stream = requests.get(image_url, stream=True).raw
+- `final_submission/LlamaFactory/src/llamafactory/api/chat.py:144` video_stream = requests.get(video_url, stream=True).raw
+- `final_submission/LlamaFactory/src/llamafactory/api/chat.py:157` audio_stream = requests.get(audio_url, stream=True).raw
+- `final_submission/LlamaFactory/src/llamafactory/api/common.py:7` #     http://www.apache.org/licenses/LICENSE-2.0
+- `final_submission/LlamaFactory/src/llamafactory/api/protocol.py:7` #     http://www.apache.org/licenses/LICENSE-2.0
+- `final_submission/LlamaFactory/src/llamafactory/chat/__init__.py:7` #     http://www.apache.org/licenses/LICENSE-2.0
+- `final_submission/LlamaFactory/src/llamafactory/chat/base_engine.py:7` #     http://www.apache.org/licenses/LICENSE-2.0
+- `final_submission/LlamaFactory/src/llamafactory/chat/chat_model.py:4` # https://github.com/THUDM/ChatGLM-6B/blob/main/cli_demo.py
+- `final_submission/LlamaFactory/src/llamafactory/chat/chat_model.py:10` #     http://www.apache.org/licenses/LICENSE-2.0
+- `final_submission/LlamaFactory/src/llamafactory/chat/hf_engine.py:7` #     http://www.apache.org/licenses/LICENSE-2.0
+- `final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py:7` #     http://www.apache.org/licenses/LICENSE-2.0
+- `final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py:52` with it via HTTP requests.
+- `final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py:55` https://docs.sglang.ai/backend/send_request.html
+- `final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py:111` self.base_url = f"http://localhost:{port}"
+- `final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py:118` response = requests.get(f"{self.base_url}/get_model_info", timeout=5)
+- `final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py:217` response = requests.post(f"{self.base_url}/generate", json=json_data, stream=True)
+### Hardcoded Paths
+- `final_submission/LlamaFactory/configs/lananh/q35_27b_n5.yaml:22` dataset_dir: /srv/lananh/data/n5
+- `final_submission/LlamaFactory/configs/lananh/q35_27b_n7.yaml:22` dataset_dir: /srv/lananh/data/n7
+- `final_submission/LlamaFactory/configs/lananh/q36_27b_n5.yaml:22` dataset_dir: /srv/lananh/data/n5
+- `final_submission/LlamaFactory/configs/lananh/q36_27b_n7.yaml:22` dataset_dir: /srv/lananh/data/n7
+- `final_submission/LlamaFactory/configs/lananh/q3_32b_n5.yaml:22` dataset_dir: /srv/lananh/data/n5
+- `final_submission/LlamaFactory/configs/lananh/q3_32b_n7.yaml:22` dataset_dir: /srv/lananh/data/n7
+- `final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_batching_normal.yaml:15` dcp_path: null # /mnt/f/pretrain_models/Qwen3-0.6B-dcp
+- `final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_dynamic_batching.yaml:14` dcp_path: null # /mnt/f/pretrain_models/Qwen3-0.6B-dcp
+- `final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_dynamic_padding_free.yaml:14` dcp_path: null # /mnt/f/pretrain_models/Qwen3-0.6B-dcp
+- `final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_padding_free.yaml:14` dcp_path: null # /mnt/f/pretrain_models/Qwen3-0.6B-dcp
+- `final_submission/LlamaFactory/examples/v1/train_full/train_full_fsdp2.yaml:14` dcp_path: null # /mnt/f/pretrain_models/Qwen3-0.6B-dcp
+- `final_submission/LlamaFactory/examples/v1/train_full/train_full_liger_kernel.yaml:14` dcp_path: null # /mnt/f/pretrain_models/Qwen3-0.6B-dcp
+- `final_submission/runners/stage1_prepare_data.sh:10` echo "[1] done. Inspect $WS/data/{retrieval,n5,n7}/"
+### Gpu Terms
+- `README - Lan Anh.md:16` | **B** SFT | 6× LlamaFactory LoRA fine-tunes (r=128 α=256, **3 epochs**, cosine LR, DeepSpeed ZeRO-3, eff_bs=64) | `pipeline/train_lf.py` |
+- `README - Lan Anh.md:17` | **C** Inference | vLLM batched greedy decoding per adapter (T=0, no thinking mode) | `pipeline/batch_infer.py` |
+- `README - Lan Anh.md:45` Three independent conda envs (LlamaFactory ↔ vLLM ship incompatible torch ABIs):
+- `README - Lan Anh.md:49` conda env create -f envs/vllm.yml             # Stage C
+- `README - Lan Anh.md:56` cd LlamaFactory && pip install -e ".[deepspeed]"
+- `README - Lan Anh.md:60` together with `LlamaFactory/configs/lananh/ds_z3_config.json` (the DeepSpeed
+- `README - Lan Anh.md:90` conda activate lananh-vllm
+- `README - Lan Anh.md:162` - vLLM is deterministic under `temperature=0` *for the same hardware, driver,
+- `README - Lan Anh.md:176` | Eedi – Mining Misconceptions in Mathematics | Retrieve-and-rerank with QLoRA reranker + LB-correlated CV; the pairwise-agreement style consensus selector mirrors the Eedi top-5 "answer-affinity" pattern. |
+- `README - Lan Anh.md:192` │   ├── llamafactory.yml   vllm.yml   consensus.yml
+- `final_submission/LlamaFactory/configs/lananh/q35_27b_n5.yaml:46` deepspeed: /srv/lananh/lananh_submission/LlamaFactory/configs/lananh/ds_z3_config.json
+- `final_submission/LlamaFactory/configs/lananh/q35_27b_n7.yaml:46` deepspeed: /srv/lananh/lananh_submission/LlamaFactory/configs/lananh/ds_z3_config.json
+- `final_submission/LlamaFactory/configs/lananh/q36_27b_n5.yaml:46` deepspeed: /srv/lananh/lananh_submission/LlamaFactory/configs/lananh/ds_z3_config.json
+- `final_submission/LlamaFactory/configs/lananh/q36_27b_n7.yaml:46` deepspeed: /srv/lananh/lananh_submission/LlamaFactory/configs/lananh/ds_z3_config.json
+- `final_submission/LlamaFactory/configs/lananh/q3_32b_n5.yaml:46` deepspeed: /srv/lananh/lananh_submission/LlamaFactory/configs/lananh/ds_z3_config.json
+- `final_submission/LlamaFactory/configs/lananh/q3_32b_n7.yaml:46` deepspeed: /srv/lananh/lananh_submission/LlamaFactory/configs/lananh/ds_z3_config.json
+- `final_submission/LlamaFactory/examples/README.md:8` - [QLoRA Fine-Tuning](#qlora-fine-tuning)
+- `final_submission/LlamaFactory/examples/README.md:14` Use `CUDA_VISIBLE_DEVICES` (GPU) or `ASCEND_RT_VISIBLE_DEVICES` (NPU) to choose computing devices.
+- `final_submission/LlamaFactory/examples/README.md:27` CUDA_VISIBLE_DEVICES=0,1 llamafactory-cli train examples/train_lora/qwen3_lora_sft.yaml \
+- `final_submission/LlamaFactory/examples/README.md:97` #### Supervised Fine-Tuning with DeepSpeed ZeRO-3 (Weight Sharding)
+- `final_submission/LlamaFactory/examples/README.md:109` ### QLoRA Fine-Tuning
+- `final_submission/LlamaFactory/examples/README.md:111` #### Supervised Fine-Tuning with 4/8-bit Bitsandbytes/HQQ/EETQ Quantization (Recommended)
+- `final_submission/LlamaFactory/examples/README.md:114` llamafactory-cli train examples/train_qlora/qwen3_lora_sft_otfq.yaml
+- `final_submission/LlamaFactory/examples/README.md:117` #### Supervised Fine-Tuning with 4-bit Bitsandbytes Quantization on Ascend NPU
+- `final_submission/LlamaFactory/examples/README.md:120` llamafactory-cli train examples/train_qlora/qwen3_lora_sft_bnb_npu.yaml
+### Suspicious Names
+- `README - Lan Anh.md:1` # LanAnh — Multilingual SRH-QA Solution
+- `README - Lan Anh.md:3` LoRA-pool solution for the Zindi **Multilingual Health-QA in Low-Resource African
+- `README - Lan Anh.md:9` ## 1. Solution Summary
+- `README - Lan Anh.md:113` Use the wrapped <evidence> blocks below as the single source of truth: copy
+- `README - Lan Anh.md:142` candidate answers and keeps the one that is most consistent with the rest of
+- `final_submission/LlamaFactory/src/llamafactory/api/common.py:88` detail="Access to private or reserved IP addresses is not allowed.",
+- `final_submission/LlamaFactory/src/llamafactory/data/collator.py:140` Features should contain input_ids, attention_mask, labels, and optionally contain images, videos and audios.
+- `final_submission/LlamaFactory/src/llamafactory/data/collator.py:380` features[0]["labels"] = features[0]["labels"] + [IGNORE_INDEX] * len(fake_input_ids)
+- `final_submission/LlamaFactory/src/llamafactory/data/collator.py:384` features[0]["labels"] = [IGNORE_INDEX] * len(fake_input_ids) + features[0]["labels"]
+- `final_submission/LlamaFactory/src/llamafactory/data/collator.py:475` return {"data": features, "input_ids": features["input_ids"], "labels": features["labels"]}
+- `final_submission/LlamaFactory/src/llamafactory/data/collator.py:507` keys_on_seq_dim_1 = {"input_ids", "labels", "attention_mask", "token_type_ids"}
+- `final_submission/LlamaFactory/src/llamafactory/data/collator.py:557` "labels": feature[f"{key}_labels"],
+- `final_submission/LlamaFactory/src/llamafactory/data/collator.py:579` "labels": feature["labels"],
+- `final_submission/LlamaFactory/src/llamafactory/data/collator.py:587` "labels": feature["kl_labels"],
+- `final_submission/LlamaFactory/src/llamafactory/data/collator.py:600` batch["kl_labels"] = kl_batch["labels"]
+- `final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py:436` labels: list[int] | None,
+- `final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py:445` return input_ids, labels
+- `final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py:1747` labels: list[int] | None,
+- `final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py:1759` if labels is not None:
+- `final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py:1760` labels = [IGNORE_INDEX] * num_images * image_seqlen + labels
+- `final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py:1762` return input_ids, labels
+- `final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py:2805` LFM2.5-VL uses dynamic image token counts based on image resolution.
+- `final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py:80` labels = [IGNORE_INDEX] * source_len + response_ids
+- `final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py:82` kl_labels = [IGNORE_INDEX] * kl_source_len + kl_response_ids
+- `final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py:83` return input_ids, labels, kl_input_ids, kl_labels, kto_tag

@@ -1,0 +1,138 @@
+{
+  "original_path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#6 Brainiac",
+  "folder_name": "#6 Brainiac",
+  "team_id": "team_006_brainiac",
+  "participant_name": "Brainiac",
+  "leaderboard_rank": 6,
+  "file_count": 3,
+  "total_size_bytes": 4979812,
+  "total_size": "4.7 MB",
+  "suffix_counts": {
+    ".csv": 1,
+    ".pdf": 1,
+    ".txt": 1
+  },
+  "files": [
+    {
+      "path": "Solution_Documentation - Darius Moruri (1).pdf",
+      "name": "Solution_Documentation - Darius Moruri (1).pdf",
+      "suffix": ".pdf",
+      "size_bytes": 473336,
+      "size": "462.2 KB",
+      "executable": false
+    },
+    {
+      "path": "requirements - Darius Moruri.txt",
+      "name": "requirements - Darius Moruri.txt",
+      "suffix": ".txt",
+      "size_bytes": 830,
+      "size": "830 B",
+      "executable": false
+    },
+    {
+      "path": "sub_v40 - Darius Moruri.csv",
+      "name": "sub_v40 - Darius Moruri.csv",
+      "suffix": ".csv",
+      "size_bytes": 4505646,
+      "size": "4.3 MB",
+      "executable": false
+    }
+  ],
+  "largest_files": [
+    {
+      "path": "sub_v40 - Darius Moruri.csv",
+      "name": "sub_v40 - Darius Moruri.csv",
+      "suffix": ".csv",
+      "size_bytes": 4505646,
+      "size": "4.3 MB",
+      "executable": false
+    },
+    {
+      "path": "Solution_Documentation - Darius Moruri (1).pdf",
+      "name": "Solution_Documentation - Darius Moruri (1).pdf",
+      "suffix": ".pdf",
+      "size_bytes": 473336,
+      "size": "462.2 KB",
+      "executable": false
+    },
+    {
+      "path": "requirements - Darius Moruri.txt",
+      "name": "requirements - Darius Moruri.txt",
+      "suffix": ".txt",
+      "size_bytes": 830,
+      "size": "830 B",
+      "executable": false
+    }
+  ],
+  "categories": {
+    "readme_files": [],
+    "documentation_files": [
+      "Solution_Documentation - Darius Moruri (1).pdf"
+    ],
+    "requirements_files": [
+      "requirements - Darius Moruri.txt"
+    ],
+    "environment_files": [],
+    "notebooks": [],
+    "python_scripts": [],
+    "shell_scripts": [],
+    "training_code": [],
+    "inference_code": [],
+    "evaluation_code": [],
+    "model_files": [],
+    "tokenizer_files": [],
+    "config_files": [],
+    "prediction_files": [
+      "sub_v40 - Darius Moruri.csv"
+    ],
+    "logs": [],
+    "data_files": [
+      "sub_v40 - Darius Moruri.csv"
+    ],
+    "archives": [],
+    "hidden_files": [],
+    "large_files": [],
+    "suspicious_files": [
+      "Solution_Documentation - Darius Moruri (1).pdf"
+    ],
+    "cache_files": []
+  },
+  "entrypoint_candidates": [],
+  "model_references": [
+    "STI/HIV",
+    "env/requirements-serve.txt",
+    "env/requirements-train.txt",
+    "env/requirements-venv.txt",
+    "venv/bin"
+  ],
+  "gpu_required_likely": true,
+  "cpu_fallback_detected": false,
+  "internet_calls_detected": true,
+  "api_calls_detected": false,
+  "findings": {
+    "api_calls": [],
+    "network_calls": [
+      {
+        "file": "sub_v40 - Darius Moruri.csv",
+        "line": 2,
+        "text": "ID_TS_Aka_Gha_A3B1799D,\"Nneɛma a wɔde bɛyɛ nkyerɛkyerɛ nneɛma, adwumayɛbea ahorow, ne akuw a wɔreyɛ adwuma de asiw GBV ano no bi ne: Ghana Health Service: https://ghs.gov.gh/ betumi anya nneɛma a ɛfa nna mu basabasayɛ ne GBV ho. Planned Parenthood Association "
+      }
+    ],
+    "hardcoded_paths": [],
+    "gpu_terms": [
+      {
+        "file": "requirements - Darius Moruri.txt",
+        "line": 11,
+        "text": "#   env/requirements-serve.txt   vLLM GPU env (live gemma-4-31B judge + generation)"
+      },
+      {
+        "file": "requirements - Darius Moruri.txt",
+        "line": 12,
+        "text": "#   env/requirements-train.txt   fine-tuning GPU env (deepspeed + peft + unsloth)"
+      }
+    ],
+    "suspicious_names": []
+  },
+  "conflict_of_interest": false,
+  "submission_type": "PREDICTION_ONLY"
+}

@@ -1,0 +1,18 @@
+metric,return_code,wall_time_sec,peak_rss_mb,final_score,command,wall_time_min,peak_rss_gb
+AfroLM BERTScore cached Par: ref vs ref,0,81.37,2162.8,1.0,python afrolm_bertscore_f1_cached_par.py ref_bert_test.csv ref_bert_test.csv,1.3561666666666667,2.112109375
+AfroLM BERTScore cached Par: ref vs ref,0,83.0,2161.4,1.0,python afrolm_bertscore_f1_cached_par.py ref_bert_test.csv ref_bert_test.csv,1.3833333333333333,2.1107421875
+AfroLM BERTScore cached Par: ref vs submission,0,41.505,2133.2,0.6609,python afrolm_bertscore_f1_cached_par.py ref_bert_test.csv submission_bert_test.csv,0.6917500000000001,2.083203125
+AfroLM BERTScore cached Par: ref vs submission,0,71.687,2254.6,0.6609,python afrolm_bertscore_f1_cached_par.py ref_bert_test.csv submission_bert_test.csv,1.1947833333333333,2.2017578125
+LLM-as-a-Judge cached Par Async: ref vs ref,0,0.925,65.2,0.9953,python afrollm_judge_batched_tokens_async.py ref_bert_test.csv ref_bert_test.csv .env,0.015416666666666667,0.063671875
+LLM-as-a-Judge cached Par Async: ref vs ref,0,171.615,91.5,0.9953,python afrollm_judge_batched_tokens_async.py ref_bert_test.csv ref_bert_test.csv .env,2.86025,0.08935546875
+LLM-as-a-Judge cached Par Async: ref vs submission,0,1.313,65.0,0.0042,python afrollm_judge_batched_tokens_async.py ref_bert_test.csv submission_bert_test.csv .env,0.02188333333333333,0.0634765625
+LLM-as-a-Judge cached Par Async: ref vs submission,0,160.2,86.9,0.0042,python afrollm_judge_batched_tokens_async.py ref_bert_test.csv submission_bert_test.csv .env,2.67,0.08486328125
+ROUGE-1 F1 cached Par: ref vs ref,0,1.648,202.3,1.0,python rouge_1_f1_correct_cached_par.py ref_bert_test.csv ref_bert_test.csv,0.027466666666666664,0.19755859375
+ROUGE-1 F1 cached Par: ref vs ref,0,2.052,208.7,1.0,python rouge_1_f1_correct_cached_par.py ref_bert_test.csv ref_bert_test.csv,0.0342,0.20380859375
+ROUGE-1 F1 cached Par: ref vs submission,0,1.54,202.7,0.0,python rouge_1_f1_correct_cached_par.py ref_bert_test.csv submission_bert_test.csv,0.025666666666666667,0.19794921875
+ROUGE-1 F1 cached Par: ref vs submission,0,2.758,214.4,0.0,python rouge_1_f1_correct_cached_par.py ref_bert_test.csv submission_bert_test.csv,0.04596666666666667,0.209375
+ROUGE-L F1 cached Par Async: ref vs submission,1,1.331,66.9,,python afrollm_judge_batched_tokens_async.py ref_bert_test.csv submission_bert_test.csv,0.022183333333333333,0.06533203125
+ROUGE-L F1 cached Par: ref vs ref,0,1.59,203.4,1.0,python rouge_l_f1_correct_cached_par.py ref_bert_test.csv ref_bert_test.csv,0.026500000000000003,0.1986328125
+ROUGE-L F1 cached Par: ref vs ref,0,1.596,203.8,1.0,python rouge_l_f1_correct_cached_par.py ref_bert_test.csv ref_bert_test.csv,0.026600000000000002,0.1990234375
+ROUGE-L F1 cached Par: ref vs submission,0,1.539,202.4,0.0,python rouge_l_f1_correct_cached_par.py ref_bert_test.csv submission_bert_test.csv,0.02565,0.19765625
+ROUGE-L F1 cached Par: ref vs submission,0,2.251,202.6,0.0,python rouge_l_f1_correct_cached_par.py ref_bert_test.csv submission_bert_test.csv,0.03751666666666666,0.1978515625

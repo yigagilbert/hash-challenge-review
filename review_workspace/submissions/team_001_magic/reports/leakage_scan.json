@@ -1,0 +1,208 @@
+{
+  "team_id": "team_001_magic",
+  "submission": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#1 Magic",
+  "leakage_or_rule_concern_detected": true,
+  "concern_categories": [
+    "test_id_condition"
+  ],
+  "suspicious_files": [],
+  "large_mapping_files": [],
+  "pattern_hits": {
+    "solution_or_gold_file_reference": [],
+    "id_to_answer_mapping": [],
+    "test_id_condition": [
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test.py",
+        "line": 64,
+        "text": "if p_row[\"ID\"] == t_row[\"ID\"]:"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test.py",
+        "line": 67,
+        "text": "demos[t_row[\"ID\"]] = ["
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test.py",
+        "line": 86,
+        "text": "test_id = test_row[\"ID\"]"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k4.py",
+        "line": 55,
+        "text": "if p_row[\"ID\"] == t_row[\"ID\"]:"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k4.py",
+        "line": 58,
+        "text": "demos[t_row[\"ID\"]] = ["
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k4.py",
+        "line": 72,
+        "text": "test_id = test_row[\"ID\"]"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k5.py",
+        "line": 59,
+        "text": "if p_row[\"ID\"] == t_row[\"ID\"]:"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k5.py",
+        "line": 62,
+        "text": "demos[t_row[\"ID\"]] = ["
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k5.py",
+        "line": 76,
+        "text": "test_id = test_row[\"ID\"]"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k7.py",
+        "line": 58,
+        "text": "if p_row[\"ID\"] == t_row[\"ID\"]:"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k7.py",
+        "line": 61,
+        "text": "demos[t_row[\"ID\"]] = ["
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_test_k7.py",
+        "line": 75,
+        "text": "test_id = test_row[\"ID\"]"
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_train.py",
+        "line": 41,
+        "text": "demos_by_id[row[\"ID\"]] = ["
+      },
+      {
+        "file": "Magic_submission/data_builders/build_fewshot_train.py",
+        "line": 54,
+        "text": "dem = demos_by_id.get(pool_row[\"ID\"], [])"
+      },
+      {
+        "file": "Magic_submission/scripts/build_ensemble.py",
+        "line": 93,
+        "text": "return {row[\"ID\"]: str(row[col]) for row in r}"
+      }
+    ],
+    "private_leaderboard_language": [],
+    "external_service": [],
+    "unknown_download": [
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 24,
+        "text": "# LlamaFactory installed in dev mode (git clone)"
+      },
+      {
+        "file": "Magic_submission/environment.md",
+        "line": 25,
+        "text": "git clone https://github.com/hiyouga/LLaMA-Factory.git"
+      },
+      {
+        "file": "Magic_submission/requirements/train.txt",
+        "line": 8,
+        "text": "# git clone https://github.com/hiyouga/LLaMA-Factory.git"
+      },
+      {
+        "file": "environment - Magic Card.md",
+        "line": 24,
+        "text": "# LlamaFactory installed in dev mode (git clone)"
+      },
+      {
+        "file": "environment - Magic Card.md",
+        "line": 25,
+        "text": "git clone https://github.com/hiyouga/LLaMA-Factory.git"
+      }
+    ]
+  },
+  "api_calls_detected": false,
+  "internet_calls_detected": true,
+  "model_references": [
+    "3/4",
+    "5/K",
+    "6144/8192",
+    "8/GPU",
+    "ADAPTER/adapter_model.safetensors",
+    "Akan/Amharic",
+    "CSV/JSONL",
+    "HUB/Qwen3-32B",
+    "HUB/Qwen3.5-27B",
+    "HUB/Qwen3.6-27B",
+    "HUB_ROOT/Qwen3-32B",
+    "HUB_ROOT/Qwen3.5-27B",
+    "HUB_ROOT/Qwen3.6-27B",
+    "LF/data",
+    "Luganda/Swahili",
+    "Magic_submission/LF",
+    "Magic_submission/README.md",
+    "Magic_submission/candidate_csvs",
+    "Magic_submission/checkpoints",
+    "Magic_submission/checkpoints_trained",
+    "Magic_submission/configs",
+    "Magic_submission/data",
+    "Magic_submission/data_builders",
+    "Magic_submission/docs",
+    "Magic_submission/environment.md",
+    "Magic_submission/go.csv",
+    "Magic_submission/hf_cache",
+    "Magic_submission/hub",
+    "Magic_submission/requirements",
+    "Magic_submission/scripts",
+    "Magic_submission/training_logs",
+    "McGill-NLP/AfriE5-Large-instruct",
+    "OUT_DIR/final_predictions.jsonl",
+    "Q3.5/3.6-27B",
+    "Q3.5/Q3-32B",
+    "Q3.5/Q3.6",
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3.5-27B",
+    "Qwen/Qwen3.6-27B",
+    "Qwen3.5-27B-5fewshots-bs64-3eps-v8prompt-ckpt-1500/predictions.jsonl",
+    "Qwen3.5/3.6",
+    "Qwen3.5/6",
+    "Qwen3.5/Qwen3.6",
+    "RL/RLHF",
+    "ROOT/LF",
+    "ROOT/_predict_workdir",
+    "ROOT/candidate_csvs",
+    "ROOT/checkpoints",
+    "ROOT/hub",
+    "ROOT/scripts",
+    "ROOT/training_logs",
+    "STI/HIV",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV.json",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV_fewshot_k3.json",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV_fewshot_k4.json",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV_fewshot_k5.json",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV_fewshot_k5_v8.json",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV_fewshot_k7.json",
+    "TEST_DIR/msrh_rag_test_k3_AfriE5_TV_fewshot_k7_v8.json",
+    "Test/SampleSubmission",
+    "Train/Val",
+    "WORK/predictions.jsonl",
+    "bin/bash",
+    "ck-1200/1100",
+    "configs/ds_z3_config.json",
+    "data/SampleSubmission.csv",
+    "data/Test.csv",
+    "data/Train.csv",
+    "data/Val.csv",
+    "data/msrh_rag_test_k3_AfriE5_TV",
+    "data/msrh_rag_test_k3_AfriE5_TV.json",
+    "data/msrh_rag_test_k3_AfriE5_TV_fewshot_k5_v8.json",
+    "data_builders/build_afrie5_k5.py",
+    "data_builders/build_fewshot_",
+    "data_builders/build_fewshot_test",
+    "data_builders/build_fewshot_test.py",
+    "data_builders/build_fewshot_test_k4.py",
+    "data_builders/build_fewshot_test_k5.py",
+    "data_builders/build_fewshot_test_k7.py",
+    "data_builders/build_fewshot_train.py"
+  ],
+  "notes": [
+    "This is a static scan. Hits require manual review before any rule conclusion.",
+    "References to public model downloads are not automatically violations."
+  ]
+}

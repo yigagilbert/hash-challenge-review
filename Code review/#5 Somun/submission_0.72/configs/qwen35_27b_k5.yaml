@@ -1,0 +1,25 @@
+run_id: qwen35_27b_k5
+# One training run, TWO saved steps -> two of the four prediction sets.
+train:
+  base_model: /mnt/somun/hub/Qwen3.5-27B
+  n_shots: 5
+  max_seq_len: 6172
+  lora_rank: 64
+  lora_alpha: 64
+  lora_dropout: 0.1
+  learning_rate: 2.0e-4
+  epochs: 3.0
+  micro_batch: 2
+  grad_accum: 8
+  warmup_ratio: 0.03
+  weight_decay: 0.0
+  lr_scheduler: cosine
+  save_every: 100
+  seed: 17
+infer:
+  steps: [3600, 3900]   # two snapshots around the K=5 plateau (~70% of the 3-epoch run)
+  max_model_len: 6172
+  max_new_tokens: 512
+  max_num_seqs: 48
+  gpu_mem_util: 0.90
+  max_lora_rank: 64

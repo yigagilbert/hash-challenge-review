@@ -1,0 +1,678 @@
+{
+  "team_id": "team_002_lananh",
+  "submission": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#2 LanAnh",
+  "leakage_or_rule_concern_detected": true,
+  "concern_categories": [
+    "id_to_answer_mapping",
+    "test_id_condition",
+    "external_service",
+    "large_mapping_files"
+  ],
+  "suspicious_files": [],
+  "large_mapping_files": [
+    {
+      "path": "submission - Lan Anh.csv",
+      "size_bytes": 4501353
+    }
+  ],
+  "pattern_hits": {
+    "solution_or_gold_file_reference": [],
+    "id_to_answer_mapping": [
+      {
+        "file": "final_submission/pipeline/batch_infer.py",
+        "line": 15,
+        "text": "_GPU_MEMORY_UTILIZATION = 0.85  # hardcoded for LanAnh runs"
+      }
+    ],
+    "test_id_condition": [
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/hf_engine.py",
+        "line": 195,
+        "text": "if key == \"second_per_grid_ts\":  # qwen2.5vl special case"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 187,
+        "text": "if \"second_per_grid_ts\" in mm_inputs:  # for qwen2vl"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 286,
+        "text": "if not is_valid_image(frame) and not isinstance(frame, dict) and not os.path.exists(frame):"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 1229,
+        "text": "if \"valid_image_nums_ls\" in kwargs:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 1260,
+        "text": "if \"valid_audio_nums_ls\" in kwargs:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 1937,
+        "text": "if not is_valid_image(frame) and not isinstance(frame, dict) and not os.path.exists(frame):"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 2200,
+        "text": "if \"second_per_grid_ts\" in processor.model_input_names:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 2352,
+        "text": "if \"second_per_grid_ts\" in processor.model_input_names:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 2382,
+        "text": "num_frames = video_grid_thw[0][0] if len(video_grid_thw) > 0 else 0  # hard code for now"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 2494,
+        "text": "num_frames = video_grid_thw[0][0] if len(video_grid_thw) > 0 else 0  # hard code for now"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/embedding.py",
+        "line": 200,
+        "text": "valid_token_ids = [tid for tid in token_ids if tid not in new_id_set and 0 <= tid < vocab_size]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/embedding.py",
+        "line": 202,
+        "text": "if len(valid_token_ids) == 0:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/train/kto/trainer.py",
+        "line": 167,
+        "text": "if \"image_grid_thw\" in batch:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/train/trainer_utils.py",
+        "line": 231,
+        "text": "if id(param) not in id_galore_params:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/train/trainer_utils.py",
+        "line": 322,
+        "text": "if id(param) not in id_apollo_params:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/train/trainer_utils.py",
+        "line": 666,
+        "text": "if not valid_mask.any():"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/train/trainer_utils.py",
+        "line": 799,
+        "text": "if not valid_mask.any():"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/triton_grouped_gemm.py",
+        "line": 89,
+        "text": "if pid_m * BLOCK_M >= m_size:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/triton_grouped_gemm.py",
+        "line": 304,
+        "text": "if pid_m >= M:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/triton_grouped_gemm.py",
+        "line": 371,
+        "text": "if pid_m >= M:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/trainers/rm_trainer.py",
+        "line": 143,
+        "text": "if not torch.any(valid_pair_mask):"
+      },
+      {
+        "file": "final_submission/pipeline/batch_infer.py",
+        "line": 80,
+        "text": "ans = predictions.get(row[\"ID\"], \"\")"
+      },
+      {
+        "file": "final_submission/pipeline/consensus.py",
+        "line": 87,
+        "text": "table[stem] = {row[\"ID\"]: str(row[target_col]) for row in reader}"
+      },
+      {
+        "file": "final_submission/pipeline/consensus.py",
+        "line": 117,
+        "text": "rid = row[\"ID\"]"
+      },
+      {
+        "file": "final_submission/pipeline/consensus.py",
+        "line": 128,
+        "text": "payload = {\"ID\": row[\"ID\"]}"
+      },
+      {
+        "file": "final_submission/pipeline/demo_prep.py",
+        "line": 41,
+        "text": "sim[i, ps[\"ID\"].eq(qrow[\"ID\"]).to_numpy()] = -np.inf"
+      },
+      {
+        "file": "final_submission/pipeline/demo_prep.py",
+        "line": 43,
+        "text": "out[qrow[\"ID\"]] = ["
+      },
+      {
+        "file": "final_submission/pipeline/retrieve.py",
+        "line": 72,
+        "text": "sim[i, ps[\"ID\"].eq(qrow[\"ID\"]).to_numpy()] = -np.inf"
+      },
+      {
+        "file": "final_submission/pipeline/retrieve.py",
+        "line": 75,
+        "text": "result[qrow[\"ID\"]] = [str(ps.iloc[int(j)][\"output\"]) for j in top[i]]"
+      }
+    ],
+    "private_leaderboard_language": [],
+    "external_service": [
+      {
+        "file": "README - Lan Anh.md",
+        "line": 60,
+        "text": "together with `LlamaFactory/configs/lananh/ds_z3_config.json` (the DeepSpeed"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 213,
+        "text": "#### Launch OpenAI-style API"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 213,
+        "text": "#### 启动 OpenAI 风格 API"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/app.py",
+        "line": 79,
+        "text": "api_key = os.getenv(\"API_KEY\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/app.py",
+        "line": 82,
+        "text": "async def verify_api_key(auth: Annotated[HTTPAuthorizationCredentials | None, Depends(security)]):"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/app.py",
+        "line": 83,
+        "text": "if api_key and (auth is None or auth.credentials != api_key):"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/app.py",
+        "line": 90,
+        "text": "dependencies=[Depends(verify_api_key)],"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/app.py",
+        "line": 100,
+        "text": "dependencies=[Depends(verify_api_key)],"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/app.py",
+        "line": 116,
+        "text": "dependencies=[Depends(verify_api_key)],"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/converter.py",
+        "line": 231,
+        "text": "class OpenAIDatasetConverter(DatasetConverter):"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/converter.py",
+        "line": 373,
+        "text": "\"openai\": OpenAIDatasetConverter,"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/parser.py",
+        "line": 33,
+        "text": "formatting: Literal[\"alpaca\", \"sharegpt\", \"openai\"] = \"alpaca\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+        "line": 759,
+        "text": "name=\"cohere\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+        "line": 1199,
+        "text": "default_system=\"You are ChatGPT, a large language model trained by OpenAI.\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 191,
+        "text": "DownloadSource.DEFAULT: \"CohereForAI/aya-23-8B\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 194,
+        "text": "DownloadSource.DEFAULT: \"CohereForAI/aya-23-35B\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 197,
+        "text": "template=\"cohere\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 330,
+        "text": "DownloadSource.DEFAULT: \"CohereForAI/c4ai-command-r-v01\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 334,
+        "text": "DownloadSource.DEFAULT: \"CohereForAI/c4ai-command-r-plus\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 338,
+        "text": "DownloadSource.DEFAULT: \"CohereForAI/c4ai-command-r-v01-4bit\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 342,
+        "text": "DownloadSource.DEFAULT: \"CohereForAI/c4ai-command-r-plus-4bit\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 345,
+        "text": "template=\"cohere\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1030,
+        "text": "DownloadSource.DEFAULT: \"openai-community/gpt2\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1034,
+        "text": "DownloadSource.DEFAULT: \"openai-community/gpt2-medium\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1038,
+        "text": "DownloadSource.DEFAULT: \"openai-community/gpt2-large\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1042,
+        "text": "DownloadSource.DEFAULT: \"openai-community/gpt2-xl\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1052,
+        "text": "DownloadSource.DEFAULT: \"openai/gpt-oss-20b\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1053,
+        "text": "DownloadSource.MODELSCOPE: \"openai/gpt-oss-20b\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1056,
+        "text": "DownloadSource.DEFAULT: \"openai/gpt-oss-120b\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1057,
+        "text": "DownloadSource.MODELSCOPE: \"openai/gpt-oss-120b\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py",
+        "line": 425,
+        "text": "swanlab_api_key: str | None = field("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py",
+        "line": 601,
+        "text": "raise ValueError(\"Cannot use LoRA with GaLore, APOLLO or BAdam together.\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py",
+        "line": 604,
+        "text": "raise ValueError(\"Cannot use GaLore, APOLLO or BAdam together.\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py",
+        "line": 624,
+        "text": "args = {k: f\"<{k.upper()}>\" if k.endswith(\"api_key\") else v for k, v in args.items()}"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/parser.py",
+        "line": 372,
+        "text": "raise ValueError(\"Cannot use `predict_with_generate` and `compute_accuracy` together.\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/launcher.py",
+        "line": 25,
+        "text": "+ \"|   llamafactory-cli api -h: launch an OpenAI-style API server       |\\n\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/train/trainer_utils.py",
+        "line": 853,
+        "text": "if finetuning_args.swanlab_api_key is not None:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/train/trainer_utils.py",
+        "line": 854,
+        "text": "swanlab.login(api_key=finetuning_args.swanlab_api_key)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 21,
+        "text": "- mp_replicate: Replicate model across multiple devices."
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 48,
+        "text": "MP_REPLICATE = \"mp_replicate\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 58,
+        "text": "mp_replicate_size: int = 1"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 59,
+        "text": "\"\"\"Model parallel replicate size, default to 1.\"\"\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 61,
+        "text": "\"\"\"Model parallel shard size, default to world_size // mp_replicate_size.\"\"\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 71,
+        "text": "self.mp_shard_size = helper.get_world_size() // self.mp_replicate_size"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 72,
+        "text": "elif self.mp_replicate_size * self.mp_shard_size != helper.get_world_size():"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 74,
+        "text": "f\"mp_replicate_size * mp_shard_size must equal to world_size, \""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 75,
+        "text": "f\"got {self.mp_replicate_size} * {self.mp_shard_size} != {helper.get_world_size()}.\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 91,
+        "text": "return (self.mp_replicate_size, self.mp_shard_size)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 96,
+        "text": "return (Dim.MP_REPLICATE.value, Dim.MP_SHARD.value)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 142,
+        "text": "mp_replicate_size=config.get(\"mp_replicate_size\", 1),"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/data_plugins/converter.py",
+        "line": 45,
+        "text": "class OpenaiMessage(TypedDict, total=False):"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/data_plugins/converter.py",
+        "line": 50,
+        "text": "class OpenaiSample(TypedDict, total=False):"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/data_plugins/converter.py",
+        "line": 51,
+        "text": "messages: list[OpenaiMessage]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/data_plugins/converter.py",
+        "line": 55,
+        "text": "chosen: list[OpenaiMessage]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/data_plugins/converter.py",
+        "line": 56,
+        "text": "rejected: list[OpenaiMessage]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/data_plugins/converter.py",
+        "line": 180,
+        "text": "def process_message(raw_messages: list[OpenaiMessage]):"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/parallelization/ulysses.py",
+        "line": 114,
+        "text": "# TODO (Reza): change the api on the megatron-deepspeed side so that we only receive all data (q,k, and v) together!"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/utils/types.py",
+        "line": 82,
+        "text": "mp_replicate_size: NotRequired[int]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/utils/types.py",
+        "line": 83,
+        "text": "\"\"\"Model parallel replicate size, default to 1.\"\"\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/utils/types.py",
+        "line": 85,
+        "text": "\"\"\"Model parallel shard size, default to world_size // mp_replicate_size.\"\"\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/webui/components/train.py",
+        "line": 359,
+        "text": "swanlab_api_key = gr.Textbox()"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/webui/components/train.py",
+        "line": 369,
+        "text": "swanlab_api_key,"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/webui/components/train.py",
+        "line": 381,
+        "text": "swanlab_api_key=swanlab_api_key,"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/webui/locales.py",
+        "line": 2127,
+        "text": "\"swanlab_api_key\": {"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/webui/runner.py",
+        "line": 274,
+        "text": "args[\"swanlab_api_key\"] = get(\"train.swanlab_api_key\")"
+      },
+      {
+        "file": "final_submission/README.md",
+        "line": 60,
+        "text": "together with `LlamaFactory/configs/lananh/ds_z3_config.json` (the DeepSpeed"
+      }
+    ],
+    "unknown_download": [
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/chat.py",
+        "line": 131,
+        "text": "image_stream = requests.get(image_url, stream=True).raw"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/chat.py",
+        "line": 144,
+        "text": "video_stream = requests.get(video_url, stream=True).raw"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/chat.py",
+        "line": 157,
+        "text": "audio_stream = requests.get(audio_url, stream=True).raw"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py",
+        "line": 118,
+        "text": "response = requests.get(f\"{self.base_url}/get_model_info\", timeout=5)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/parser.py",
+        "line": 20,
+        "text": "from huggingface_hub import hf_hub_download"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/parser.py",
+        "line": 104,
+        "text": "config_path = hf_hub_download(repo_id=dataset_dir[7:], filename=DATA_CONFIG, repo_type=\"dataset\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/misc.py",
+        "line": 300,
+        "text": "from modelscope import snapshot_download  # type: ignore"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/misc.py",
+        "line": 309,
+        "text": "model_path = snapshot_download("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/misc.py",
+        "line": 319,
+        "text": "from openmind.utils.hub import snapshot_download  # type: ignore"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/misc.py",
+        "line": 322,
+        "text": "model_path = snapshot_download("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/core/data_engine.py",
+        "line": 40,
+        "text": "from huggingface_hub import hf_hub_download"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/core/data_engine.py",
+        "line": 75,
+        "text": "filepath = hf_hub_download(repo_id=repo_id, filename=filename, repo_type=\"dataset\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/fsdp2.py",
+        "line": 573,
+        "text": "from huggingface_hub import snapshot_download"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/fsdp2.py",
+        "line": 586,
+        "text": "local_dir = snapshot_download("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/fsdp2.py",
+        "line": 604,
+        "text": "local_dir = snapshot_download("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/fsdp2.py",
+        "line": 621,
+        "text": "local_dir = snapshot_download("
+      }
+    ]
+  },
+  "api_calls_detected": true,
+  "internet_calls_detected": true,
+  "model_references": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "2/3",
+    "3/4",
+    "4.0.0/src",
+    "4/8",
+    "4/8-bit",
+    "5/6",
+    "5/N",
+    "77476af84cc074edf5a6437f8d5ea418d7a54916/verl",
+    "8/4",
+    "AI-ModelScope/Jamba-v0.1",
+    "AI-ModelScope/Mistral-7B-Instruct-v0.1",
+    "AI-ModelScope/Mistral-7B-Instruct-v0.2",
+    "AI-ModelScope/Mistral-7B-v0.1",
+    "AI-ModelScope/Mistral-7B-v0.2-hf",
+    "AI-ModelScope/Mistral-Nemo-Instruct-2407",
+    "AI-ModelScope/Mixtral-8x22B-Instruct-v0.1",
+    "AI-ModelScope/Mixtral-8x22B-v0.1",
+    "AI-ModelScope/Mixtral-8x7B-Instruct-v0.1",
+    "AI-ModelScope/Mixtral-8x7B-v0.1",
+    "AI-ModelScope/bloom-3b",
+    "AI-ModelScope/bloom-560m",
+    "AI-ModelScope/bloom-7b1",
+    "AI-ModelScope/bloomz-3b",
+    "AI-ModelScope/bloomz-560m",
+    "AI-ModelScope/bloomz-7b1-mt",
+    "AI-ModelScope/c4ai-command-r-plus",
+    "AI-ModelScope/c4ai-command-r-v01",
+    "AI-ModelScope/chinese-alpaca-2-1.3b",
+    "AI-ModelScope/chinese-alpaca-2-13b",
+    "AI-ModelScope/chinese-alpaca-2-7b",
+    "AI-ModelScope/chinese-llama-2-1.3b",
+    "AI-ModelScope/chinese-llama-2-13b",
+    "AI-ModelScope/chinese-llama-2-7b",
+    "AI-ModelScope/codegemma-7b-it",
+    "AI-ModelScope/dbrx-base",
+    "AI-ModelScope/dbrx-instruct",
+    "AI-ModelScope/falcon-40b",
+    "AI-ModelScope/falcon-40b-instruct",
+    "AI-ModelScope/falcon-7b",
+    "AI-ModelScope/falcon-7b-instruct",
+    "AI-ModelScope/gemma-2b",
+    "AI-ModelScope/gemma-2b-it",
+    "AI-ModelScope/gemma-7b",
+    "AI-ModelScope/gemma-7b-it",
+    "AI-ModelScope/gpt2",
+    "AI-ModelScope/gpt2-large",
+    "AI-ModelScope/gpt2-medium",
+    "AI-ModelScope/granite-3.0-1b-a400m-base",
+    "AI-ModelScope/granite-3.0-1b-a400m-instruct",
+    "AI-ModelScope/granite-3.0-2b-base",
+    "AI-ModelScope/granite-3.0-2b-instruct",
+    "AI-ModelScope/granite-3.0-3b-a800m-base",
+    "AI-ModelScope/granite-3.0-3b-a800m-instruct",
+    "AI-ModelScope/granite-3.0-8b-base",
+    "AI-ModelScope/granite-3.0-8b-instruct",
+    "AI-ModelScope/granite-3.1-1b-a400m-base",
+    "AI-ModelScope/granite-3.1-1b-a400m-instruct",
+    "AI-ModelScope/granite-3.1-2b-base",
+    "AI-ModelScope/granite-3.1-2b-instruct",
+    "AI-ModelScope/granite-3.1-3b-a800m-base",
+    "AI-ModelScope/granite-3.1-3b-a800m-instruct",
+    "AI-ModelScope/granite-3.1-8b-base",
+    "AI-ModelScope/granite-3.1-8b-instruct",
+    "AI-ModelScope/granite-3.2-2b-instruct",
+    "AI-ModelScope/granite-3.2-8b-instruct",
+    "AI-ModelScope/granite-3.3-2b-base",
+    "AI-ModelScope/granite-3.3-2b-instruct",
+    "AI-ModelScope/granite-3.3-8b-base",
+    "AI-ModelScope/granite-3.3-8b-instruct",
+    "AI-ModelScope/granite-vision-3.2-2b",
+    "AI-ModelScope/llava-next-110b-hf",
+    "AI-ModelScope/llava-next-72b-hf",
+    "AI-ModelScope/paligemma-3b-mix-224",
+    "AI-ModelScope/paligemma-3b-mix-448",
+    "AI-ModelScope/paligemma-3b-pt-224",
+    "AI-ModelScope/paligemma-3b-pt-448",
+    "AI-ModelScope/paligemma-3b-pt-896"
+  ],
+  "notes": [
+    "This is a static scan. Hits require manual review before any rule conclusion.",
+    "References to public model downloads are not automatically violations."
+  ]
+}

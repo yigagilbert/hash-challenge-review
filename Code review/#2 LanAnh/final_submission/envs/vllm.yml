@@ -1,0 +1,25 @@
+# vLLM serving environment (Phase C — batched inference for the 6 LoRA adapters)
+#
+#   conda env create -f envs/vllm.yml
+#   conda activate lananh-vllm
+
+name: lananh-vllm
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - cuda-toolkit=12.6
+  - pip:
+      - --extra-index-url=https://download.pytorch.org/whl/cu126
+      - torch==2.5.1
+      - vllm==0.6.4.post1
+      - transformers==4.46.3
+      - peft==0.13.2
+      - sentencepiece==0.2.0
+      - tqdm
+      - pandas
+      - "numpy<2"

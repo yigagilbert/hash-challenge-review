@@ -1,0 +1,92 @@
+{
+  "root": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge",
+  "candidate_evaluation_files": [
+    "reurgentevaluationmetricsreviewconcerns/Makere_Metrics_Check.ipynb",
+    "reurgentevaluationmetricsreviewconcerns/afrollm_judge_batched_tokens_async.py",
+    "reurgentevaluationmetricsreviewconcerns/afrolm_bertscore_f1_cached_par.py",
+    "reurgentevaluationmetricsreviewconcerns/benchmark.csv",
+    "reurgentevaluationmetricsreviewconcerns/rouge_1_f1_correct_cached_par.py",
+    "reurgentevaluationmetricsreviewconcerns/rouge_l_f1_correct_cached_par.py"
+  ],
+  "candidate_evaluation_folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/reurgentevaluationmetricsreviewconcerns",
+  "candidate_official_data_files": [],
+  "candidate_sample_submission_files": [],
+  "candidate_gold_reference_files": [
+    "reurgentevaluationmetricsreviewconcerns/Makere_Metrics_Check.ipynb",
+    "reurgentevaluationmetricsreviewconcerns/afrollm_judge_batched_tokens_async.py",
+    "reurgentevaluationmetricsreviewconcerns/afrolm_bertscore_f1_cached_par.py",
+    "reurgentevaluationmetricsreviewconcerns/benchmark.csv",
+    "reurgentevaluationmetricsreviewconcerns/rouge_1_f1_correct_cached_par.py",
+    "reurgentevaluationmetricsreviewconcerns/rouge_l_f1_correct_cached_par.py"
+  ],
+  "candidate_participant_submission_folders": [
+    {
+      "team_id": "team_001_magic",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#1 Magic",
+      "relative_folder": "Code review/#1 Magic",
+      "file_count": 44,
+      "total_size_bytes": 9027766,
+      "total_size": "8.6 MB",
+      "empty": false
+    },
+    {
+      "team_id": "team_010_david",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#10 David",
+      "relative_folder": "Code review/#10 David",
+      "file_count": 98,
+      "total_size_bytes": 5123982,
+      "total_size": "4.9 MB",
+      "empty": false
+    },
+    {
+      "team_id": "team_002_lananh",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#2 LanAnh",
+      "relative_folder": "Code review/#2 LanAnh",
+      "file_count": 347,
+      "total_size_bytes": 6481920,
+      "total_size": "6.2 MB",
+      "empty": false
+    },
+    {
+      "team_id": "team_003_nailiw",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#3 Nailiw",
+      "relative_folder": "Code review/#3 Nailiw",
+      "file_count": 32,
+      "total_size_bytes": 4547683,
+      "total_size": "4.3 MB",
+      "empty": false
+    },
+    {
+      "team_id": "team_005_somun",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#5 Somun",
+      "relative_folder": "Code review/#5 Somun",
+      "file_count": 19,
+      "total_size_bytes": 4553856,
+      "total_size": "4.3 MB",
+      "empty": false
+    },
+    {
+      "team_id": "team_006_brainiac",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#6 Brainiac",
+      "relative_folder": "Code review/#6 Brainiac",
+      "file_count": 3,
+      "total_size_bytes": 4979812,
+      "total_size": "4.7 MB",
+      "empty": false
+    },
+    {
+      "team_id": "team_007_obiti",
+      "folder": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#7 Obiti",
+      "relative_folder": "Code review/#7 Obiti",
+      "file_count": 5,
+      "total_size_bytes": 4472171,
+      "total_size": "4.3 MB",
+      "empty": false
+    }
+  ],
+  "candidate_leaderboard_score_file": null,
+  "compressed_archives": [],
+  "missing_expected_folders": [
+    "official_data_folder"
+  ]
+}

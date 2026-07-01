@@ -1,0 +1,5195 @@
+{
+  "original_path": "/Users/sunbird/Documents/Workshop/Apps/Zindi-challenge/Code review/#2 LanAnh",
+  "folder_name": "#2 LanAnh",
+  "team_id": "team_002_lananh",
+  "participant_name": "LanAnh",
+  "leaderboard_rank": 2,
+  "file_count": 347,
+  "total_size_bytes": 6481920,
+  "total_size": "6.2 MB",
+  "suffix_counts": {
+    ".csv": 1,
+    ".json": 8,
+    ".md": 5,
+    ".py": 226,
+    ".sh": 8,
+    ".toml": 3,
+    ".yaml": 91,
+    ".yml": 3,
+    "[none]": 2
+  },
+  "files": [
+    {
+      "path": ".DS_Store",
+      "name": ".DS_Store",
+      "suffix": "",
+      "size_bytes": 6148,
+      "size": "6.0 KB",
+      "executable": false
+    },
+    {
+      "path": "README - Lan Anh.md",
+      "name": "README - Lan Anh.md",
+      "suffix": ".md",
+      "size_bytes": 8420,
+      "size": "8.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/LICENSE",
+      "name": "LICENSE",
+      "suffix": "",
+      "size_bytes": 11324,
+      "size": "11.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/README.md",
+      "name": "README.md",
+      "suffix": ".md",
+      "size_bytes": 43,
+      "size": "43 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/configs/lananh/ds_z3_config.json",
+      "name": "ds_z3_config.json",
+      "suffix": ".json",
+      "size_bytes": 815,
+      "size": "815 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/configs/lananh/pool.yaml",
+      "name": "pool.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 94,
+      "size": "94 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/configs/lananh/q35_27b_n5.yaml",
+      "name": "q35_27b_n5.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1174,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/configs/lananh/q35_27b_n7.yaml",
+      "name": "q35_27b_n7.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1176,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/configs/lananh/q36_27b_n5.yaml",
+      "name": "q36_27b_n5.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1173,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/configs/lananh/q36_27b_n7.yaml",
+      "name": "q36_27b_n7.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1176,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/configs/lananh/q3_32b_n5.yaml",
+      "name": "q3_32b_n5.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1168,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/configs/lananh/q3_32b_n7.yaml",
+      "name": "q3_32b_n7.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1169,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/README.md",
+      "name": "README.md",
+      "suffix": ".md",
+      "size_bytes": 7036,
+      "size": "6.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/README_zh.md",
+      "name": "README_zh.md",
+      "suffix": ".md",
+      "size_bytes": 6885,
+      "size": "6.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/accelerate/fsdp2_config.yaml",
+      "name": "fsdp2_config.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 592,
+      "size": "592 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/accelerate/fsdp2_config_qwen35.yaml",
+      "name": "fsdp2_config_qwen35.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 607,
+      "size": "607 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/accelerate/fsdp2_config_qwen35_moe.yaml",
+      "name": "fsdp2_config_qwen35_moe.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 613,
+      "size": "613 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/accelerate/fsdp_config.yaml",
+      "name": "fsdp_config.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 707,
+      "size": "707 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/accelerate/fsdp_config_multiple_nodes.yaml",
+      "name": "fsdp_config_multiple_nodes.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1323,
+      "size": "1.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/accelerate/fsdp_config_offload.yaml",
+      "name": "fsdp_config_offload.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 743,
+      "size": "743 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ascend/qwen3_5_full_sft_fsdp2.yaml",
+      "name": "qwen3_5_full_sft_fsdp2.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1074,
+      "size": "1.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ascend/qwen3_5moe_lora_sft_fsdp2.yaml",
+      "name": "qwen3_5moe_lora_sft_fsdp2.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1176,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ascend/qwen3_full_sft_fsdp2.yaml",
+      "name": "qwen3_full_sft_fsdp2.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 990,
+      "size": "990 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ascend/qwen3moe_full_sft_fsdp.yaml",
+      "name": "qwen3moe_full_sft_fsdp.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1057,
+      "size": "1.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ascend/qwen3vlmoe_full_sft_fsdp2.yaml",
+      "name": "qwen3vlmoe_full_sft_fsdp2.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1126,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ascend/qwen3vlmoe_lora_sft_fsdp.yaml",
+      "name": "qwen3vlmoe_lora_sft_fsdp.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 972,
+      "size": "972 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/deepspeed/ds_z0_config.json",
+      "name": "ds_z0_config.json",
+      "suffix": ".json",
+      "size_bytes": 665,
+      "size": "665 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/deepspeed/ds_z2_autotp_config.json",
+      "name": "ds_z2_autotp_config.json",
+      "suffix": ".json",
+      "size_bytes": 835,
+      "size": "835 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/deepspeed/ds_z2_config.json",
+      "name": "ds_z2_config.json",
+      "suffix": ".json",
+      "size_bytes": 665,
+      "size": "665 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/deepspeed/ds_z2_offload_config.json",
+      "name": "ds_z2_offload_config.json",
+      "suffix": ".json",
+      "size_bytes": 747,
+      "size": "747 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/deepspeed/ds_z3_config.json",
+      "name": "ds_z3_config.json",
+      "suffix": ".json",
+      "size_bytes": 789,
+      "size": "789 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/deepspeed/ds_z3_fp8_config.json",
+      "name": "ds_z3_fp8_config.json",
+      "suffix": ".json",
+      "size_bytes": 1110,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/deepspeed/ds_z3_offload_config.json",
+      "name": "ds_z3_offload_config.json",
+      "suffix": ".json",
+      "size_bytes": 949,
+      "size": "949 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/adam_mini/qwen2_full_sft.yaml",
+      "name": "qwen2_full_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 849,
+      "size": "849 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/apollo/llama3_full_sft.yaml",
+      "name": "llama3_full_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1052,
+      "size": "1.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/asft/llama2_full_asft.yaml",
+      "name": "llama2_full_asft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 889,
+      "size": "889 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/asft/qwen2_full_asft.yaml",
+      "name": "qwen2_full_asft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 888,
+      "size": "888 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/badam/llama3_full_sft.yaml",
+      "name": "llama3_full_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 963,
+      "size": "963 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/dft/qwen2_full_sft.yaml",
+      "name": "qwen2_full_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 848,
+      "size": "848 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/eaft/qwen25_05b_eaft_full.yaml",
+      "name": "qwen25_05b_eaft_full.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 753,
+      "size": "753 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/fp8/llama3_fp8_deepspeed_sft.yaml",
+      "name": "llama3_fp8_deepspeed_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1175,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/fp8/llama3_fp8_fsdp_sft.yaml",
+      "name": "llama3_fp8_fsdp_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1268,
+      "size": "1.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/fsdp_qlora/llama3_lora_sft.yaml",
+      "name": "llama3_lora_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 891,
+      "size": "891 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/fsdp_qlora/train.sh",
+      "name": "train.sh",
+      "suffix": ".sh",
+      "size_bytes": 222,
+      "size": "222 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/galore/llama3_full_sft.yaml",
+      "name": "llama3_full_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1024,
+      "size": "1.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/llama_pro/expand.sh",
+      "name": "expand.sh",
+      "suffix": ".sh",
+      "size_bytes": 165,
+      "size": "165 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/llama_pro/llama3_freeze_sft.yaml",
+      "name": "llama3_freeze_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 911,
+      "size": "911 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/loraplus/llama3_lora_sft.yaml",
+      "name": "llama3_lora_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 895,
+      "size": "895 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/mod/llama3_full_sft.yaml",
+      "name": "llama3_full_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 901,
+      "size": "901 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/multi_tokens/tokens_cfg.yaml",
+      "name": "tokens_cfg.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1083,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/muon/qwen2_full_sft.yaml",
+      "name": "qwen2_full_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 844,
+      "size": "844 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/nlg_eval/llama3_lora_predict.yaml",
+      "name": "llama3_lora_predict.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 745,
+      "size": "745 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/oft/llama3_oft_sft.yaml",
+      "name": "llama3_oft_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 934,
+      "size": "934 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/oft/qwen2_5vl_oft_sft.yaml",
+      "name": "qwen2_5vl_oft_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 985,
+      "size": "985 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/pissa/init.sh",
+      "name": "init.sh",
+      "suffix": ".sh",
+      "size_bytes": 147,
+      "size": "147 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/pissa/llama3_lora_sft.yaml",
+      "name": "llama3_lora_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 923,
+      "size": "923 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/qoft/llama3_oft_sft_awq.yaml",
+      "name": "llama3_oft_sft_awq.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 878,
+      "size": "878 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/qoft/llama3_oft_sft_bnb_npu.yaml",
+      "name": "llama3_oft_sft_bnb_npu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 946,
+      "size": "946 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/extras/qoft/llama3_oft_sft_gptq.yaml",
+      "name": "llama3_oft_sft_gptq.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 879,
+      "size": "879 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/inference/qwen3.yaml",
+      "name": "qwen3.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 178,
+      "size": "178 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/inference/qwen3_full_sft.yaml",
+      "name": "qwen3_full_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 174,
+      "size": "174 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/inference/qwen3_lora_sft.yaml",
+      "name": "qwen3_lora_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 224,
+      "size": "224 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/inference/qwen3vl.yaml",
+      "name": "qwen3vl.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 179,
+      "size": "179 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ktransformers/accelerate/fsdp2_kt_bf16.yaml",
+      "name": "fsdp2_kt_bf16.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 677,
+      "size": "677 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ktransformers/accelerate/fsdp2_kt_int4.yaml",
+      "name": "fsdp2_kt_int4.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 684,
+      "size": "684 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ktransformers/accelerate/fsdp2_kt_int8.yaml",
+      "name": "fsdp2_kt_int8.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 684,
+      "size": "684 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ktransformers/accelerate/fsdp2_kt_int8_1gpu.yaml",
+      "name": "fsdp2_kt_int8_1gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 683,
+      "size": "683 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ktransformers/accelerate/fsdp2_kt_int8_8gpu.yaml",
+      "name": "fsdp2_kt_int8_8gpu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 684,
+      "size": "684 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ktransformers/train_lora/deepseek_v2_lora_sft_kt.yaml",
+      "name": "deepseek_v2_lora_sft_kt.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1054,
+      "size": "1.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ktransformers/train_lora/deepseek_v3_lora_sft_kt.yaml",
+      "name": "deepseek_v3_lora_sft_kt.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1098,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ktransformers/train_lora/qwen3_5moe_lora_sft_kt.yaml",
+      "name": "qwen3_5moe_lora_sft_kt.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1175,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/ktransformers/train_lora/qwen3moe_lora_sft_kt.yaml",
+      "name": "qwen3moe_lora_sft_kt.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1102,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/megatron/qwen2_vl_full.yaml",
+      "name": "qwen2_vl_full.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 656,
+      "size": "656 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/megatron/qwen3_moe_full.yaml",
+      "name": "qwen3_moe_full.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 862,
+      "size": "862 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/merge_lora/qwen3_full_sft.yaml",
+      "name": "qwen3_full_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 235,
+      "size": "235 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/merge_lora/qwen3_gptq.yaml",
+      "name": "qwen3_gptq.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 308,
+      "size": "308 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/merge_lora/qwen3_lora_sft.yaml",
+      "name": "qwen3_lora_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 370,
+      "size": "370 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/merge_lora/qwen3vl_lora_sft.yaml",
+      "name": "qwen3vl_lora_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 377,
+      "size": "377 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_full/qwen3_full_sft.yaml",
+      "name": "qwen3_full_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 995,
+      "size": "995 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_full/qwen3vl_full_sft.yaml",
+      "name": "qwen3vl_full_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1047,
+      "size": "1.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_dpo.yaml",
+      "name": "qwen3_lora_dpo.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 967,
+      "size": "967 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_kto.yaml",
+      "name": "qwen3_lora_kto.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 827,
+      "size": "827 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_pretrain.yaml",
+      "name": "qwen3_lora_pretrain.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 864,
+      "size": "864 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_reward.yaml",
+      "name": "qwen3_lora_reward.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 894,
+      "size": "894 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_sft.sh",
+      "name": "qwen3_lora_sft.sh",
+      "suffix": ".sh",
+      "size_bytes": 873,
+      "size": "873 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_sft.yaml",
+      "name": "qwen3_lora_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 907,
+      "size": "907 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_sft_ds3.yaml",
+      "name": "qwen3_lora_sft_ds3.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1025,
+      "size": "1.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_sft_ray.yaml",
+      "name": "qwen3_lora_sft_ray.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 1178,
+      "size": "1.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_lora/qwen3_preprocess.yaml",
+      "name": "qwen3_preprocess.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 436,
+      "size": "436 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_lora/qwen3vl_lora_dpo.yaml",
+      "name": "qwen3vl_lora_dpo.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 987,
+      "size": "987 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_lora/qwen3vl_lora_sft.yaml",
+      "name": "qwen3vl_lora_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 965,
+      "size": "965 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_qlora/llama3_lora_sft_aqlm.yaml",
+      "name": "llama3_lora_sft_aqlm.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 865,
+      "size": "865 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_qlora/llama3_lora_sft_awq.yaml",
+      "name": "llama3_lora_sft_awq.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 853,
+      "size": "853 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_qlora/llama3_lora_sft_gptq.yaml",
+      "name": "llama3_lora_sft_gptq.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 854,
+      "size": "854 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_qlora/qwen3_lora_sft_bnb_npu.yaml",
+      "name": "qwen3_lora_sft_bnb_npu.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 919,
+      "size": "919 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/train_qlora/qwen3_lora_sft_otfq.yaml",
+      "name": "qwen3_lora_sft_otfq.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 983,
+      "size": "983 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_batching_normal.yaml",
+      "name": "train_full_fsdp2_batching_normal.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 548,
+      "size": "548 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_dynamic_batching.yaml",
+      "name": "train_full_fsdp2_dynamic_batching.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 557,
+      "size": "557 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_dynamic_padding_free.yaml",
+      "name": "train_full_fsdp2_dynamic_padding_free.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 589,
+      "size": "589 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_padding_free.yaml",
+      "name": "train_full_fsdp2_padding_free.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 581,
+      "size": "581 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/v1/train_freeze/train_freeze_sft.yaml",
+      "name": "train_freeze_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 711,
+      "size": "711 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/v1/train_full/train_full_deepspeed.yaml",
+      "name": "train_full_deepspeed.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 385,
+      "size": "385 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/v1/train_full/train_full_fsdp2.yaml",
+      "name": "train_full_fsdp2.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 520,
+      "size": "520 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/v1/train_full/train_full_liger_kernel.yaml",
+      "name": "train_full_liger_kernel.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 528,
+      "size": "528 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/v1/train_full/train_full_ulysses_cp.yaml",
+      "name": "train_full_ulysses_cp.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 362,
+      "size": "362 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/v1/train_lora/export_lora.yaml",
+      "name": "export_lora.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 161,
+      "size": "161 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/v1/train_lora/train_lora_sft.yaml",
+      "name": "train_lora_sft.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 524,
+      "size": "524 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/v1/train_lora/train_lora_sft_rank0.yaml",
+      "name": "train_lora_sft_rank0.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 571,
+      "size": "571 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/examples/v1/train_qlora/quantization.yaml",
+      "name": "quantization.yaml",
+      "suffix": ".yaml",
+      "size_bytes": 753,
+      "size": "753 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/pyproject.toml",
+      "name": "pyproject.toml",
+      "suffix": ".toml",
+      "size_bytes": 3195,
+      "size": "3.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/api.py",
+      "name": "api.py",
+      "suffix": ".py",
+      "size_bytes": 1034,
+      "size": "1.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 1022,
+      "size": "1022 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/api/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/api/app.py",
+      "name": "app.py",
+      "suffix": ".py",
+      "size_bytes": 4452,
+      "size": "4.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/api/chat.py",
+      "name": "chat.py",
+      "suffix": ".py",
+      "size_bytes": 11819,
+      "size": "11.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/api/common.py",
+      "name": "common.py",
+      "suffix": ".py",
+      "size_bytes": 3542,
+      "size": "3.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/api/protocol.py",
+      "name": "protocol.py",
+      "suffix": ".py",
+      "size_bytes": 3890,
+      "size": "3.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/chat/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 697,
+      "size": "697 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/chat/base_engine.py",
+      "name": "base_engine.py",
+      "suffix": ".py",
+      "size_bytes": 3069,
+      "size": "3.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/chat/chat_model.py",
+      "name": "chat_model.py",
+      "suffix": ".py",
+      "size_bytes": 7499,
+      "size": "7.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/chat/hf_engine.py",
+      "name": "hf_engine.py",
+      "suffix": ".py",
+      "size_bytes": 16466,
+      "size": "16.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py",
+      "name": "sglang_engine.py",
+      "suffix": ".py",
+      "size_bytes": 12740,
+      "size": "12.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/chat/vllm_engine.py",
+      "name": "vllm_engine.py",
+      "suffix": ".py",
+      "size_bytes": 11779,
+      "size": "11.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/cli.py",
+      "name": "cli.py",
+      "suffix": ".py",
+      "size_bytes": 884,
+      "size": "884 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 1204,
+      "size": "1.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+      "name": "collator.py",
+      "suffix": ".py",
+      "size_bytes": 28599,
+      "size": "27.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/converter.py",
+      "name": "converter.py",
+      "suffix": ".py",
+      "size_bytes": 17966,
+      "size": "17.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/data_utils.py",
+      "name": "data_utils.py",
+      "suffix": ".py",
+      "size_bytes": 7403,
+      "size": "7.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/formatter.py",
+      "name": "formatter.py",
+      "suffix": ".py",
+      "size_bytes": 5793,
+      "size": "5.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/loader.py",
+      "name": "loader.py",
+      "suffix": ".py",
+      "size_bytes": 13990,
+      "size": "13.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+      "name": "mm_plugin.py",
+      "suffix": ".py",
+      "size_bytes": 122303,
+      "size": "119.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/parser.py",
+      "name": "parser.py",
+      "suffix": ".py",
+      "size_bytes": 5731,
+      "size": "5.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/processor/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 1160,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py",
+      "name": "feedback.py",
+      "suffix": ".py",
+      "size_bytes": 6056,
+      "size": "5.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+      "name": "pairwise.py",
+      "suffix": ".py",
+      "size_bytes": 5646,
+      "size": "5.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/processor/pretrain.py",
+      "name": "pretrain.py",
+      "suffix": ".py",
+      "size_bytes": 2789,
+      "size": "2.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/processor/processor_utils.py",
+      "name": "processor_utils.py",
+      "suffix": ".py",
+      "size_bytes": 3123,
+      "size": "3.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+      "name": "supervised.py",
+      "suffix": ".py",
+      "size_bytes": 12051,
+      "size": "11.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py",
+      "name": "unsupervised.py",
+      "suffix": ".py",
+      "size_bytes": 3879,
+      "size": "3.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+      "name": "template.py",
+      "suffix": ".py",
+      "size_bytes": 100792,
+      "size": "98.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/tool_utils.py",
+      "name": "tool_utils.py",
+      "suffix": ".py",
+      "size_bytes": 35249,
+      "size": "34.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/eval/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/eval/evaluator.py",
+      "name": "evaluator.py",
+      "suffix": ".py",
+      "size_bytes": 7362,
+      "size": "7.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/eval/template.py",
+      "name": "template.py",
+      "suffix": ".py",
+      "size_bytes": 2872,
+      "size": "2.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/extras/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+      "name": "constants.py",
+      "suffix": ".py",
+      "size_bytes": 128730,
+      "size": "125.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/extras/env.py",
+      "name": "env.py",
+      "suffix": ".py",
+      "size_bytes": 3052,
+      "size": "3.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/extras/logging.py",
+      "name": "logging.py",
+      "suffix": ".py",
+      "size_bytes": 5263,
+      "size": "5.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/extras/misc.py",
+      "name": "misc.py",
+      "suffix": ".py",
+      "size_bytes": 12383,
+      "size": "12.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/extras/packages.py",
+      "name": "packages.py",
+      "suffix": ".py",
+      "size_bytes": 3759,
+      "size": "3.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/extras/ploting.py",
+      "name": "ploting.py",
+      "suffix": ".py",
+      "size_bytes": 3165,
+      "size": "3.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/hparams/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 1247,
+      "size": "1.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/hparams/data_args.py",
+      "name": "data_args.py",
+      "suffix": ".py",
+      "size_bytes": 7891,
+      "size": "7.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/hparams/evaluation_args.py",
+      "name": "evaluation_args.py",
+      "suffix": ".py",
+      "size_bytes": 2026,
+      "size": "2.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py",
+      "name": "finetuning_args.py",
+      "suffix": ".py",
+      "size_bytes": 22819,
+      "size": "22.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/hparams/generating_args.py",
+      "name": "generating_args.py",
+      "suffix": ".py",
+      "size_bytes": 2975,
+      "size": "2.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/hparams/model_args.py",
+      "name": "model_args.py",
+      "suffix": ".py",
+      "size_bytes": 23611,
+      "size": "23.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/hparams/parser.py",
+      "name": "parser.py",
+      "suffix": ".py",
+      "size_bytes": 25240,
+      "size": "24.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/hparams/training_args.py",
+      "name": "training_args.py",
+      "suffix": ".py",
+      "size_bytes": 5209,
+      "size": "5.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/launcher.py",
+      "name": "launcher.py",
+      "suffix": ".py",
+      "size_bytes": 6563,
+      "size": "6.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 976,
+      "size": "976 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/adapter.py",
+      "name": "adapter.py",
+      "suffix": ".py",
+      "size_bytes": 15000,
+      "size": "14.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/loader.py",
+      "name": "loader.py",
+      "suffix": ".py",
+      "size_bytes": 9628,
+      "size": "9.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/attention.py",
+      "name": "attention.py",
+      "suffix": ".py",
+      "size_bytes": 5353,
+      "size": "5.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/checkpointing.py",
+      "name": "checkpointing.py",
+      "suffix": ".py",
+      "size_bytes": 7882,
+      "size": "7.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/embedding.py",
+      "name": "embedding.py",
+      "suffix": ".py",
+      "size_bytes": 16051,
+      "size": "15.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/kv_cache.py",
+      "name": "kv_cache.py",
+      "suffix": ".py",
+      "size_bytes": 1527,
+      "size": "1.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/liger_kernel.py",
+      "name": "liger_kernel.py",
+      "suffix": ".py",
+      "size_bytes": 5250,
+      "size": "5.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/longlora.py",
+      "name": "longlora.py",
+      "suffix": ".py",
+      "size_bytes": 16113,
+      "size": "15.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/misc.py",
+      "name": "misc.py",
+      "suffix": ".py",
+      "size_bytes": 3523,
+      "size": "3.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/mod.py",
+      "name": "mod.py",
+      "suffix": ".py",
+      "size_bytes": 1419,
+      "size": "1.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/moe.py",
+      "name": "moe.py",
+      "suffix": ".py",
+      "size_bytes": 10414,
+      "size": "10.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/packing.py",
+      "name": "packing.py",
+      "suffix": ".py",
+      "size_bytes": 3686,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/quantization.py",
+      "name": "quantization.py",
+      "suffix": ".py",
+      "size_bytes": 10084,
+      "size": "9.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/rope.py",
+      "name": "rope.py",
+      "suffix": ".py",
+      "size_bytes": 3376,
+      "size": "3.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/unsloth.py",
+      "name": "unsloth.py",
+      "suffix": ".py",
+      "size_bytes": 4010,
+      "size": "3.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/valuehead.py",
+      "name": "valuehead.py",
+      "suffix": ".py",
+      "size_bytes": 2775,
+      "size": "2.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/visual.py",
+      "name": "visual.py",
+      "suffix": ".py",
+      "size_bytes": 14456,
+      "size": "14.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/patcher.py",
+      "name": "patcher.py",
+      "suffix": ".py",
+      "size_bytes": 24473,
+      "size": "23.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/third_party/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/third_party/muon/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 631,
+      "size": "631 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/third_party/muon/muon.py",
+      "name": "muon.py",
+      "suffix": ".py",
+      "size_bytes": 9158,
+      "size": "8.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_delta_h.py",
+      "name": "chunk_delta_h.py",
+      "suffix": ".py",
+      "size_bytes": 23780,
+      "size": "23.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_gated_delta_rule.py",
+      "name": "chunk_gated_delta_rule.py",
+      "suffix": ".py",
+      "size_bytes": 12207,
+      "size": "11.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_o.py",
+      "name": "chunk_o.py",
+      "suffix": ".py",
+      "size_bytes": 21340,
+      "size": "20.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_scaled_dot_kkt.py",
+      "name": "chunk_scaled_dot_kkt.py",
+      "suffix": ".py",
+      "size_bytes": 12341,
+      "size": "12.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/third_party/triton/cumsum.py",
+      "name": "cumsum.py",
+      "suffix": ".py",
+      "size_bytes": 4893,
+      "size": "4.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/third_party/triton/solve_tril.py",
+      "name": "solve_tril.py",
+      "suffix": ".py",
+      "size_bytes": 10359,
+      "size": "10.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/third_party/triton/utils.py",
+      "name": "utils.py",
+      "suffix": ".py",
+      "size_bytes": 12384,
+      "size": "12.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/third_party/triton/wy_fast.py",
+      "name": "wy_fast.py",
+      "suffix": ".py",
+      "size_bytes": 14061,
+      "size": "13.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/callbacks.py",
+      "name": "callbacks.py",
+      "suffix": ".py",
+      "size_bytes": 26052,
+      "size": "25.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/dpo/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 641,
+      "size": "641 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/dpo/trainer.py",
+      "name": "trainer.py",
+      "suffix": ".py",
+      "size_bytes": 15897,
+      "size": "15.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/dpo/workflow.py",
+      "name": "workflow.py",
+      "suffix": ".py",
+      "size_bytes": 4397,
+      "size": "4.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/fp8_utils.py",
+      "name": "fp8_utils.py",
+      "suffix": ".py",
+      "size_bytes": 9020,
+      "size": "8.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/hyper_parallel/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 659,
+      "size": "659 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/hyper_parallel/trainer.py",
+      "name": "trainer.py",
+      "suffix": ".py",
+      "size_bytes": 16469,
+      "size": "16.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/hyper_parallel/workflow.py",
+      "name": "workflow.py",
+      "suffix": ".py",
+      "size_bytes": 9982,
+      "size": "9.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/kto/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 641,
+      "size": "641 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/kto/trainer.py",
+      "name": "trainer.py",
+      "suffix": ".py",
+      "size_bytes": 13935,
+      "size": "13.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/kto/workflow.py",
+      "name": "workflow.py",
+      "suffix": ".py",
+      "size_bytes": 3997,
+      "size": "3.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/mca/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 679,
+      "size": "679 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/mca/trainer.py",
+      "name": "trainer.py",
+      "suffix": ".py",
+      "size_bytes": 2834,
+      "size": "2.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/mca/workflow.py",
+      "name": "workflow.py",
+      "suffix": ".py",
+      "size_bytes": 13876,
+      "size": "13.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/ppo/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 641,
+      "size": "641 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/ppo/ppo_utils.py",
+      "name": "ppo_utils.py",
+      "suffix": ".py",
+      "size_bytes": 3349,
+      "size": "3.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/ppo/trainer.py",
+      "name": "trainer.py",
+      "suffix": ".py",
+      "size_bytes": 23790,
+      "size": "23.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/ppo/workflow.py",
+      "name": "workflow.py",
+      "suffix": ".py",
+      "size_bytes": 3405,
+      "size": "3.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/pt/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 639,
+      "size": "639 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/pt/trainer.py",
+      "name": "trainer.py",
+      "suffix": ".py",
+      "size_bytes": 3691,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/pt/workflow.py",
+      "name": "workflow.py",
+      "suffix": ".py",
+      "size_bytes": 3872,
+      "size": "3.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/rm/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 639,
+      "size": "639 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/rm/metric.py",
+      "name": "metric.py",
+      "suffix": ".py",
+      "size_bytes": 1738,
+      "size": "1.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/rm/trainer.py",
+      "name": "trainer.py",
+      "suffix": ".py",
+      "size_bytes": 6381,
+      "size": "6.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/rm/workflow.py",
+      "name": "workflow.py",
+      "suffix": ".py",
+      "size_bytes": 4039,
+      "size": "3.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/sft/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 641,
+      "size": "641 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/sft/metric.py",
+      "name": "metric.py",
+      "suffix": ".py",
+      "size_bytes": 4981,
+      "size": "4.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/sft/trainer.py",
+      "name": "trainer.py",
+      "suffix": ".py",
+      "size_bytes": 9834,
+      "size": "9.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/sft/workflow.py",
+      "name": "workflow.py",
+      "suffix": ".py",
+      "size_bytes": 7207,
+      "size": "7.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/test_utils.py",
+      "name": "test_utils.py",
+      "suffix": ".py",
+      "size_bytes": 4795,
+      "size": "4.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/trainer_utils.py",
+      "name": "trainer_utils.py",
+      "suffix": ".py",
+      "size_bytes": 38281,
+      "size": "37.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/tuner.py",
+      "name": "tuner.py",
+      "suffix": ".py",
+      "size_bytes": 14627,
+      "size": "14.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/helper.py",
+      "name": "helper.py",
+      "suffix": ".py",
+      "size_bytes": 7089,
+      "size": "6.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+      "name": "interface.py",
+      "suffix": ".py",
+      "size_bytes": 9455,
+      "size": "9.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/profiler.py",
+      "name": "profiler.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/config/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 1140,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/config/arg_parser.py",
+      "name": "arg_parser.py",
+      "suffix": ".py",
+      "size_bytes": 3035,
+      "size": "3.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/config/arg_utils.py",
+      "name": "arg_utils.py",
+      "suffix": ".py",
+      "size_bytes": 2805,
+      "size": "2.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/config/data_args.py",
+      "name": "data_args.py",
+      "suffix": ".py",
+      "size_bytes": 918,
+      "size": "918 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/config/model_args.py",
+      "name": "model_args.py",
+      "suffix": ".py",
+      "size_bytes": 2741,
+      "size": "2.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/config/sample_args.py",
+      "name": "sample_args.py",
+      "suffix": ".py",
+      "size_bytes": 983,
+      "size": "983 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/config/training_args.py",
+      "name": "training_args.py",
+      "suffix": ".py",
+      "size_bytes": 4824,
+      "size": "4.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/core/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/core/base_sampler.py",
+      "name": "base_sampler.py",
+      "suffix": ".py",
+      "size_bytes": 2087,
+      "size": "2.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/core/base_trainer.py",
+      "name": "base_trainer.py",
+      "suffix": ".py",
+      "size_bytes": 15489,
+      "size": "15.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/core/data_engine.py",
+      "name": "data_engine.py",
+      "suffix": ".py",
+      "size_bytes": 7419,
+      "size": "7.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/core/model_engine.py",
+      "name": "model_engine.py",
+      "suffix": ".py",
+      "size_bytes": 8112,
+      "size": "7.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/batching.py",
+      "name": "batching.py",
+      "suffix": ".py",
+      "size_bytes": 9725,
+      "size": "9.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/callback.py",
+      "name": "callback.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/checkpoint.py",
+      "name": "checkpoint.py",
+      "suffix": ".py",
+      "size_bytes": 12938,
+      "size": "12.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/inference_engine.py",
+      "name": "inference_engine.py",
+      "suffix": ".py",
+      "size_bytes": 3775,
+      "size": "3.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/rendering.py",
+      "name": "rendering.py",
+      "suffix": ".py",
+      "size_bytes": 7014,
+      "size": "6.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/launcher.py",
+      "name": "launcher.py",
+      "suffix": ".py",
+      "size_bytes": 6593,
+      "size": "6.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/data_plugins/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/data_plugins/converter.py",
+      "name": "converter.py",
+      "suffix": ".py",
+      "size_bytes": 7045,
+      "size": "6.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/data_plugins/loader.py",
+      "name": "loader.py",
+      "suffix": ".py",
+      "size_bytes": 3682,
+      "size": "3.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/add_token.py",
+      "name": "add_token.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/deepspeed_utils.py",
+      "name": "deepspeed_utils.py",
+      "suffix": ".py",
+      "size_bytes": 4701,
+      "size": "4.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/initialization.py",
+      "name": "initialization.py",
+      "suffix": ".py",
+      "size_bytes": 1343,
+      "size": "1.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/base.py",
+      "name": "base.py",
+      "suffix": ".py",
+      "size_bytes": 3089,
+      "size": "3.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/interface.py",
+      "name": "interface.py",
+      "suffix": ".py",
+      "size_bytes": 6506,
+      "size": "6.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/liger_kernel_ops.py",
+      "name": "liger_kernel_ops.py",
+      "suffix": ".py",
+      "size_bytes": 5793,
+      "size": "5.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/cuda_fused_moe.py",
+      "name": "cuda_fused_moe.py",
+      "suffix": ".py",
+      "size_bytes": 15400,
+      "size": "15.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/npu_fused_moe.py",
+      "name": "npu_fused_moe.py",
+      "suffix": ".py",
+      "size_bytes": 14352,
+      "size": "14.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/npu_swiglu.py",
+      "name": "npu_swiglu.py",
+      "suffix": ".py",
+      "size_bytes": 5109,
+      "size": "5.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/triton_grouped_gemm.py",
+      "name": "triton_grouped_gemm.py",
+      "suffix": ".py",
+      "size_bytes": 13437,
+      "size": "13.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/rms_norm/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/rms_norm/npu_rms_norm.py",
+      "name": "npu_rms_norm.py",
+      "suffix": ".py",
+      "size_bytes": 5772,
+      "size": "5.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/rope/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/rope/npu_rope.py",
+      "name": "npu_rope.py",
+      "suffix": ".py",
+      "size_bytes": 6983,
+      "size": "6.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/registry.py",
+      "name": "registry.py",
+      "suffix": ".py",
+      "size_bytes": 3170,
+      "size": "3.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/parallelization/seq_comm.py",
+      "name": "seq_comm.py",
+      "suffix": ".py",
+      "size_bytes": 2085,
+      "size": "2.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/parallelization/sequence_parallel.py",
+      "name": "sequence_parallel.py",
+      "suffix": ".py",
+      "size_bytes": 7654,
+      "size": "7.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/parallelization/ulysses.py",
+      "name": "ulysses.py",
+      "suffix": ".py",
+      "size_bytes": 6482,
+      "size": "6.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/peft.py",
+      "name": "peft.py",
+      "suffix": ".py",
+      "size_bytes": 12529,
+      "size": "12.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/quantization.py",
+      "name": "quantization.py",
+      "suffix": ".py",
+      "size_bytes": 5091,
+      "size": "5.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/rendering.py",
+      "name": "rendering.py",
+      "suffix": ".py",
+      "size_bytes": 2011,
+      "size": "2.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/templates/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 586,
+      "size": "586 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/templates/qwen3.py",
+      "name": "qwen3.py",
+      "suffix": ".py",
+      "size_bytes": 9497,
+      "size": "9.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/templates/qwen3_nothink.py",
+      "name": "qwen3_nothink.py",
+      "suffix": ".py",
+      "size_bytes": 8002,
+      "size": "7.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/sampler_plugins/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/sampler_plugins/vllm.py",
+      "name": "vllm.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/batching.py",
+      "name": "batching.py",
+      "suffix": ".py",
+      "size_bytes": 10131,
+      "size": "9.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/deepspeed.py",
+      "name": "deepspeed.py",
+      "suffix": ".py",
+      "size_bytes": 6069,
+      "size": "5.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/fsdp2.py",
+      "name": "fsdp2.py",
+      "suffix": ".py",
+      "size_bytes": 28494,
+      "size": "27.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/hub.py",
+      "name": "hub.py",
+      "suffix": ".py",
+      "size_bytes": 3331,
+      "size": "3.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/lr_scheduler.py",
+      "name": "lr_scheduler.py",
+      "suffix": ".py",
+      "size_bytes": 674,
+      "size": "674 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/optimizer.py",
+      "name": "optimizer.py",
+      "suffix": ".py",
+      "size_bytes": 672,
+      "size": "672 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/samplers/cli_sampler.py",
+      "name": "cli_sampler.py",
+      "suffix": ".py",
+      "size_bytes": 4296,
+      "size": "4.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/trainers/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/trainers/dpo_trainer.py",
+      "name": "dpo_trainer.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/trainers/rm_trainer.py",
+      "name": "rm_trainer.py",
+      "suffix": ".py",
+      "size_bytes": 7460,
+      "size": "7.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/trainers/sft_trainer.py",
+      "name": "sft_trainer.py",
+      "suffix": ".py",
+      "size_bytes": 1916,
+      "size": "1.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/callbacks/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 815,
+      "size": "815 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/callbacks/logging_callback.py",
+      "name": "logging_callback.py",
+      "suffix": ".py",
+      "size_bytes": 2206,
+      "size": "2.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/callbacks/trainer_callback.py",
+      "name": "trainer_callback.py",
+      "suffix": ".py",
+      "size_bytes": 5917,
+      "size": "5.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/constants.py",
+      "name": "constants.py",
+      "suffix": ".py",
+      "size_bytes": 607,
+      "size": "607 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/dtype.py",
+      "name": "dtype.py",
+      "suffix": ".py",
+      "size_bytes": 3353,
+      "size": "3.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/env.py",
+      "name": "env.py",
+      "suffix": ".py",
+      "size_bytes": 1142,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/helper.py",
+      "name": "helper.py",
+      "suffix": ".py",
+      "size_bytes": 3835,
+      "size": "3.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/logging.py",
+      "name": "logging.py",
+      "suffix": ".py",
+      "size_bytes": 4062,
+      "size": "4.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/objects.py",
+      "name": "objects.py",
+      "suffix": ".py",
+      "size_bytes": 2514,
+      "size": "2.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/packages.py",
+      "name": "packages.py",
+      "suffix": ".py",
+      "size_bytes": 2282,
+      "size": "2.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/plugin.py",
+      "name": "plugin.py",
+      "suffix": ".py",
+      "size_bytes": 3137,
+      "size": "3.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/pytest.py",
+      "name": "pytest.py",
+      "suffix": ".py",
+      "size_bytes": 1182,
+      "size": "1.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/utils/types.py",
+      "name": "types.py",
+      "suffix": ".py",
+      "size_bytes": 6020,
+      "size": "5.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "size": "0 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/chatter.py",
+      "name": "chatter.py",
+      "suffix": ".py",
+      "size_bytes": 9126,
+      "size": "8.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/common.py",
+      "name": "common.py",
+      "suffix": ".py",
+      "size_bytes": 9534,
+      "size": "9.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/components/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 1004,
+      "size": "1004 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/components/chatbot.py",
+      "name": "chatbot.py",
+      "suffix": ".py",
+      "size_bytes": 4694,
+      "size": "4.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/components/data.py",
+      "name": "data.py",
+      "suffix": ".py",
+      "size_bytes": 4497,
+      "size": "4.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/components/eval.py",
+      "name": "eval.py",
+      "suffix": ".py",
+      "size_bytes": 3454,
+      "size": "3.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/components/export.py",
+      "name": "export.py",
+      "suffix": ".py",
+      "size_bytes": 5768,
+      "size": "5.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/components/footer.py",
+      "name": "footer.py",
+      "suffix": ".py",
+      "size_bytes": 1457,
+      "size": "1.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/components/infer.py",
+      "name": "infer.py",
+      "suffix": ".py",
+      "size_bytes": 2568,
+      "size": "2.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/components/top.py",
+      "name": "top.py",
+      "suffix": ".py",
+      "size_bytes": 3896,
+      "size": "3.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/components/train.py",
+      "name": "train.py",
+      "suffix": ".py",
+      "size_bytes": 17825,
+      "size": "17.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/control.py",
+      "name": "control.py",
+      "suffix": ".py",
+      "size_bytes": 8172,
+      "size": "8.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/css.py",
+      "name": "css.py",
+      "suffix": ".py",
+      "size_bytes": 1660,
+      "size": "1.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/engine.py",
+      "name": "engine.py",
+      "suffix": ".py",
+      "size_bytes": 3601,
+      "size": "3.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/interface.py",
+      "name": "interface.py",
+      "suffix": ".py",
+      "size_bytes": 4104,
+      "size": "4.0 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/locales.py",
+      "name": "locales.py",
+      "suffix": ".py",
+      "size_bytes": 108294,
+      "size": "105.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/manager.py",
+      "name": "manager.py",
+      "suffix": ".py",
+      "size_bytes": 2602,
+      "size": "2.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/runner.py",
+      "name": "runner.py",
+      "suffix": ".py",
+      "size_bytes": 23368,
+      "size": "22.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/train.py",
+      "name": "train.py",
+      "suffix": ".py",
+      "size_bytes": 762,
+      "size": "762 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/webui.py",
+      "name": "webui.py",
+      "suffix": ".py",
+      "size_bytes": 1158,
+      "size": "1.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/README.md",
+      "name": "README.md",
+      "suffix": ".md",
+      "size_bytes": 8420,
+      "size": "8.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/envs/consensus.yml",
+      "name": "consensus.yml",
+      "suffix": ".yml",
+      "size_bytes": 171,
+      "size": "171 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/envs/llamafactory.yml",
+      "name": "llamafactory.yml",
+      "suffix": ".yml",
+      "size_bytes": 553,
+      "size": "553 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/envs/vllm.yml",
+      "name": "vllm.yml",
+      "suffix": ".yml",
+      "size_bytes": 541,
+      "size": "541 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/pipeline/__init__.py",
+      "name": "__init__.py",
+      "suffix": ".py",
+      "size_bytes": 22,
+      "size": "22 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/pipeline/batch_infer.py",
+      "name": "batch_infer.py",
+      "suffix": ".py",
+      "size_bytes": 4368,
+      "size": "4.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/pipeline/consensus.py",
+      "name": "consensus.py",
+      "suffix": ".py",
+      "size_bytes": 4674,
+      "size": "4.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/pipeline/demo_prep.py",
+      "name": "demo_prep.py",
+      "suffix": ".py",
+      "size_bytes": 5698,
+      "size": "5.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/pipeline/retrieve.py",
+      "name": "retrieve.py",
+      "suffix": ".py",
+      "size_bytes": 5706,
+      "size": "5.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/pipeline/train_lf.py",
+      "name": "train_lf.py",
+      "suffix": ".py",
+      "size_bytes": 2356,
+      "size": "2.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/pyproject.toml",
+      "name": "pyproject.toml",
+      "suffix": ".toml",
+      "size_bytes": 681,
+      "size": "681 B",
+      "executable": false
+    },
+    {
+      "path": "final_submission/runners/stage1_prepare_data.sh",
+      "name": "stage1_prepare_data.sh",
+      "suffix": ".sh",
+      "size_bytes": 365,
+      "size": "365 B",
+      "executable": true
+    },
+    {
+      "path": "final_submission/runners/stage2_train_all.sh",
+      "name": "stage2_train_all.sh",
+      "suffix": ".sh",
+      "size_bytes": 1142,
+      "size": "1.1 KB",
+      "executable": true
+    },
+    {
+      "path": "final_submission/runners/stage3_infer_all.sh",
+      "name": "stage3_infer_all.sh",
+      "suffix": ".sh",
+      "size_bytes": 748,
+      "size": "748 B",
+      "executable": true
+    },
+    {
+      "path": "final_submission/runners/stage4_consensus.sh",
+      "name": "stage4_consensus.sh",
+      "suffix": ".sh",
+      "size_bytes": 321,
+      "size": "321 B",
+      "executable": true
+    },
+    {
+      "path": "pyproject - Lan Anh.toml",
+      "name": "pyproject - Lan Anh.toml",
+      "suffix": ".toml",
+      "size_bytes": 681,
+      "size": "681 B",
+      "executable": false
+    },
+    {
+      "path": "submission - Lan Anh.csv",
+      "name": "submission - Lan Anh.csv",
+      "suffix": ".csv",
+      "size_bytes": 4501353,
+      "size": "4.3 MB",
+      "executable": false
+    }
+  ],
+  "largest_files": [
+    {
+      "path": "submission - Lan Anh.csv",
+      "name": "submission - Lan Anh.csv",
+      "suffix": ".csv",
+      "size_bytes": 4501353,
+      "size": "4.3 MB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+      "name": "constants.py",
+      "suffix": ".py",
+      "size_bytes": 128730,
+      "size": "125.7 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+      "name": "mm_plugin.py",
+      "suffix": ".py",
+      "size_bytes": 122303,
+      "size": "119.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/locales.py",
+      "name": "locales.py",
+      "suffix": ".py",
+      "size_bytes": 108294,
+      "size": "105.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+      "name": "template.py",
+      "suffix": ".py",
+      "size_bytes": 100792,
+      "size": "98.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/trainer_utils.py",
+      "name": "trainer_utils.py",
+      "suffix": ".py",
+      "size_bytes": 38281,
+      "size": "37.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/tool_utils.py",
+      "name": "tool_utils.py",
+      "suffix": ".py",
+      "size_bytes": 35249,
+      "size": "34.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+      "name": "collator.py",
+      "suffix": ".py",
+      "size_bytes": 28599,
+      "size": "27.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/fsdp2.py",
+      "name": "fsdp2.py",
+      "suffix": ".py",
+      "size_bytes": 28494,
+      "size": "27.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/callbacks.py",
+      "name": "callbacks.py",
+      "suffix": ".py",
+      "size_bytes": 26052,
+      "size": "25.4 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/hparams/parser.py",
+      "name": "parser.py",
+      "suffix": ".py",
+      "size_bytes": 25240,
+      "size": "24.6 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/model/patcher.py",
+      "name": "patcher.py",
+      "suffix": ".py",
+      "size_bytes": 24473,
+      "size": "23.9 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/train/ppo/trainer.py",
+      "name": "trainer.py",
+      "suffix": ".py",
+      "size_bytes": 23790,
+      "size": "23.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_delta_h.py",
+      "name": "chunk_delta_h.py",
+      "suffix": ".py",
+      "size_bytes": 23780,
+      "size": "23.2 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/hparams/model_args.py",
+      "name": "model_args.py",
+      "suffix": ".py",
+      "size_bytes": 23611,
+      "size": "23.1 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/runner.py",
+      "name": "runner.py",
+      "suffix": ".py",
+      "size_bytes": 23368,
+      "size": "22.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py",
+      "name": "finetuning_args.py",
+      "suffix": ".py",
+      "size_bytes": 22819,
+      "size": "22.3 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_o.py",
+      "name": "chunk_o.py",
+      "suffix": ".py",
+      "size_bytes": 21340,
+      "size": "20.8 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/data/converter.py",
+      "name": "converter.py",
+      "suffix": ".py",
+      "size_bytes": 17966,
+      "size": "17.5 KB",
+      "executable": false
+    },
+    {
+      "path": "final_submission/LlamaFactory/src/llamafactory/webui/components/train.py",
+      "name": "train.py",
+      "suffix": ".py",
+      "size_bytes": 17825,
+      "size": "17.4 KB",
+      "executable": false
+    }
+  ],
+  "categories": {
+    "readme_files": [
+      "README - Lan Anh.md",
+      "final_submission/LlamaFactory/README.md",
+      "final_submission/LlamaFactory/examples/README.md",
+      "final_submission/LlamaFactory/examples/README_zh.md",
+      "final_submission/README.md"
+    ],
+    "documentation_files": [],
+    "requirements_files": [],
+    "environment_files": [
+      "final_submission/LlamaFactory/pyproject.toml",
+      "final_submission/pyproject.toml",
+      "pyproject - Lan Anh.toml"
+    ],
+    "notebooks": [],
+    "python_scripts": [
+      "final_submission/LlamaFactory/src/api.py",
+      "final_submission/LlamaFactory/src/llamafactory/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/api/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/api/app.py",
+      "final_submission/LlamaFactory/src/llamafactory/api/chat.py",
+      "final_submission/LlamaFactory/src/llamafactory/api/common.py",
+      "final_submission/LlamaFactory/src/llamafactory/api/protocol.py",
+      "final_submission/LlamaFactory/src/llamafactory/chat/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/chat/base_engine.py",
+      "final_submission/LlamaFactory/src/llamafactory/chat/chat_model.py",
+      "final_submission/LlamaFactory/src/llamafactory/chat/hf_engine.py",
+      "final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py",
+      "final_submission/LlamaFactory/src/llamafactory/chat/vllm_engine.py",
+      "final_submission/LlamaFactory/src/llamafactory/cli.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/converter.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/data_utils.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/formatter.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/loader.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/parser.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/processor/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/processor/pretrain.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/processor/processor_utils.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+      "final_submission/LlamaFactory/src/llamafactory/data/tool_utils.py",
+      "final_submission/LlamaFactory/src/llamafactory/eval/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/eval/evaluator.py",
+      "final_submission/LlamaFactory/src/llamafactory/eval/template.py",
+      "final_submission/LlamaFactory/src/llamafactory/extras/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+      "final_submission/LlamaFactory/src/llamafactory/extras/env.py",
+      "final_submission/LlamaFactory/src/llamafactory/extras/logging.py",
+      "final_submission/LlamaFactory/src/llamafactory/extras/misc.py",
+      "final_submission/LlamaFactory/src/llamafactory/extras/packages.py",
+      "final_submission/LlamaFactory/src/llamafactory/extras/ploting.py",
+      "final_submission/LlamaFactory/src/llamafactory/hparams/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/hparams/data_args.py",
+      "final_submission/LlamaFactory/src/llamafactory/hparams/evaluation_args.py",
+      "final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py",
+      "final_submission/LlamaFactory/src/llamafactory/hparams/generating_args.py",
+      "final_submission/LlamaFactory/src/llamafactory/hparams/model_args.py",
+      "final_submission/LlamaFactory/src/llamafactory/hparams/parser.py",
+      "final_submission/LlamaFactory/src/llamafactory/hparams/training_args.py",
+      "final_submission/LlamaFactory/src/llamafactory/launcher.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/adapter.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/loader.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/attention.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/checkpointing.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/embedding.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/kv_cache.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/liger_kernel.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/longlora.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/misc.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/mod.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/moe.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/packing.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/quantization.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/rope.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/unsloth.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/valuehead.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/model_utils/visual.py",
+      "final_submission/LlamaFactory/src/llamafactory/model/patcher.py",
+      "final_submission/LlamaFactory/src/llamafactory/third_party/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/third_party/muon/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/third_party/muon/muon.py",
+      "final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_delta_h.py",
+      "final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_gated_delta_rule.py",
+      "final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_o.py",
+      "final_submission/LlamaFactory/src/llamafactory/third_party/triton/chunk_scaled_dot_kkt.py",
+      "final_submission/LlamaFactory/src/llamafactory/third_party/triton/cumsum.py",
+      "final_submission/LlamaFactory/src/llamafactory/third_party/triton/solve_tril.py",
+      "final_submission/LlamaFactory/src/llamafactory/third_party/triton/utils.py",
+      "final_submission/LlamaFactory/src/llamafactory/third_party/triton/wy_fast.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/callbacks.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/dpo/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/dpo/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/dpo/workflow.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/fp8_utils.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/hyper_parallel/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/hyper_parallel/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/hyper_parallel/workflow.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/kto/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/kto/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/kto/workflow.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/mca/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/mca/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/mca/workflow.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/ppo/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/ppo/ppo_utils.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/ppo/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/ppo/workflow.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/pt/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/pt/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/pt/workflow.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/rm/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/rm/metric.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/rm/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/rm/workflow.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/sft/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/sft/metric.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/sft/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/sft/workflow.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/test_utils.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/trainer_utils.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/tuner.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/helper.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/profiler.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/config/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/config/arg_parser.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/config/arg_utils.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/config/data_args.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/config/model_args.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/config/sample_args.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/config/training_args.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/core/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/core/base_sampler.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/core/base_trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/core/data_engine.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/core/model_engine.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/batching.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/callback.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/checkpoint.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/inference_engine.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/rendering.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/launcher.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/data_plugins/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/data_plugins/converter.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/data_plugins/loader.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/add_token.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/deepspeed_utils.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/initialization.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/base.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/interface.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/liger_kernel_ops.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/cuda_fused_moe.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/npu_fused_moe.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/npu_swiglu.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/triton_grouped_gemm.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/rms_norm/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/rms_norm/npu_rms_norm.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/rope/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/ops/rope/npu_rope.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/kernels/registry.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/parallelization/seq_comm.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/parallelization/sequence_parallel.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/parallelization/ulysses.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/peft.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/quantization.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/rendering.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/templates/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/templates/qwen3.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/templates/qwen3_nothink.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/sampler_plugins/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/sampler_plugins/vllm.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/batching.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/deepspeed.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/fsdp2.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/distributed/hub.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/lr_scheduler.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/trainer_plugins/optimizer.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/samplers/cli_sampler.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/trainers/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/trainers/dpo_trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/trainers/rm_trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/trainers/sft_trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/callbacks/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/callbacks/logging_callback.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/callbacks/trainer_callback.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/constants.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/dtype.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/env.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/helper.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/logging.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/objects.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/packages.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/plugin.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/pytest.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/types.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/chatter.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/common.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/components/__init__.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/components/chatbot.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/components/data.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/components/eval.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/components/export.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/components/footer.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/components/infer.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/components/top.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/components/train.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/control.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/css.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/engine.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/interface.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/locales.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/manager.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/runner.py",
+      "final_submission/LlamaFactory/src/train.py",
+      "final_submission/LlamaFactory/src/webui.py",
+      "final_submission/pipeline/__init__.py",
+      "final_submission/pipeline/batch_infer.py",
+      "final_submission/pipeline/consensus.py",
+      "final_submission/pipeline/demo_prep.py",
+      "final_submission/pipeline/retrieve.py",
+      "final_submission/pipeline/train_lf.py"
+    ],
+    "shell_scripts": [
+      "final_submission/LlamaFactory/examples/extras/fsdp_qlora/train.sh",
+      "final_submission/LlamaFactory/examples/extras/llama_pro/expand.sh",
+      "final_submission/LlamaFactory/examples/extras/pissa/init.sh",
+      "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_sft.sh",
+      "final_submission/runners/stage1_prepare_data.sh",
+      "final_submission/runners/stage2_train_all.sh",
+      "final_submission/runners/stage3_infer_all.sh",
+      "final_submission/runners/stage4_consensus.sh"
+    ],
+    "training_code": [
+      "final_submission/LlamaFactory/examples/extras/fsdp_qlora/train.sh",
+      "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_sft.sh",
+      "final_submission/LlamaFactory/src/llamafactory/data/processor/pretrain.py",
+      "final_submission/LlamaFactory/src/llamafactory/hparams/training_args.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/dpo/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/hyper_parallel/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/kto/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/mca/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/ppo/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/pt/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/rm/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/sft/trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/trainer_utils.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/config/training_args.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/core/base_trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/trainers/dpo_trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/trainers/rm_trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/trainers/sft_trainer.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/callbacks/trainer_callback.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/components/train.py",
+      "final_submission/LlamaFactory/src/train.py",
+      "final_submission/pipeline/train_lf.py",
+      "final_submission/runners/stage2_train_all.sh"
+    ],
+    "inference_code": [
+      "final_submission/LlamaFactory/src/llamafactory/chat/vllm_engine.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/inference_engine.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/plugins/sampler_plugins/vllm.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/components/infer.py",
+      "final_submission/pipeline/batch_infer.py",
+      "final_submission/runners/stage3_infer_all.sh"
+    ],
+    "evaluation_code": [
+      "final_submission/LlamaFactory/src/llamafactory/eval/evaluator.py",
+      "final_submission/LlamaFactory/src/llamafactory/hparams/evaluation_args.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/rm/metric.py",
+      "final_submission/LlamaFactory/src/llamafactory/train/sft/metric.py",
+      "final_submission/LlamaFactory/src/llamafactory/webui/components/eval.py"
+    ],
+    "model_files": [],
+    "tokenizer_files": [],
+    "config_files": [
+      "final_submission/LlamaFactory/configs/lananh/ds_z3_config.json",
+      "final_submission/LlamaFactory/configs/lananh/pool.yaml",
+      "final_submission/LlamaFactory/configs/lananh/q35_27b_n5.yaml",
+      "final_submission/LlamaFactory/configs/lananh/q35_27b_n7.yaml",
+      "final_submission/LlamaFactory/configs/lananh/q36_27b_n5.yaml",
+      "final_submission/LlamaFactory/configs/lananh/q36_27b_n7.yaml",
+      "final_submission/LlamaFactory/configs/lananh/q3_32b_n5.yaml",
+      "final_submission/LlamaFactory/configs/lananh/q3_32b_n7.yaml",
+      "final_submission/LlamaFactory/examples/accelerate/fsdp2_config.yaml",
+      "final_submission/LlamaFactory/examples/accelerate/fsdp2_config_qwen35.yaml",
+      "final_submission/LlamaFactory/examples/accelerate/fsdp2_config_qwen35_moe.yaml",
+      "final_submission/LlamaFactory/examples/accelerate/fsdp_config.yaml",
+      "final_submission/LlamaFactory/examples/accelerate/fsdp_config_multiple_nodes.yaml",
+      "final_submission/LlamaFactory/examples/accelerate/fsdp_config_offload.yaml",
+      "final_submission/LlamaFactory/examples/ascend/qwen3_5_full_sft_fsdp2.yaml",
+      "final_submission/LlamaFactory/examples/ascend/qwen3_5moe_lora_sft_fsdp2.yaml",
+      "final_submission/LlamaFactory/examples/ascend/qwen3_full_sft_fsdp2.yaml",
+      "final_submission/LlamaFactory/examples/ascend/qwen3moe_full_sft_fsdp.yaml",
+      "final_submission/LlamaFactory/examples/ascend/qwen3vlmoe_full_sft_fsdp2.yaml",
+      "final_submission/LlamaFactory/examples/ascend/qwen3vlmoe_lora_sft_fsdp.yaml",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z0_config.json",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z2_autotp_config.json",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z2_config.json",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z2_offload_config.json",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z3_config.json",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z3_fp8_config.json",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z3_offload_config.json",
+      "final_submission/LlamaFactory/examples/extras/adam_mini/qwen2_full_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/apollo/llama3_full_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/asft/llama2_full_asft.yaml",
+      "final_submission/LlamaFactory/examples/extras/asft/qwen2_full_asft.yaml",
+      "final_submission/LlamaFactory/examples/extras/badam/llama3_full_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/dft/qwen2_full_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/eaft/qwen25_05b_eaft_full.yaml",
+      "final_submission/LlamaFactory/examples/extras/fp8/llama3_fp8_deepspeed_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/fp8/llama3_fp8_fsdp_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/fsdp_qlora/llama3_lora_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/galore/llama3_full_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/llama_pro/llama3_freeze_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/loraplus/llama3_lora_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/mod/llama3_full_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/multi_tokens/tokens_cfg.yaml",
+      "final_submission/LlamaFactory/examples/extras/muon/qwen2_full_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/nlg_eval/llama3_lora_predict.yaml",
+      "final_submission/LlamaFactory/examples/extras/oft/llama3_oft_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/oft/qwen2_5vl_oft_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/pissa/llama3_lora_sft.yaml",
+      "final_submission/LlamaFactory/examples/extras/qoft/llama3_oft_sft_awq.yaml",
+      "final_submission/LlamaFactory/examples/extras/qoft/llama3_oft_sft_bnb_npu.yaml",
+      "final_submission/LlamaFactory/examples/extras/qoft/llama3_oft_sft_gptq.yaml",
+      "final_submission/LlamaFactory/examples/inference/qwen3.yaml",
+      "final_submission/LlamaFactory/examples/inference/qwen3_full_sft.yaml",
+      "final_submission/LlamaFactory/examples/inference/qwen3_lora_sft.yaml",
+      "final_submission/LlamaFactory/examples/inference/qwen3vl.yaml",
+      "final_submission/LlamaFactory/examples/ktransformers/accelerate/fsdp2_kt_bf16.yaml",
+      "final_submission/LlamaFactory/examples/ktransformers/accelerate/fsdp2_kt_int4.yaml",
+      "final_submission/LlamaFactory/examples/ktransformers/accelerate/fsdp2_kt_int8.yaml",
+      "final_submission/LlamaFactory/examples/ktransformers/accelerate/fsdp2_kt_int8_1gpu.yaml",
+      "final_submission/LlamaFactory/examples/ktransformers/accelerate/fsdp2_kt_int8_8gpu.yaml",
+      "final_submission/LlamaFactory/examples/ktransformers/train_lora/deepseek_v2_lora_sft_kt.yaml",
+      "final_submission/LlamaFactory/examples/ktransformers/train_lora/deepseek_v3_lora_sft_kt.yaml",
+      "final_submission/LlamaFactory/examples/ktransformers/train_lora/qwen3_5moe_lora_sft_kt.yaml",
+      "final_submission/LlamaFactory/examples/ktransformers/train_lora/qwen3moe_lora_sft_kt.yaml",
+      "final_submission/LlamaFactory/examples/megatron/qwen2_vl_full.yaml",
+      "final_submission/LlamaFactory/examples/megatron/qwen3_moe_full.yaml",
+      "final_submission/LlamaFactory/examples/merge_lora/qwen3_full_sft.yaml",
+      "final_submission/LlamaFactory/examples/merge_lora/qwen3_gptq.yaml",
+      "final_submission/LlamaFactory/examples/merge_lora/qwen3_lora_sft.yaml",
+      "final_submission/LlamaFactory/examples/merge_lora/qwen3vl_lora_sft.yaml",
+      "final_submission/LlamaFactory/examples/train_full/qwen3_full_sft.yaml",
+      "final_submission/LlamaFactory/examples/train_full/qwen3vl_full_sft.yaml",
+      "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_dpo.yaml",
+      "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_kto.yaml",
+      "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_pretrain.yaml",
+      "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_reward.yaml",
+      "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_sft.yaml",
+      "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_sft_ds3.yaml",
+      "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_sft_ray.yaml",
+      "final_submission/LlamaFactory/examples/train_lora/qwen3_preprocess.yaml",
+      "final_submission/LlamaFactory/examples/train_lora/qwen3vl_lora_dpo.yaml",
+      "final_submission/LlamaFactory/examples/train_lora/qwen3vl_lora_sft.yaml",
+      "final_submission/LlamaFactory/examples/train_qlora/llama3_lora_sft_aqlm.yaml",
+      "final_submission/LlamaFactory/examples/train_qlora/llama3_lora_sft_awq.yaml",
+      "final_submission/LlamaFactory/examples/train_qlora/llama3_lora_sft_gptq.yaml",
+      "final_submission/LlamaFactory/examples/train_qlora/qwen3_lora_sft_bnb_npu.yaml",
+      "final_submission/LlamaFactory/examples/train_qlora/qwen3_lora_sft_otfq.yaml",
+      "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_batching_normal.yaml",
+      "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_dynamic_batching.yaml",
+      "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_dynamic_padding_free.yaml",
+      "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_padding_free.yaml",
+      "final_submission/LlamaFactory/examples/v1/train_freeze/train_freeze_sft.yaml",
+      "final_submission/LlamaFactory/examples/v1/train_full/train_full_deepspeed.yaml",
+      "final_submission/LlamaFactory/examples/v1/train_full/train_full_fsdp2.yaml",
+      "final_submission/LlamaFactory/examples/v1/train_full/train_full_liger_kernel.yaml",
+      "final_submission/LlamaFactory/examples/v1/train_full/train_full_ulysses_cp.yaml",
+      "final_submission/LlamaFactory/examples/v1/train_lora/export_lora.yaml",
+      "final_submission/LlamaFactory/examples/v1/train_lora/train_lora_sft.yaml",
+      "final_submission/LlamaFactory/examples/v1/train_lora/train_lora_sft_rank0.yaml",
+      "final_submission/LlamaFactory/examples/v1/train_qlora/quantization.yaml",
+      "final_submission/LlamaFactory/pyproject.toml",
+      "final_submission/envs/consensus.yml",
+      "final_submission/envs/llamafactory.yml",
+      "final_submission/envs/vllm.yml",
+      "final_submission/pyproject.toml",
+      "pyproject - Lan Anh.toml"
+    ],
+    "prediction_files": [
+      "submission - Lan Anh.csv"
+    ],
+    "logs": [
+      "final_submission/LlamaFactory/src/llamafactory/extras/logging.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/callbacks/logging_callback.py",
+      "final_submission/LlamaFactory/src/llamafactory/v1/utils/logging.py"
+    ],
+    "data_files": [
+      "final_submission/LlamaFactory/configs/lananh/ds_z3_config.json",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z0_config.json",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z2_autotp_config.json",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z2_config.json",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z2_offload_config.json",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z3_config.json",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z3_fp8_config.json",
+      "final_submission/LlamaFactory/examples/deepspeed/ds_z3_offload_config.json",
+      "submission - Lan Anh.csv"
+    ],
+    "archives": [],
+    "hidden_files": [
+      ".DS_Store"
+    ],
+    "large_files": [],
+    "suspicious_files": [],
+    "cache_files": []
+  },
+  "entrypoint_candidates": [
+    "final_submission/LlamaFactory/src/llamafactory/launcher.py",
+    "final_submission/LlamaFactory/src/llamafactory/v1/core/utils/inference_engine.py",
+    "final_submission/LlamaFactory/src/llamafactory/v1/launcher.py",
+    "final_submission/LlamaFactory/src/llamafactory/webui/components/infer.py",
+    "final_submission/pipeline/batch_infer.py",
+    "final_submission/runners/stage3_infer_all.sh",
+    "final_submission/runners/stage4_consensus.sh"
+  ],
+  "model_references": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "2/3",
+    "3/4",
+    "4.0.0/src",
+    "4/8",
+    "4/8-bit",
+    "5/6",
+    "5/N",
+    "77476af84cc074edf5a6437f8d5ea418d7a54916/verl",
+    "8/4",
+    "AI-ModelScope/Jamba-v0.1",
+    "AI-ModelScope/Mistral-7B-Instruct-v0.1",
+    "AI-ModelScope/Mistral-7B-Instruct-v0.2",
+    "AI-ModelScope/Mistral-7B-v0.1",
+    "AI-ModelScope/Mistral-7B-v0.2-hf",
+    "AI-ModelScope/Mistral-Nemo-Instruct-2407",
+    "AI-ModelScope/Mixtral-8x22B-Instruct-v0.1",
+    "AI-ModelScope/Mixtral-8x22B-v0.1",
+    "AI-ModelScope/Mixtral-8x7B-Instruct-v0.1",
+    "AI-ModelScope/Mixtral-8x7B-v0.1",
+    "AI-ModelScope/bloom-3b",
+    "AI-ModelScope/bloom-560m",
+    "AI-ModelScope/bloom-7b1",
+    "AI-ModelScope/bloomz-3b",
+    "AI-ModelScope/bloomz-560m",
+    "AI-ModelScope/bloomz-7b1-mt",
+    "AI-ModelScope/c4ai-command-r-plus",
+    "AI-ModelScope/c4ai-command-r-v01",
+    "AI-ModelScope/chinese-alpaca-2-1.3b",
+    "AI-ModelScope/chinese-alpaca-2-13b",
+    "AI-ModelScope/chinese-alpaca-2-7b",
+    "AI-ModelScope/chinese-llama-2-1.3b",
+    "AI-ModelScope/chinese-llama-2-13b",
+    "AI-ModelScope/chinese-llama-2-7b",
+    "AI-ModelScope/codegemma-7b-it",
+    "AI-ModelScope/dbrx-base",
+    "AI-ModelScope/dbrx-instruct",
+    "AI-ModelScope/falcon-40b",
+    "AI-ModelScope/falcon-40b-instruct",
+    "AI-ModelScope/falcon-7b",
+    "AI-ModelScope/falcon-7b-instruct",
+    "AI-ModelScope/gemma-2b",
+    "AI-ModelScope/gemma-2b-it",
+    "AI-ModelScope/gemma-7b",
+    "AI-ModelScope/gemma-7b-it",
+    "AI-ModelScope/gpt2",
+    "AI-ModelScope/gpt2-large",
+    "AI-ModelScope/gpt2-medium",
+    "AI-ModelScope/granite-3.0-1b-a400m-base",
+    "AI-ModelScope/granite-3.0-1b-a400m-instruct",
+    "AI-ModelScope/granite-3.0-2b-base",
+    "AI-ModelScope/granite-3.0-2b-instruct",
+    "AI-ModelScope/granite-3.0-3b-a800m-base",
+    "AI-ModelScope/granite-3.0-3b-a800m-instruct",
+    "AI-ModelScope/granite-3.0-8b-base",
+    "AI-ModelScope/granite-3.0-8b-instruct",
+    "AI-ModelScope/granite-3.1-1b-a400m-base",
+    "AI-ModelScope/granite-3.1-1b-a400m-instruct",
+    "AI-ModelScope/granite-3.1-2b-base",
+    "AI-ModelScope/granite-3.1-2b-instruct",
+    "AI-ModelScope/granite-3.1-3b-a800m-base",
+    "AI-ModelScope/granite-3.1-3b-a800m-instruct",
+    "AI-ModelScope/granite-3.1-8b-base",
+    "AI-ModelScope/granite-3.1-8b-instruct",
+    "AI-ModelScope/granite-3.2-2b-instruct",
+    "AI-ModelScope/granite-3.2-8b-instruct",
+    "AI-ModelScope/granite-3.3-2b-base",
+    "AI-ModelScope/granite-3.3-2b-instruct",
+    "AI-ModelScope/granite-3.3-8b-base",
+    "AI-ModelScope/granite-3.3-8b-instruct",
+    "AI-ModelScope/granite-vision-3.2-2b",
+    "AI-ModelScope/llava-next-110b-hf",
+    "AI-ModelScope/llava-next-72b-hf",
+    "AI-ModelScope/paligemma-3b-mix-224",
+    "AI-ModelScope/paligemma-3b-mix-448",
+    "AI-ModelScope/paligemma-3b-pt-224",
+    "AI-ModelScope/paligemma-3b-pt-448",
+    "AI-ModelScope/paligemma-3b-pt-896"
+  ],
+  "gpu_required_likely": true,
+  "cpu_fallback_detected": true,
+  "internet_calls_detected": true,
+  "api_calls_detected": true,
+  "findings": {
+    "api_calls": [
+      {
+        "file": "README - Lan Anh.md",
+        "line": 60,
+        "text": "together with `LlamaFactory/configs/lananh/ds_z3_config.json` (the DeepSpeed"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 213,
+        "text": "#### Launch OpenAI-style API"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 213,
+        "text": "#### 启动 OpenAI 风格 API"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/converter.py",
+        "line": 373,
+        "text": "\"openai\": OpenAIDatasetConverter,"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/parser.py",
+        "line": 33,
+        "text": "formatting: Literal[\"alpaca\", \"sharegpt\", \"openai\"] = \"alpaca\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+        "line": 759,
+        "text": "name=\"cohere\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+        "line": 1199,
+        "text": "default_system=\"You are ChatGPT, a large language model trained by OpenAI.\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 197,
+        "text": "template=\"cohere\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 345,
+        "text": "template=\"cohere\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1030,
+        "text": "DownloadSource.DEFAULT: \"openai-community/gpt2\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1034,
+        "text": "DownloadSource.DEFAULT: \"openai-community/gpt2-medium\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1038,
+        "text": "DownloadSource.DEFAULT: \"openai-community/gpt2-large\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1042,
+        "text": "DownloadSource.DEFAULT: \"openai-community/gpt2-xl\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1052,
+        "text": "DownloadSource.DEFAULT: \"openai/gpt-oss-20b\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1053,
+        "text": "DownloadSource.MODELSCOPE: \"openai/gpt-oss-20b\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1056,
+        "text": "DownloadSource.DEFAULT: \"openai/gpt-oss-120b\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 1057,
+        "text": "DownloadSource.MODELSCOPE: \"openai/gpt-oss-120b\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py",
+        "line": 601,
+        "text": "raise ValueError(\"Cannot use LoRA with GaLore, APOLLO or BAdam together.\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py",
+        "line": 604,
+        "text": "raise ValueError(\"Cannot use GaLore, APOLLO or BAdam together.\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/parser.py",
+        "line": 372,
+        "text": "raise ValueError(\"Cannot use `predict_with_generate` and `compute_accuracy` together.\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/launcher.py",
+        "line": 25,
+        "text": "+ \"|   llamafactory-cli api -h: launch an OpenAI-style API server       |\\n\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 21,
+        "text": "- mp_replicate: Replicate model across multiple devices."
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/accelerator/interface.py",
+        "line": 59,
+        "text": "\"\"\"Model parallel replicate size, default to 1.\"\"\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/plugins/model_plugins/parallelization/ulysses.py",
+        "line": 114,
+        "text": "# TODO (Reza): change the api on the megatron-deepspeed side so that we only receive all data (q,k, and v) together!"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/v1/utils/types.py",
+        "line": 83,
+        "text": "\"\"\"Model parallel replicate size, default to 1.\"\"\""
+      },
+      {
+        "file": "final_submission/README.md",
+        "line": 60,
+        "text": "together with `LlamaFactory/configs/lananh/ds_z3_config.json` (the DeepSpeed"
+      }
+    ],
+    "network_calls": [
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 158,
+        "text": "To launch an elastic job with `MAX_RESTARTS` failures retries, run the following on at least `MIN_NNODES` nodes and at most `MAX_NNODES` nodes. `RDZV_ID` should be set as a unique job id (shared by all nodes participating in the job). See also [torchrun](https"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 99,
+        "text": "要启动一个支持弹性节点和容错的多机指令微调，在每个节点上执行以下命令。弹性节点数量范围为 `MIN_NNODES:MAX_NNODES`，每个节点最多允许因为错误重启 `MAX_RESTARTS` 次。`RDZV_ID` 应设置为一个唯一的作业 ID（由参与该作业的所有节点共享）。更多细节可以参考官方文档 [torchrun](https://docs.pytorch.org/docs/stable/elastic/run.html)。"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/deepspeed/ds_z2_autotp_config.json",
+        "line": 2,
+        "text": "\"_comment\": \"suooprted model list: https://www.deepspeed.ai/tutorials/automatic-tensor-parallelism/#supported-models\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/api.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/api.py",
+        "line": 28,
+        "text": "print(f\"Visit http://localhost:{api_port}/docs for API document.\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/__init__.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/app.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/app.py",
+        "line": 132,
+        "text": "print(f\"Visit http://localhost:{api_port}/docs for API document.\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/chat.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/chat.py",
+        "line": 131,
+        "text": "image_stream = requests.get(image_url, stream=True).raw"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/chat.py",
+        "line": 144,
+        "text": "video_stream = requests.get(video_url, stream=True).raw"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/chat.py",
+        "line": 157,
+        "text": "audio_stream = requests.get(audio_url, stream=True).raw"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/common.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/protocol.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/__init__.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/base_engine.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/chat_model.py",
+        "line": 4,
+        "text": "# https://github.com/THUDM/ChatGLM-6B/blob/main/cli_demo.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/chat_model.py",
+        "line": 10,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/hf_engine.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py",
+        "line": 52,
+        "text": "with it via HTTP requests."
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py",
+        "line": 55,
+        "text": "https://docs.sglang.ai/backend/send_request.html"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py",
+        "line": 111,
+        "text": "self.base_url = f\"http://localhost:{port}\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py",
+        "line": 118,
+        "text": "response = requests.get(f\"{self.base_url}/get_model_info\", timeout=5)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/sglang_engine.py",
+        "line": 217,
+        "text": "response = requests.post(f\"{self.base_url}/generate\", json=json_data, stream=True)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/vllm_engine.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/cli.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/__init__.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 4,
+        "text": "# https://github.com/OpenAccess-AI-Collective/axolotl/blob/main/src/axolotl/monkeypatch/utils.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 10,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 227,
+        "text": "# https://github.com/hiyouga/LlamaFactory/issues/10452"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 451,
+        "text": "# For transformers compatibility, after https://github.com/huggingface/transformers/issues/39400"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/converter.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/data_utils.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/formatter.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/loader.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 4,
+        "text": "# https://github.com/huggingface/transformers/blob/v4.40.0/src/transformers/models/llava/processing_llava.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 10,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 1844,
+        "text": "# ref to this commit https://github.com/huggingface/transformers/pull/35122"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/parser.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/parser.py",
+        "line": 20,
+        "text": "from huggingface_hub import hf_hub_download"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/parser.py",
+        "line": 104,
+        "text": "config_path = hf_hub_download(repo_id=dataset_dir[7:], filename=DATA_CONFIG, repo_type=\"dataset\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/__init__.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pretrain.py",
+        "line": 4,
+        "text": "# https://github.com/huggingface/transformers/blob/v4.40.0/examples/pytorch/language-modeling/run_clm.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pretrain.py",
+        "line": 10,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/processor_utils.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/tool_utils.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/tool_utils.py",
+        "line": 414,
+        "text": "Reference: https://www.llama.com/docs/model-cards-and-prompt-formats/llama3_1/#json-based-tool-calling"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/eval/evaluator.py",
+        "line": 4,
+        "text": "# https://github.com/hendrycks/test/blob/master/evaluate_flan.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/eval/evaluator.py",
+        "line": 10,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/eval/template.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/constants.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/env.py",
+        "line": 4,
+        "text": "# https://github.com/huggingface/transformers/blob/v4.40.0/src/transformers/commands/env.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/env.py",
+        "line": 10,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/logging.py",
+        "line": 4,
+        "text": "# https://github.com/huggingface/transformers/blob/v4.40.0/src/transformers/utils/logging.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/logging.py",
+        "line": 10,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/misc.py",
+        "line": 4,
+        "text": "# https://github.com/huggingface/peft/blob/v0.10.0/src/peft/peft_model.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/misc.py",
+        "line": 10,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/misc.py",
+        "line": 300,
+        "text": "from modelscope import snapshot_download  # type: ignore"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/misc.py",
+        "line": 309,
+        "text": "model_path = snapshot_download("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/misc.py",
+        "line": 319,
+        "text": "from openmind.utils.hub import snapshot_download  # type: ignore"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/misc.py",
+        "line": 322,
+        "text": "model_path = snapshot_download("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/packages.py",
+        "line": 4,
+        "text": "# https://github.com/huggingface/transformers/blob/v4.40.0/src/transformers/utils/import_utils.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/packages.py",
+        "line": 10,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/ploting.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/__init__.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/data_args.py",
+        "line": 4,
+        "text": "# https://github.com/huggingface/transformers/blob/v4.40.0/examples/pytorch/language-modeling/run_clm.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/data_args.py",
+        "line": 10,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/evaluation_args.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/generating_args.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/model_args.py",
+        "line": 4,
+        "text": "# https://github.com/huggingface/transformers/blob/v4.40.0/examples/pytorch/language-modeling/run_clm.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/model_args.py",
+        "line": 10,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/parser.py",
+        "line": 4,
+        "text": "# https://github.com/huggingface/transformers/blob/v4.40.0/examples/pytorch/language-modeling/run_clm.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/parser.py",
+        "line": 10,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/parser.py",
+        "line": 174,
+        "text": "# avoid JIT compile on NPU devices, see https://zhuanlan.zhihu.com/p/660875458"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/parser.py",
+        "line": 176,
+        "text": "# avoid use fork method on NPU devices, see https://github.com/hiyouga/LLaMA-Factory/issues/7447"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/parser.py",
+        "line": 462,
+        "text": "# https://github.com/huggingface/transformers/blob/v4.50.0/src/transformers/trainer.py#L782"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/training_args.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/launcher.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/launcher.py",
+        "line": 52,
+        "text": "+ \"| Project page: https://github.com/hiyouga/LLaMA-Factory |\\n\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/launcher.py",
+        "line": 81,
+        "text": "# optimize DDP, see https://zhuanlan.zhihu.com/p/671834539"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/launcher.py",
+        "line": 87,
+        "text": "# see also https://docs.pytorch.org/docs/stable/elastic/train_script.html"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/__init__.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/adapter.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/loader.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/loader.py",
+        "line": 114,
+        "text": "# https://github.com/huggingface/transformers/blob/v4.40.0/src/transformers/models/auto/processing_auto.py#L324"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/loader.py",
+        "line": 204,
+        "text": "\"See https://github.com/pytorch/pytorch/issues/166122\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/attention.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/checkpointing.py",
+        "line": 4,
+        "text": "# https://github.com/huggingface/transformers/blob/v4.40.0/src/transformers/modeling_utils.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/checkpointing.py",
+        "line": 5,
+        "text": "# https://github.com/huggingface/peft/blob/v0.10.0/src/peft/utils/other.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/checkpointing.py",
+        "line": 7,
+        "text": "# https://github.com/unslothai/unsloth/blob/July-2024/unsloth/models/_utils.py"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/checkpointing.py",
+        "line": 13,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/checkpointing.py",
+        "line": 169,
+        "text": "# According to: https://github.com/huggingface/transformers/issues/28339"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/model/model_utils/embedding.py",
+        "line": 7,
+        "text": "#     http://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "hardcoded_paths": [
+      {
+        "file": "final_submission/LlamaFactory/configs/lananh/q35_27b_n5.yaml",
+        "line": 22,
+        "text": "dataset_dir: /srv/lananh/data/n5"
+      },
+      {
+        "file": "final_submission/LlamaFactory/configs/lananh/q35_27b_n7.yaml",
+        "line": 22,
+        "text": "dataset_dir: /srv/lananh/data/n7"
+      },
+      {
+        "file": "final_submission/LlamaFactory/configs/lananh/q36_27b_n5.yaml",
+        "line": 22,
+        "text": "dataset_dir: /srv/lananh/data/n5"
+      },
+      {
+        "file": "final_submission/LlamaFactory/configs/lananh/q36_27b_n7.yaml",
+        "line": 22,
+        "text": "dataset_dir: /srv/lananh/data/n7"
+      },
+      {
+        "file": "final_submission/LlamaFactory/configs/lananh/q3_32b_n5.yaml",
+        "line": 22,
+        "text": "dataset_dir: /srv/lananh/data/n5"
+      },
+      {
+        "file": "final_submission/LlamaFactory/configs/lananh/q3_32b_n7.yaml",
+        "line": 22,
+        "text": "dataset_dir: /srv/lananh/data/n7"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_batching_normal.yaml",
+        "line": 15,
+        "text": "dcp_path: null # /mnt/f/pretrain_models/Qwen3-0.6B-dcp"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_dynamic_batching.yaml",
+        "line": 14,
+        "text": "dcp_path: null # /mnt/f/pretrain_models/Qwen3-0.6B-dcp"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_dynamic_padding_free.yaml",
+        "line": 14,
+        "text": "dcp_path: null # /mnt/f/pretrain_models/Qwen3-0.6B-dcp"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_padding_free.yaml",
+        "line": 14,
+        "text": "dcp_path: null # /mnt/f/pretrain_models/Qwen3-0.6B-dcp"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/v1/train_full/train_full_fsdp2.yaml",
+        "line": 14,
+        "text": "dcp_path: null # /mnt/f/pretrain_models/Qwen3-0.6B-dcp"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/v1/train_full/train_full_liger_kernel.yaml",
+        "line": 14,
+        "text": "dcp_path: null # /mnt/f/pretrain_models/Qwen3-0.6B-dcp"
+      },
+      {
+        "file": "final_submission/runners/stage1_prepare_data.sh",
+        "line": 10,
+        "text": "echo \"[1] done. Inspect $WS/data/{retrieval,n5,n7}/\""
+      }
+    ],
+    "gpu_terms": [
+      {
+        "file": "README - Lan Anh.md",
+        "line": 16,
+        "text": "| **B** SFT | 6× LlamaFactory LoRA fine-tunes (r=128 α=256, **3 epochs**, cosine LR, DeepSpeed ZeRO-3, eff_bs=64) | `pipeline/train_lf.py` |"
+      },
+      {
+        "file": "README - Lan Anh.md",
+        "line": 17,
+        "text": "| **C** Inference | vLLM batched greedy decoding per adapter (T=0, no thinking mode) | `pipeline/batch_infer.py` |"
+      },
+      {
+        "file": "README - Lan Anh.md",
+        "line": 45,
+        "text": "Three independent conda envs (LlamaFactory ↔ vLLM ship incompatible torch ABIs):"
+      },
+      {
+        "file": "README - Lan Anh.md",
+        "line": 49,
+        "text": "conda env create -f envs/vllm.yml             # Stage C"
+      },
+      {
+        "file": "README - Lan Anh.md",
+        "line": 56,
+        "text": "cd LlamaFactory && pip install -e \".[deepspeed]\""
+      },
+      {
+        "file": "README - Lan Anh.md",
+        "line": 60,
+        "text": "together with `LlamaFactory/configs/lananh/ds_z3_config.json` (the DeepSpeed"
+      },
+      {
+        "file": "README - Lan Anh.md",
+        "line": 90,
+        "text": "conda activate lananh-vllm"
+      },
+      {
+        "file": "README - Lan Anh.md",
+        "line": 162,
+        "text": "- vLLM is deterministic under `temperature=0` *for the same hardware, driver,"
+      },
+      {
+        "file": "README - Lan Anh.md",
+        "line": 176,
+        "text": "| Eedi – Mining Misconceptions in Mathematics | Retrieve-and-rerank with QLoRA reranker + LB-correlated CV; the pairwise-agreement style consensus selector mirrors the Eedi top-5 \"answer-affinity\" pattern. |"
+      },
+      {
+        "file": "README - Lan Anh.md",
+        "line": 192,
+        "text": "│   ├── llamafactory.yml   vllm.yml   consensus.yml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/configs/lananh/q35_27b_n5.yaml",
+        "line": 46,
+        "text": "deepspeed: /srv/lananh/lananh_submission/LlamaFactory/configs/lananh/ds_z3_config.json"
+      },
+      {
+        "file": "final_submission/LlamaFactory/configs/lananh/q35_27b_n7.yaml",
+        "line": 46,
+        "text": "deepspeed: /srv/lananh/lananh_submission/LlamaFactory/configs/lananh/ds_z3_config.json"
+      },
+      {
+        "file": "final_submission/LlamaFactory/configs/lananh/q36_27b_n5.yaml",
+        "line": 46,
+        "text": "deepspeed: /srv/lananh/lananh_submission/LlamaFactory/configs/lananh/ds_z3_config.json"
+      },
+      {
+        "file": "final_submission/LlamaFactory/configs/lananh/q36_27b_n7.yaml",
+        "line": 46,
+        "text": "deepspeed: /srv/lananh/lananh_submission/LlamaFactory/configs/lananh/ds_z3_config.json"
+      },
+      {
+        "file": "final_submission/LlamaFactory/configs/lananh/q3_32b_n5.yaml",
+        "line": 46,
+        "text": "deepspeed: /srv/lananh/lananh_submission/LlamaFactory/configs/lananh/ds_z3_config.json"
+      },
+      {
+        "file": "final_submission/LlamaFactory/configs/lananh/q3_32b_n7.yaml",
+        "line": 46,
+        "text": "deepspeed: /srv/lananh/lananh_submission/LlamaFactory/configs/lananh/ds_z3_config.json"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 8,
+        "text": "- [QLoRA Fine-Tuning](#qlora-fine-tuning)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 14,
+        "text": "Use `CUDA_VISIBLE_DEVICES` (GPU) or `ASCEND_RT_VISIBLE_DEVICES` (NPU) to choose computing devices."
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 27,
+        "text": "CUDA_VISIBLE_DEVICES=0,1 llamafactory-cli train examples/train_lora/qwen3_lora_sft.yaml \\"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 97,
+        "text": "#### Supervised Fine-Tuning with DeepSpeed ZeRO-3 (Weight Sharding)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 109,
+        "text": "### QLoRA Fine-Tuning"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 111,
+        "text": "#### Supervised Fine-Tuning with 4/8-bit Bitsandbytes/HQQ/EETQ Quantization (Recommended)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 114,
+        "text": "llamafactory-cli train examples/train_qlora/qwen3_lora_sft_otfq.yaml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 117,
+        "text": "#### Supervised Fine-Tuning with 4-bit Bitsandbytes Quantization on Ascend NPU"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 120,
+        "text": "llamafactory-cli train examples/train_qlora/qwen3_lora_sft_bnb_npu.yaml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 126,
+        "text": "llamafactory-cli train examples/train_qlora/llama3_lora_sft_gptq.yaml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 132,
+        "text": "llamafactory-cli train examples/train_qlora/llama3_lora_sft_awq.yaml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 138,
+        "text": "llamafactory-cli train examples/train_qlora/llama3_lora_sft_aqlm.yaml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 194,
+        "text": "#### Evaluation using vLLM's Multi-GPU Inference"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 197,
+        "text": "python scripts/vllm_infer.py --model_name_or_path Qwen/Qwen3-4B-Instruct-2507 --template qwen3_nothink --dataset alpaca_en_demo"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 276,
+        "text": "#### FSDP+QLoRA Fine-Tuning"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 279,
+        "text": "bash examples/extras/fsdp_qlora/train.sh"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README.md",
+        "line": 291,
+        "text": "llamafactory-cli train examples/extras/qoft/llama3_oft_sft_bnb_npu.yaml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 8,
+        "text": "- [QLoRA 微调](#qlora-微调)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 14,
+        "text": "使用 `CUDA_VISIBLE_DEVICES`（GPU）或 `ASCEND_RT_VISIBLE_DEVICES`（NPU）选择计算设备。"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 27,
+        "text": "CUDA_VISIBLE_DEVICES=0,1 llamafactory-cli train examples/train_lora/qwen3_lora_sft.yaml \\"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 105,
+        "text": "#### 使用 DeepSpeed ZeRO-3 平均分配显存"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 117,
+        "text": "### QLoRA 微调"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 119,
+        "text": "#### 基于 4/8 比特 Bitsandbytes/HQQ/EETQ 量化进行指令监督微调（推荐）"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 122,
+        "text": "llamafactory-cli train examples/train_qlora/qwen3_lora_sft_otfq.yaml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 125,
+        "text": "#### 在 NPU 上基于 4 比特 Bitsandbytes 量化进行指令监督微调"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 128,
+        "text": "llamafactory-cli train examples/train_qlora/qwen3_lora_sft_bnb_npu.yaml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 134,
+        "text": "llamafactory-cli train examples/train_qlora/llama3_lora_sft_gptq.yaml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 140,
+        "text": "llamafactory-cli train examples/train_qlora/llama3_lora_sft_awq.yaml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 146,
+        "text": "llamafactory-cli train examples/train_qlora/llama3_lora_sft_aqlm.yaml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 194,
+        "text": "#### 使用 vLLM 多卡推理评估"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 197,
+        "text": "python scripts/vllm_infer.py --model_name_or_path Qwen/Qwen3-4B-Instruct-2507 --template qwen3_nothink --dataset alpaca_en_demo"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 276,
+        "text": "#### FSDP+QLoRA 微调"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 279,
+        "text": "bash examples/extras/fsdp_qlora/train.sh"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/README_zh.md",
+        "line": 291,
+        "text": "llamafactory-cli train examples/extras/qoft/llama3_oft_sft_bnb_npu.yaml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/ascend/qwen3_5_full_sft_fsdp2.yaml",
+        "line": 13,
+        "text": "flash_attn: fa2"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/ascend/qwen3_5moe_lora_sft_fsdp2.yaml",
+        "line": 13,
+        "text": "flash_attn: fa2"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/ascend/qwen3_full_sft_fsdp2.yaml",
+        "line": 11,
+        "text": "flash_attn: fa2"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/ascend/qwen3moe_full_sft_fsdp.yaml",
+        "line": 11,
+        "text": "flash_attn: fa2"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/ascend/qwen3vlmoe_full_sft_fsdp2.yaml",
+        "line": 13,
+        "text": "flash_attn: fa2"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/ascend/qwen3vlmoe_lora_sft_fsdp.yaml",
+        "line": 15,
+        "text": "flash_attn: disabled"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/deepspeed/ds_z2_autotp_config.json",
+        "line": 2,
+        "text": "\"_comment\": \"suooprted model list: https://www.deepspeed.ai/tutorials/automatic-tensor-parallelism/#supported-models\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/deepspeed/ds_z2_autotp_config.json",
+        "line": 29,
+        "text": "\"tensor_parallel\": {"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/deepspeed/ds_z3_fp8_config.json",
+        "line": 40,
+        "text": "\"tag\": \"DeepSpeedMonitor\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/asft/llama2_full_asft.yaml",
+        "line": 9,
+        "text": "deepspeed: examples/deepspeed/ds_z0_config.json"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/asft/qwen2_full_asft.yaml",
+        "line": 9,
+        "text": "deepspeed: examples/deepspeed/ds_z0_config.json"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/badam/llama3_full_sft.yaml",
+        "line": 14,
+        "text": "# deepspeed: examples/deepspeed/ds_z3_config.json"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/fp8/llama3_fp8_deepspeed_sft.yaml",
+        "line": 1,
+        "text": "# FP8 training example with DeepSpeed ZeRO-3"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/fp8/llama3_fp8_deepspeed_sft.yaml",
+        "line": 3,
+        "text": "# with DeepSpeed providing memory optimization (not FP8 handling)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/fp8/llama3_fp8_deepspeed_sft.yaml",
+        "line": 23,
+        "text": "output_dir: saves/llama3-8b/fp8-deepspeed/sft"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/fp8/llama3_fp8_deepspeed_sft.yaml",
+        "line": 41,
+        "text": "fp8_enable_fsdp_float8_all_gather: false  # Not used with DeepSpeed"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/fp8/llama3_fp8_deepspeed_sft.yaml",
+        "line": 43,
+        "text": "### DeepSpeed configuration"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/fp8/llama3_fp8_deepspeed_sft.yaml",
+        "line": 44,
+        "text": "deepspeed: examples/deepspeed/ds_z3_fp8_config.json"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/fp8/llama3_fp8_deepspeed_sft.yaml",
+        "line": 48,
+        "text": "run_name: llama3_fp8_deepspeed_sft"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/fsdp_qlora/train.sh",
+        "line": 2,
+        "text": "# DO NOT use GPTQ/AWQ model in FSDP+QLoRA"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/fsdp_qlora/train.sh",
+        "line": 4,
+        "text": "CUDA_VISIBLE_DEVICES=0,1 accelerate launch \\"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/fsdp_qlora/train.sh",
+        "line": 6,
+        "text": "src/train.py examples/extras/fsdp_qlora/llama3_lora_sft.yaml"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/nlg_eval/llama3_lora_predict.yaml",
+        "line": 2,
+        "text": "# For faster inference, we recommend to use `scripts/vllm_infer.py`."
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/extras/qoft/llama3_oft_sft_bnb_npu.yaml",
+        "line": 4,
+        "text": "quantization_method: bnb"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/inference/qwen3.yaml",
+        "line": 3,
+        "text": "infer_backend: huggingface  # choices: [huggingface, vllm, sglang, ktransformers]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/inference/qwen3_full_sft.yaml",
+        "line": 3,
+        "text": "infer_backend: huggingface  # choices: [huggingface, vllm, sglang, ktransformers]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/inference/qwen3_lora_sft.yaml",
+        "line": 4,
+        "text": "infer_backend: huggingface  # choices: [huggingface, vllm, sglang, ktransformers]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/inference/qwen3vl.yaml",
+        "line": 3,
+        "text": "infer_backend: huggingface  # choices: [huggingface, vllm, sglang, ktransformers]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/train_full/qwen3_full_sft.yaml",
+        "line": 9,
+        "text": "deepspeed: examples/deepspeed/ds_z3_config.json  # choices: [ds_z0_config.json, ds_z2_config.json, ds_z3_config.json]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/train_full/qwen3vl_full_sft.yaml",
+        "line": 14,
+        "text": "deepspeed: examples/deepspeed/ds_z3_config.json"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/train_lora/qwen3_lora_sft_ds3.yaml",
+        "line": 11,
+        "text": "deepspeed: examples/deepspeed/ds_z3_config.json  # choices: [ds_z0_config.json, ds_z2_config.json, ds_z3_config.json]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/train_qlora/qwen3_lora_sft_bnb_npu.yaml",
+        "line": 4,
+        "text": "quantization_method: bnb"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/train_qlora/qwen3_lora_sft_otfq.yaml",
+        "line": 3,
+        "text": "quantization_bit: 4  # choices: [8 (bnb/hqq/eetq), 4 (bnb/hqq), 3 (hqq), 2 (hqq)]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/train_qlora/qwen3_lora_sft_otfq.yaml",
+        "line": 4,
+        "text": "quantization_method: bnb  # choices: [bnb, hqq, eetq]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_dynamic_padding_free.yaml",
+        "line": 23,
+        "text": "flash_attn: flash_attention2"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/v1/train_batching_strategy/train_full_fsdp2_padding_free.yaml",
+        "line": 23,
+        "text": "flash_attn: flash_attention2"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/v1/train_full/train_full_deepspeed.yaml",
+        "line": 11,
+        "text": "name: deepspeed"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/v1/train_full/train_full_deepspeed.yaml",
+        "line": 12,
+        "text": "config_file: examples/deepspeed/ds_z3_config.json"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/v1/train_full/train_full_deepspeed.yaml",
+        "line": 18,
+        "text": "output_dir: outputs/Qwen3-0.6B-deepspeed"
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/v1/train_qlora/quantization.yaml",
+        "line": 26,
+        "text": "name: bnb # choice: auto/bnb if auto is selected, the quantization method will be automatically selected based on the model and environment."
+      },
+      {
+        "file": "final_submission/LlamaFactory/examples/v1/train_qlora/quantization.yaml",
+        "line": 27,
+        "text": "quantization_bit: 4 # choice: 8/4(bnb)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/base_engine.py",
+        "line": 23,
+        "text": "from vllm import AsyncLLMEngine"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/chat_model.py",
+        "line": 40,
+        "text": "r\"\"\"General class for chat models. Backed by huggingface or vllm engines."
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/chat_model.py",
+        "line": 54,
+        "text": "elif model_args.infer_backend == EngineName.VLLM:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/chat_model.py",
+        "line": 56,
+        "text": "from .vllm_engine import VllmEngine"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/chat_model.py",
+        "line": 58,
+        "text": "self.engine: BaseEngine = VllmEngine(model_args, data_args, finetuning_args, generating_args)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/chat_model.py",
+        "line": 61,
+        "text": "\"vLLM not install, you may need to run `pip install vllm`\\n\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/hf_engine.py",
+        "line": 321,
+        "text": "device = getattr(model.pretrained_model, \"device\", \"cuda\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/vllm_engine.py",
+        "line": 26,
+        "text": "from ..extras.packages import is_vllm_available"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/chat/vllm_engine.py",
+        "line": 29,
+        "text": "from ..model.model_utils.visual import LlavaMultiModalProjectorForYiVLForVLLM"
+      }
+    ],
+    "suspicious_names": [
+      {
+        "file": "README - Lan Anh.md",
+        "line": 1,
+        "text": "# LanAnh — Multilingual SRH-QA Solution"
+      },
+      {
+        "file": "README - Lan Anh.md",
+        "line": 3,
+        "text": "LoRA-pool solution for the Zindi **Multilingual Health-QA in Low-Resource African"
+      },
+      {
+        "file": "README - Lan Anh.md",
+        "line": 9,
+        "text": "## 1. Solution Summary"
+      },
+      {
+        "file": "README - Lan Anh.md",
+        "line": 113,
+        "text": "Use the wrapped <evidence> blocks below as the single source of truth: copy"
+      },
+      {
+        "file": "README - Lan Anh.md",
+        "line": 142,
+        "text": "candidate answers and keeps the one that is most consistent with the rest of"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/api/common.py",
+        "line": 88,
+        "text": "detail=\"Access to private or reserved IP addresses is not allowed.\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 140,
+        "text": "Features should contain input_ids, attention_mask, labels, and optionally contain images, videos and audios."
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 380,
+        "text": "features[0][\"labels\"] = features[0][\"labels\"] + [IGNORE_INDEX] * len(fake_input_ids)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 384,
+        "text": "features[0][\"labels\"] = [IGNORE_INDEX] * len(fake_input_ids) + features[0][\"labels\"]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 475,
+        "text": "return {\"data\": features, \"input_ids\": features[\"input_ids\"], \"labels\": features[\"labels\"]}"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 507,
+        "text": "keys_on_seq_dim_1 = {\"input_ids\", \"labels\", \"attention_mask\", \"token_type_ids\"}"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 557,
+        "text": "\"labels\": feature[f\"{key}_labels\"],"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 579,
+        "text": "\"labels\": feature[\"labels\"],"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 587,
+        "text": "\"labels\": feature[\"kl_labels\"],"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/collator.py",
+        "line": 600,
+        "text": "batch[\"kl_labels\"] = kl_batch[\"labels\"]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 436,
+        "text": "labels: list[int] | None,"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 445,
+        "text": "return input_ids, labels"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 1747,
+        "text": "labels: list[int] | None,"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 1759,
+        "text": "if labels is not None:"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 1760,
+        "text": "labels = [IGNORE_INDEX] * num_images * image_seqlen + labels"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 1762,
+        "text": "return input_ids, labels"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/mm_plugin.py",
+        "line": 2805,
+        "text": "LFM2.5-VL uses dynamic image token counts based on image resolution."
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py",
+        "line": 80,
+        "text": "labels = [IGNORE_INDEX] * source_len + response_ids"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py",
+        "line": 82,
+        "text": "kl_labels = [IGNORE_INDEX] * kl_source_len + kl_response_ids"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py",
+        "line": 83,
+        "text": "return input_ids, labels, kl_input_ids, kl_labels, kto_tag"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py",
+        "line": 96,
+        "text": "input_ids, labels, kl_input_ids, kl_labels, kto_tag = self._encode_data_example("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py",
+        "line": 108,
+        "text": "model_inputs[\"labels\"].append(labels)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py",
+        "line": 111,
+        "text": "model_inputs[\"kl_labels\"].append(kl_labels)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py",
+        "line": 125,
+        "text": "valid_labels = list(filter(lambda x: x != IGNORE_INDEX, example[\"labels\"]))"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py",
+        "line": 128,
+        "text": "print(\"label_ids:\\n{}\".format(example[\"labels\"]))"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/feedback.py",
+        "line": 129,
+        "text": "print(f\"labels:\\n{self.tokenizer.decode(valid_labels, skip_special_tokens=False)}\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+        "line": 66,
+        "text": "chosen_labels = [IGNORE_INDEX] * source_len + chosen_ids"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+        "line": 68,
+        "text": "rejected_labels = [IGNORE_INDEX] * source_len + rejected_ids"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+        "line": 69,
+        "text": "return chosen_input_ids, chosen_labels, rejected_input_ids, rejected_labels"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+        "line": 81,
+        "text": "chosen_input_ids, chosen_labels, rejected_input_ids, rejected_labels = self._encode_data_example("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+        "line": 92,
+        "text": "model_inputs[\"chosen_labels\"].append(chosen_labels)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+        "line": 95,
+        "text": "model_inputs[\"rejected_labels\"].append(rejected_labels)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+        "line": 103,
+        "text": "valid_chosen_labels = list(filter(lambda x: x != IGNORE_INDEX, example[\"chosen_labels\"]))"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+        "line": 104,
+        "text": "valid_rejected_labels = list(filter(lambda x: x != IGNORE_INDEX, example[\"rejected_labels\"]))"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+        "line": 109,
+        "text": "print(\"chosen_label_ids:\\n{}\".format(example[\"chosen_labels\"]))"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+        "line": 110,
+        "text": "print(f\"chosen_labels:\\n{self.tokenizer.decode(valid_chosen_labels, skip_special_tokens=False)}\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+        "line": 117,
+        "text": "print(\"rejected_label_ids:\\n{}\".format(example[\"rejected_labels\"]))"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/pairwise.py",
+        "line": 118,
+        "text": "print(f\"rejected_labels:\\n{self.tokenizer.decode(valid_rejected_labels, skip_special_tokens=False)}\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 63,
+        "text": "input_ids, labels = self.template.mm_plugin.process_token_ids("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 84,
+        "text": "source_label = source_ids"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 86,
+        "text": "source_label = [self.tokenizer.eos_token_id] + [IGNORE_INDEX] * (source_len - 1)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 88,
+        "text": "source_label = [IGNORE_INDEX] * source_len"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 91,
+        "text": "target_label = [IGNORE_INDEX] * target_len"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 93,
+        "text": "target_label = target_ids"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 97,
+        "text": "labels = source_label + target_label + labels"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 100,
+        "text": "labels += source_label + target_label"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 104,
+        "text": "labels += [self.tokenizer.eos_token_id]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 106,
+        "text": "return input_ids, labels"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 109,
+        "text": "# build inputs with format `<bos> X Y <eos>` and labels with format `<ignore> ... <ignore> Y <eos>`"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 119,
+        "text": "input_ids, labels = self._encode_data_example("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 130,
+        "text": "model_inputs[\"labels\"].append(labels)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 138,
+        "text": "valid_labels = list(filter(lambda x: x != IGNORE_INDEX, example[\"labels\"]))"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 141,
+        "text": "print(\"label_ids:\\n{}\".format(example[\"labels\"]))"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 142,
+        "text": "print(f\"labels:\\n{self.tokenizer.decode(valid_labels, skip_special_tokens=False)}\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 150,
+        "text": "# and labels with format `<ignore> ... <ignore> Y1 <eos> <ignore> ... <ignore> Y2 <eos>`"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 152,
+        "text": "batch_input_ids, batch_labels, batch_images, batch_videos, batch_audios = [], [], [], [], []"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 162,
+        "text": "input_ids, labels = self._encode_data_example("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 178,
+        "text": "batch_labels.append(labels)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 188,
+        "text": "packed_input_ids, packed_attention_masks, packed_position_ids, packed_labels = [], [], [], []"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 200,
+        "text": "packed_labels += batch_labels[index]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 222,
+        "text": "packed_labels += [IGNORE_INDEX] * pad_length"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/supervised.py",
+        "line": 247,
+        "text": "model_inputs[\"labels\"].append(packed_labels)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py",
+        "line": 47,
+        "text": "input_ids, labels = self.template.encode_oneturn(self.tokenizer, messages, system, tools)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py",
+        "line": 49,
+        "text": "labels += [self.tokenizer.eos_token_id]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py",
+        "line": 54,
+        "text": "source_len, target_len = infer_seqlen(len(input_ids), len(labels), self.data_args.cutoff_len)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py",
+        "line": 56,
+        "text": "labels = labels[:target_len]"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py",
+        "line": 57,
+        "text": "return input_ids, labels"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py",
+        "line": 60,
+        "text": "# build inputs with format `<bos> X` and labels with format `Y <eos>`"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py",
+        "line": 69,
+        "text": "input_ids, labels = self._encode_data_example("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py",
+        "line": 80,
+        "text": "model_inputs[\"labels\"].append(labels)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py",
+        "line": 90,
+        "text": "print(\"label_ids:\\n{}\".format(example[\"labels\"]))"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/processor/unsupervised.py",
+        "line": 91,
+        "text": "print(\"labels:\\n{}\".format(self.tokenizer.decode(example[\"labels\"], skip_special_tokens=False)))"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+        "line": 1224,
+        "text": "\"The assistant gives helpful, detailed, and polite answers to the user's questions.\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+        "line": 1509,
+        "text": "\"The assistant gives helpful, detailed, and polite answers to the user's questions.\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+        "line": 1521,
+        "text": "\"The assistant gives helpful, detailed, and polite answers to the user's questions.\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+        "line": 1607,
+        "text": "\"The assistant gives helpful, detailed, and polite answers to the user's questions.\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+        "line": 2267,
+        "text": "\"The assistant gives helpful, detailed, and polite answers to the user's questions.\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+        "line": 2278,
+        "text": "\"The assistant gives helpful, detailed, and polite answers to the user's questions.\""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/data/template.py",
+        "line": 2312,
+        "text": "\"and respond to the human's questions with informative, helpful, detailed and polite answers. \""
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/eval/evaluator.py",
+        "line": 106,
+        "text": "inputs, outputs, labels = [], [], []"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/eval/evaluator.py",
+        "line": 119,
+        "text": "labels.append(messages[-1][\"content\"])"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/eval/evaluator.py",
+        "line": 130,
+        "text": "corrects = np.array(outputs) == np.array(labels)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/eval/template.py",
+        "line": 68,
+        "text": "system=\"The following are multiple choice questions (with answers) about {subject}.\\n\\n\","
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/ploting.py",
+        "line": 61,
+        "text": "ax.plot(steps, losses, color=\"#1f77b4\", alpha=0.4, label=\"original\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/ploting.py",
+        "line": 62,
+        "text": "ax.plot(steps, smooth(losses), color=\"#1f77b4\", label=\"smoothed\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/ploting.py",
+        "line": 64,
+        "text": "ax.set_xlabel(\"step\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/ploting.py",
+        "line": 65,
+        "text": "ax.set_ylabel(\"loss\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/ploting.py",
+        "line": 87,
+        "text": "plt.plot(steps, metrics, color=\"#1f77b4\", alpha=0.4, label=\"original\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/ploting.py",
+        "line": 88,
+        "text": "plt.plot(steps, smooth(metrics), color=\"#1f77b4\", label=\"smoothed\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/ploting.py",
+        "line": 90,
+        "text": "plt.xlabel(\"step\")"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/extras/ploting.py",
+        "line": 91,
+        "text": "plt.ylabel(key)"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/data_args.py",
+        "line": 98,
+        "text": "metadata={\"help\": \"Whether or not to ignore the tokens corresponding to the pad label in loss computation.\"},"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py",
+        "line": 187,
+        "text": "dpo_label_smoothing: float = field("
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py",
+        "line": 189,
+        "text": "metadata={\"help\": \"The robust DPO label smoothing parameter in cDPO that should be between 0 and 0.5.\"},"
+      },
+      {
+        "file": "final_submission/LlamaFactory/src/llamafactory/hparams/finetuning_args.py",
+        "line": 594,
+        "text": "if self.stage == \"dpo\" and self.pref_loss != \"sigmoid\" and self.dpo_label_smoothing > 1e-6:"
+      }
+    ]
+  },
+  "conflict_of_interest": false,
+  "submission_type": "FULL_REPRODUCIBLE_SOLUTION"
+}
