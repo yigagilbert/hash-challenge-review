@@ -31,6 +31,10 @@ ENV/
 *.p12
 *.pfx
 
+# Private organiser/reference labels must stay local.
+review_workspace/official/gold/*
+!review_workspace/official/gold/README.md
+
 # Logs and temporary files
 *.log
 logs/
