@@ -1,0 +1,139 @@
+{
+  "source_pdf": "/Users/sunbird/Downloads/HuggingFace Links.pdf",
+  "review_date": "2026-07-08",
+  "teams": [
+    {
+      "team_id": "team_001_magic",
+      "rank": 1,
+      "name": "Magic",
+      "checkpoint_status": "hf_artifact_available",
+      "email_evidence_page": 1,
+      "hf_model_repos": [
+        {
+          "url": "https://huggingface.co/MagicCard/msrh-zindi-magic",
+          "repo_id": "MagicCard/msrh-zindi-magic",
+          "private": false,
+          "gated": false,
+          "sha": "028081c385813a3bbdb7dc11a271764c87f67660",
+          "last_modified": "2026-07-03T17:47:13.000Z",
+          "detected_checkpoint_files": true,
+          "notes": "PEFT repo with many LoRA checkpoints and adapter_model.safetensors files."
+        }
+      ],
+      "drive_urls": [
+        "https://drive.google.com/file/d/1kl9gwyenzcYQBTf1GDhihavUiefUg4dr/view?usp=sharing"
+      ]
+    },
+    {
+      "team_id": "team_002_lananh",
+      "rank": 2,
+      "name": "LanAnh",
+      "checkpoint_status": "no_hf_checkpoint_yet",
+      "email_evidence_page": 1,
+      "hf_model_repos": [],
+      "drive_urls": [
+        "https://drive.google.com/file/d/1efGojaWpcIefW-O3K-p2kYTZ2IEZ5uH0/view?usp=drive_link"
+      ],
+      "notes": "Email says trained checkpoints may be uploaded to Hugging Face in 2-3 days."
+    },
+    {
+      "team_id": "team_003_nailiw",
+      "rank": 3,
+      "name": "Nailiw",
+      "checkpoint_status": "no_checkpoint_provided_retrain_required",
+      "email_evidence_page": 2,
+      "hf_model_repos": [],
+      "drive_urls": [
+        "https://drive.google.com/file/d/1xH1J9lJRizfc0-fHcYQSFpG00UuI4CBY/view?usp=drive_link"
+      ],
+      "notes": "Email states checkpoints are no longer stored and reviewers should rerun fine-tuning."
+    },
+    {
+      "team_id": "team_005_somun",
+      "rank": 5,
+      "name": "Somun",
+      "checkpoint_status": "no_checkpoint_provided_retrain_required",
+      "email_evidence_page": 2,
+      "hf_model_repos": [],
+      "drive_urls": [
+        "https://drive.google.com/file/d/1RJOAl17NhUitOlSEWgjWcmgVjBm6_gGF/view?usp=drive_link",
+        "https://drive.google.com/file/d/1w2OFAW2jmg6zwWDfhdK_pnqoWcI61CEJ/view?usp=drive_link"
+      ],
+      "notes": "Email states checkpoints are not included and results should be reproduced from the pipeline."
+    },
+    {
+      "team_id": "team_006_brainiac",
+      "rank": 6,
+      "name": "Brainiac",
+      "checkpoint_status": "hf_artifacts_available",
+      "email_evidence_page": 3,
+      "github_repos": [
+        "https://github.com/DariusTheGeek/Multilingual-Health-QA-ITU-Zindi-Challenge"
+      ],
+      "hf_model_repos": [
+        {
+          "url": "https://huggingface.co/DariusTheGeek/mhqa-itu-adapters",
+          "repo_id": "DariusTheGeek/mhqa-itu-adapters",
+          "private": false,
+          "gated": false,
+          "sha": "16247b4983ed169c5cfc18f2099701cf31425500",
+          "last_modified": "2026-07-05T15:02:08.000Z",
+          "detected_checkpoint_files": true,
+          "notes": "PEFT adapter repo with gen7454, mg_2226, and raft_r1 adapter_model.safetensors files."
+        }
+      ],
+      "hf_dataset_repos": [
+        {
+          "url": "https://huggingface.co/datasets/DariusTheGeek/mhqa-itu-artifacts",
+          "repo_id": "DariusTheGeek/mhqa-itu-artifacts",
+          "private": false,
+          "gated": false,
+          "sha": "a9f48a6c7a4af9dac1763cf53c9dd29086d2134b",
+          "last_modified": "2026-07-05T14:28:05.000Z",
+          "notes": "Dataset/artifact repo includes derived features and submissions/sub_v40.csv."
+        }
+      ]
+    },
+    {
+      "team_id": "team_007_obiti",
+      "rank": 7,
+      "name": "Obiti",
+      "checkpoint_status": "hf_artifact_available",
+      "email_evidence_page": 4,
+      "hf_model_repos": [
+        {
+          "url": "https://huggingface.co/rayserve/qwen35-27b-afri-health-qa-lora",
+          "repo_id": "rayserve/qwen35-27b-afri-health-qa-lora",
+          "private": false,
+          "gated": false,
+          "sha": "1ec3754676bf12d34419e2d85c863746810a6340",
+          "last_modified": "2026-07-05T05:03:47.000Z",
+          "detected_checkpoint_files": true,
+          "notes": "PEFT repo with adapter_model.safetensors, tokenizer files, inference.ipynb, and pipeline.ipynb."
+        }
+      ],
+      "drive_urls": [
+        "https://drive.google.com/file/d/1l2VVgljTl7Z9gumBSpDp7SsjqrU_MwDG/view?usp=drive_link"
+      ]
+    },
+    {
+      "team_id": "team_010_david",
+      "rank": 10,
+      "name": "David",
+      "checkpoint_status": "hf_artifact_available",
+      "email_evidence_page": 4,
+      "hf_model_repos": [
+        {
+          "url": "https://huggingface.co/davidlowjw/multilingual-health-qa-crossbase-qlora/",
+          "repo_id": "davidlowjw/multilingual-health-qa-crossbase-qlora",
+          "private": false,
+          "gated": false,
+          "sha": "f12b6a66f6261b068ae9839e859be9cb04934f80",
+          "last_modified": "2026-07-06T14:02:16.000Z",
+          "detected_checkpoint_files": true,
+          "notes": "PEFT repo with multiple adapters, full pipeline, eval data, docs, and submitted CSV."
+        }
+      ]
+    }
+  ]
+}
